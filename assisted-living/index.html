@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assisted Living Help in [City] | [Facility Name]</title>
+<meta name="description" content="Free, personal help finding assisted living in [City]. Real pricing guidance, care level help, and a tour booked for you. No cost to families.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">[Facility Name] <span>Family Guide</span></a>
+    <nav class="site-nav">
+      <a href="#how">How It Works</a>
+      <a href="#help">What You Get</a>
+      <a href="#faq">FAQ</a>
+      <a href="owners.html">For Facility Owners</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Finding assisted living for a parent is hard. You do not have to do it alone.</h1>
+      <p class="sub">Free, personal help for families in [City] and [County]. We learn what your loved one needs, explain real pricing and care levels in plain language, and book a tour at [Facility Name] or a community that fits.</p>
+      <ul class="hero-points">
+        <li>No cost to your family, ever</li>
+        <li>A real person follows up, not a call center</li>
+        <li>Tours booked around your schedule</li>
+      </ul>
+      <a class="btn" href="#tour">Book a Tour</a>
+      <a class="btn secondary" href="tel:[Phone]">Call [Phone]</a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p>Three simple steps, most of it handled for you.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="step">1</span>
+          <h3>Tell us your situation in 2 minutes</h3>
+          <p>Fill out the short form below. Who needs care, where, how soon, and what matters most to your family.</p>
+        </div>
+        <div class="card">
+          <span class="step">2</span>
+          <h3>Personal follow up within 15 minutes</h3>
+          <p>During open hours, a local advisor calls you back within 15 minutes. We talk through care needs, budget, and timing, with no pressure and no sales pitch.</p>
+        </div>
+        <div class="card">
+          <span class="step">3</span>
+          <h3>Tour booked for you</h3>
+          <p>We schedule the tour, send a reminder before it, and check in after. You just show up and see the place with your own eyes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT FAMILIES GET -->
+  <section id="help" class="section-soft">
+    <div class="wrap">
+      <h2>What families get</h2>
+      <div class="cards two">
+        <div class="card">
+          <h3>Pricing guidance</h3>
+          <p>Assisted living pricing is rarely posted and rarely simple. We explain base rates, care level charges, and the questions that keep a monthly bill from surprising you later.</p>
+        </div>
+        <div class="card">
+          <h3>Care level help</h3>
+          <p>Help with bathing, medication, memory care, mobility. We help you match the level of care to what your loved one actually needs today, and what may change.</p>
+        </div>
+        <div class="card">
+          <h3>A tour checklist</h3>
+          <p>Every family gets our one page tour checklist before they visit.</p>
+          <ul class="checklist">
+            <li>What to look for in rooms, dining, and common areas</li>
+            <li>Questions to ask about staffing, nights, and emergencies</li>
+            <li>How to spot hidden fees before you sign anything</li>
+            <li>What a fair move-in timeline looks like</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Honest next steps</h3>
+          <p>If [Facility Name] is not the right fit, we say so and point you to what is. The goal is the right home for your parent, not a signed contract.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="section-white">
+    <div class="wrap">
+      <h2>Why families trust this process</h2>
+      <div class="trust-strip">
+        <div class="trust-item">
+          <h3>Local, not national</h3>
+          <p>Advice comes from people who know [City] communities in person.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Free to families</h3>
+          <p>Communities pay for placement help. Your family never gets a bill from us.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Your information stays private</h3>
+          <p>Your details go to the communities you choose to tour. Nothing is sold.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE FORM -->
+  <!--
+    LEAD FORM WIRING (front end only for now):
+    On submit, POST the form fields as JSON to the webhook below.
+    WEBHOOK URL: replace [WEBHOOK_URL] with the live intake endpoint
+    (n8n / Make webhook owned by TradeFlow Leads) before launch.
+    Expected fields: name, phone, email, city, timeline, care_needs, message.
+    The webhook triggers the speed-to-lead sequence in docs/pilot-assisted-living.md:
+    instant text to the family, instant alert to [Facility Name], advisor task.
+    Do not add third party trackers that resell family data.
+  -->
+  <section id="tour" class="section-soft">
+    <div class="wrap split">
+      <div>
+        <h2>Book a tour or ask a question</h2>
+        <p>Tell us a little about your situation. A local advisor will follow up within 15 minutes during open hours, or first thing the next morning.</p>
+        <p>Prefer to talk now? Call <a href="tel:[Phone]">[Phone]</a>, [Hours].</p>
+      </div>
+      <form class="lead-form" id="leadForm" action="[WEBHOOK_URL]" method="post">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+
+        <label for="city">City where care is needed</label>
+        <input type="text" id="city" name="city" placeholder="[City]" required>
+
+        <label for="timeline">How soon is care needed?</label>
+        <select id="timeline" name="timeline" required>
+          <option value="">Choose one</option>
+          <option value="immediately">Immediately</option>
+          <option value="within-30-days">Within 30 days</option>
+          <option value="1-3-months">In 1 to 3 months</option>
+          <option value="just-researching">Just researching</option>
+        </select>
+
+        <label for="care_needs">Care needs</label>
+        <select id="care_needs" name="care_needs">
+          <option value="">Choose one</option>
+          <option value="daily-living">Help with daily living</option>
+          <option value="memory-care">Memory care</option>
+          <option value="medication-mobility">Medication and mobility help</option>
+          <option value="respite">Short stay / respite</option>
+          <option value="not-sure">Not sure yet</option>
+        </select>
+
+        <label for="message">Anything else we should know?</label>
+        <textarea id="message" name="message" placeholder="Tell us about your loved one, budget range, or questions."></textarea>
+
+        <button class="btn" type="submit">Request My Follow Up</button>
+        <p class="form-note">By submitting, you agree to be contacted by phone, text, or email about assisted living options. No cost, no obligation, and your information is never sold.</p>
+        <div class="form-success" id="formSuccess">
+          Thank you. Your request is in. A local advisor will follow up shortly. If this is urgent, call <a href="tel:[Phone]">[Phone]</a>.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>Common questions</h2>
+      <div class="faq-item">
+        <h3>Does this cost our family anything?</h3>
+        <p>No. The service is free to families. Communities pay a placement fee only if a move-in happens.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How fast will someone contact us?</h3>
+        <p>Within 15 minutes during open hours. After hours, first thing the next morning.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What does assisted living cost in [City]?</h3>
+        <p>It depends on care level. Most families in [City] see a range rather than one price. We walk you through the full monthly picture, including care charges, before any tour.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if we are not ready to move yet?</h3>
+        <p>That is fine and very common. Get the pricing, take a tour, and have a plan ready before a hospital stay or fall forces a rushed decision.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can we tour more than one community?</h3>
+        <p>Yes. Comparing two or three communities is the best way to feel confident. We can book and space out the tours for you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section-white">
+    <div class="wrap">
+      <h2>Talk to a local advisor</h2>
+      <p>[Facility Name], [Street Address], [City], [State] [ZIP]</p>
+      <p>Phone: <a href="tel:[Phone]">[Phone]</a><br>
+      Email: <a href="mailto:[Email]">[Email]</a><br>
+      Hours: [Hours]</p>
+      <a class="btn" href="#tour">Book a Tour</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>[Facility Name] Family Guide</strong></p>
+    <p class="footer-small">Free placement help for families in [City]. This site is an information and tour booking service. Care decisions should always be confirmed directly with the community and your loved one's clinician.</p>
+    <p class="footer-small">Facility owners: see <a href="owners.html">how the performance program works</a>.</p>
+  </div>
+</footer>
+
+<script>
+// Front end only. Replace the fetch URL with the live webhook before launch.
+// WEBHOOK: [WEBHOOK_URL] (same endpoint noted in the form comment above)
+document.getElementById('leadForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var data = Object.fromEntries(new FormData(form).entries());
+  // fetch('[WEBHOOK_URL]', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+  console.log('Lead captured (webhook not yet connected):', data);
+  document.getElementById('formSuccess').style.display = 'block';
+  form.reset();
+});
+</script>
+
+</body>
+</html>
