@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Pilot Call | Local Booking Desk</title>
+<meta name="description" content="Book a 15 minute pilot call with Local Booking Desk. We check your market, map your inquiry leaks, and agree in writing on what you pay per confirmed result. $0 setup, no contract.">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/ghostop-brand.css">
+</head>
+<body>
+
+<div class="topbar">Pay for qualified results &nbsp;|&nbsp; $0 setup &nbsp;|&nbsp; 30-day pilot &nbsp;|&nbsp; One partner per specialty, per territory</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="ghostop-brand-group"><a class="logo" href="../index.html">Local Booking <span>Desk</span></a>
+    <a class="ghostop-affiliation" href="https://ghostop.ai/"><svg viewBox="0 0 40 36" aria-hidden="true" focusable="false"><path d="M6 32V18C6 9.72 12.27 3 20 3s14 6.72 14 15v14l-4.67-4-4.66 4L20 28l-4.67 4-4.66-4L6 32Z" fill="#f5f2e9"/><ellipse cx="15.5" cy="17" rx="2.2" ry="3.4" fill="#0a0d0c"/><ellipse cx="24.5" cy="17" rx="2.2" ry="3.4" fill="#0a0d0c"/></svg><span>Part of GhostOp.ai</span></a></div>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html#how">How It Works</a>
+      <a href="../index.html#what-counts">What Counts</a>
+      <a href="../index.html#pricing">Pricing</a>
+      <a href="/#specialties">Markets</a>
+      <a href="../index.html#faq">FAQ</a>
+
+      <a href="../index.html#about">About us</a>
+    </nav>
+    <a class="btn btn-small" href="/book/">Check Our Market</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero"><div class="wrap">
+  <h1>Book a 15 minute pilot call</h1>
+  <p class="hero-sub">Fifteen minutes, no pitch deck, no pressure. We check whether your market is open, map where your inquiries are leaking, and agree in writing on what you would pay per confirmed result. If the pilot is not a fit, we say so on the call.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>What happens on the call</h2>
+  <div class="grid grid-3">
+    <div class="card"><h3>1. We check your market</h3><p>One partner per specialty, per territory. We confirm on the call whether your specialty in your area is still open, and if it is taken, we tell you straight.</p></div>
+    <div class="card"><h3>2. We map your leaks</h3><p>We walk your current inquiry flow together: missed calls, after hours, open estimates, past customers. You see exactly what we would turn on first, and what it would run on.</p></div>
+    <div class="card"><h3>3. We agree on the price of a result</h3><p>Before anything starts, we define in writing what counts as a billable result for your business and your per result price. No definition, no pilot. That rule protects you.</p></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>The pilot terms, recapped</h2>
+  <ul>
+    <li><strong>$0 to start.</strong> No setup fee, no onboarding charge, no ad spend required from you.</li>
+    <li><strong>30 day pilot.</strong> Then month to month. Either side can stop at day 30.</li>
+    <li><strong>Pay per confirmed result only.</strong> A confirmed appointment, an attended tour, or a move-in, per your specialty and your written agreement.</li>
+    <li><strong>No-shows are $0.</strong> Replaced free, never billed. Duplicates, spam, and out of area requests are credited automatically.</li>
+    <li><strong>Everything is logged.</strong> Every result sits in a shared log you can verify before any invoice exists.</li>
+    <li><strong>Pause anytime.</strong> For a day, a week, or a season. Billing pauses with it.</li>
+  </ul>
+</div></section>
+
+<section class="section" id="contact"><div class="wrap">
+  <h2>Request your pilot call</h2>
+  <p class="section-lead">Tell us about your business and we will come back with times for a 15 minute call. We will also tell you straight if your market is already taken.</p>
+  <!--
+    FORM WEBHOOK TODO: This form is front-end only.
+    Point the form action to [WEBHOOK_URL] (POST) before launch.
+    Expected fields: business_name, trade, city, contact_name,
+    phone, email, monthly_call_volume, message.
+    On success the webhook should: create the lead in the shared tracker,
+    send the owner a confirmation text and email, and notify Local Booking Desk.
+  -->
+  <form class="lead-form" id="leadForm" action="[WEBHOOK_URL]" method="post">
+    <div class="form-grid">
+      <div>
+        <label for="business_name">Business name</label>
+        <input type="text" id="business_name" name="business_name" autocomplete="organization" required>
+      </div>
+      <div>
+        <label for="trade">Specialty</label>
+        <select id="trade" name="trade" required>
+          <option value="">Choose one</option>
+          <option value="hvac">HVAC</option>
+          <option value="contractors">Contractors and remodelers</option>
+          <option value="plumbing">Plumbing</option>
+          <option value="electricians">Electricians</option>
+          <option value="roofing">Roofing</option>
+          <option value="assisted-living">Assisted living</option>
+          <option value="plastic-surgery">Plastic surgery</option>
+          <option value="cosmetic-dentistry">Cosmetic dentistry</option>
+          <option value="med-spas">Med spa</option>
+          <option value="elder-law">Elder law</option>
+          <option value="other">Other local service</option>
+        </select>
+      </div>
+      <div>
+        <label for="city">City and service area</label>
+        <input type="text" id="city" name="city" placeholder="Tampa" required>
+      </div>
+      <div>
+        <label for="contact_name">Your name</label>
+        <input type="text" id="contact_name" name="contact_name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+      </div>
+      <div class="form-wide">
+        <label for="monthly_call_volume">Roughly how many inquiries do you get a month?</label>
+        <select id="monthly_call_volume" name="monthly_call_volume">
+          <option value="">Choose one</option>
+          <option value="under-25">Under 25</option>
+          <option value="25-75">25 to 75</option>
+          <option value="75-200">75 to 200</option>
+          <option value="over-200">Over 200</option>
+          <option value="not-sure">Not sure</option>
+        </select>
+      </div>
+      <div class="form-wide">
+        <label for="message">Anything else we should know?</label>
+        <textarea id="message" name="message" placeholder="Your busiest season, the jobs you want more of, the ones you do not want."></textarea>
+      </div>
+    </div>
+    <button class="btn btn-large" type="submit">Request My Pilot Call</button>
+    <p class="form-note">By submitting, you agree to be contacted by phone, text, or email about a Local Booking Desk pilot. No cost, no obligation, and your information is never sold.</p>
+  </form>
+</div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">Local Booking Desk</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../index.html#how">How It Works</a>
+      <a href="../index.html#what-counts">What Counts</a>
+      <a href="../index.html#pricing">Pricing</a>
+      <a href="/#specialties">Markets</a>
+      <a href="../index.html#faq">FAQ</a>
+
+      <a href="../about.html">About us</a>
+      <a href="/book/">Check Our Market</a>
+    </nav>
+    <p class="footer-note">Booked appointments, not bought leads. You pay only when you make money.</p>
+    <p class="footer-small">Part of a small studio network: <a href="https://stemandsignal.com">Stem &amp; Signal</a> and <a href="https://ghostop.ai">GhostOp</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
