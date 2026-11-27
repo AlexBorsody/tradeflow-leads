@@ -30,7 +30,7 @@
 
   <section class="hero">
     <div class="wrap">
-<img class="practice-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/SPA_SKIN_CARE.jpg/960px-SPA_SKIN_CARE.jpg" alt="" width="640" height="440" style="display:block;width:min(100%,640px);height:clamp(160px,25vw,300px);object-fit:cover;border-radius:10px;margin:0 0 1.5rem">
+<figure style="margin:1rem 0"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/SPA_SKIN_CARE.jpg/960px-SPA_SKIN_CARE.jpg" alt="Med spa treatment consultations" width="960" height="480" style="display:block;width:100%;height:clamp(210px,34vw,400px);object-fit:cover;border-radius:10px"><figcaption style="font-size:.78rem;margin-top:.35rem">Photo · <a href="https://commons.wikimedia.org/wiki/File:SPA_SKIN_CARE.jpg">SPA SKIN CARE</a> by Keyfwellness · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption></figure>
       <p class="eyebrow"><a href="../index.html#specialties">&larr; All specialties</a> &nbsp;|&nbsp; Local Booking Desk for Med Spas</p>
       <h1>Booked appointments that come back, not bought leads.</h1>
       <p class="hero-sub">We send med spas exclusive, booked appointments, and you pay only when the appointment is real. No retainer. No setup fee. No shared leads.</p>
@@ -46,6 +46,7 @@
       </ul>
     </div>
   </section>
+<section class="section"><div class="wrap"><h2>Med spa treatment consultations</h2><div class="grid grid-2"><div class="card"><h3>First conversation</h3><p>Separate first-time consultation requests from returning clients due to rebook.</p></div><div class="card"><h3>Booking handoff</h3><p>Match appointment length and provider availability before confirming.</p></div></div></div></section>
 
   <section class="section">
     <div class="wrap">
@@ -242,65 +243,7 @@
         On success the webhook should: create the lead in the shared tracker,
         send the owner a confirmation text and email, and notify Local Booking Desk.
       -->
-      <form id="lead-form" class="lead-form" action="#" method="post" novalidate>
-        <div class="form-grid">
-          <label>
-            Business name
-            <input type="text" name="business_name" autocomplete="organization" required>
-          </label>
-          <label>
-            Business type
-            <select name="trade" required>
-              <option value="">Pick your business type</option>
-              <option value="hvac">HVAC</option>
-              <option value="contractor">Contractor / Remodeler</option>
-              <option value="plumbing">Plumbing</option>
-              <option value="electrician">Electrician</option>
-              <option value="assisted-living">Assisted Living</option>
-              <option value="plastic-surgery">Plastic Surgery</option>
-              <option value="dentistry">Cosmetic Dentistry / Implants</option>
-              <option value="medspa" selected>Med Spa</option>
-              <option value="roofing">Roofing</option>
-              <option value="elder-law">Elder Law / Estate Planning</option>
-              <option value="other">Other local service</option>
-            </select>
-          </label>
-          <label>
-            City
-            <input type="text" name="city" autocomplete="address-level2" required>
-          </label>
-          <label>
-            Your name
-            <input type="text" name="contact_name" autocomplete="name" required>
-          </label>
-          <label>
-            Phone
-            <input type="tel" name="phone" autocomplete="tel" required>
-          </label>
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label>
-            Rough monthly inquiry volume
-            <select name="monthly_call_volume" required>
-              <option value="">Pick a range</option>
-              <option value="under-50">Under 50 a month</option>
-              <option value="50-150">50 to 150 a month</option>
-              <option value="150-400">150 to 400 a month</option>
-              <option value="over-400">Over 400 a month</option>
-              <option value="not-sure">Not sure</option>
-            </select>
-          </label>
-          <label class="form-wide">
-            Anything we should know?
-            <textarea name="message" rows="4" placeholder="First visits not rebooking, slow replies, lapsed customers, whatever is costing you recurring revenue."></textarea>
-          </label>
-        </div>
-        <button type="submit" class="btn btn-large">Check My Market</button>
-        <p class="form-note">Zero risk: $0 to start, no contract, pay only on confirmed results. No spam, no list selling, no pressure pitch.</p>
-        <p id="form-thanks" class="form-thanks" hidden>Thanks. Your request is in. We will reach out shortly to set up your 10 minute call.</p>
-      </form>
+      <a class="btn" href="/#contact">Request a pilot for this market</a>
     </div>
   </section>
 
@@ -322,25 +265,7 @@
   </div>
 </footer>
 
-<script>
-// FORM WEBHOOK TODO: replace [WEBHOOK_URL] with the live endpoint and
-// uncomment the fetch call. Until then the form shows a thank you message
-// and logs the payload to the console for testing.
-document.getElementById('lead-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var form = e.target;
-  var data = {};
-  new FormData(form).forEach(function (value, key) { data[key] = value; });
-  // fetch('[WEBHOOK_URL]', {
-  //   method: 'POST',
-  //   headers: { 'Content-Type': 'application/json' },
-  //   body: JSON.stringify(data)
-  // });
-  console.log('Lead form submission:', data);
-  document.getElementById('form-thanks').hidden = false;
-  form.reset();
-});
-</script>
+
 
 </body>
 </html>
