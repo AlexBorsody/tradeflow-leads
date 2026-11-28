@@ -1,13 +1,13 @@
-.office-preview {margin:1.4rem 0;background:white;border:1px solid #bccbc9;border-radius:.75rem;color:#19322e;text-align:left;overflow:hidden}
-.office-preview summary {cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:#155c50}
-.office-panel {padding:1.2rem;border-top:1px solid #d6dfdd}
-.office-kicker {font:600 .8rem/1.5 system-ui;color:#486963}
+.office-preview {margin:1.4rem 0;background:white;border:1px solid #c2cfda;border-radius:.75rem;color:#14304f;text-align:left;overflow:hidden}
+.office-preview summary {cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:#245784}
+.office-panel {padding:1.2rem;border-top:1px solid #d9e0e7}
+.office-kicker {font:600 .8rem/1.5 system-ui;color:#495f74}
 .office-panel h3 {font-size:1.65rem;margin:.3rem 0 1rem}
 .office-metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.7rem;margin-bottom:1rem}
-.office-metrics div {background:#ecf4f0;padding:.8rem;border-radius:.4rem}
+.office-metrics div {background:#f2f5f8;padding:.8rem;border-radius:.4rem}
 .office-metrics strong,.office-metrics span {display:block}
 .office-metrics strong {font:700 1.8rem/1.2 system-ui}
 .office-scroll {overflow-x:auto;margin:1rem 0}
 .office-scroll table {width:100%;min-width:39rem;border-collapse:collapse;font-size:.9rem}
-.office-scroll th,.office-scroll td {padding:.55rem;text-align:left;border-bottom:1px solid #dae1de}
+.office-scroll th,.office-scroll td {padding:.55rem;text-align:left;border-bottom:1px solid #d9e0e7}
 .office-filter select {font:inherit;margin-left:.4rem}
