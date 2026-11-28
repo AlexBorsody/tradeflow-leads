@@ -45,3 +45,9 @@ flowchart TD
     F -->|Yes| G["Version template and adapt for next client"]
     F -->|No| H["Revise scope or end pilot"]
 ```
+
+## Shared delivery record
+
+Website copy and acceptance checks live here. The private operations repo holds HANDOFF.md for delivery status, COMPETITORS.md for source-backed reuse decisions and PROCESS.md for the acquisition and recovery paths. Both repos have AGENTS.md entry points. Update the applicable record with the commit and observed outcome when a test, deployment, outreach send or pilot finishes.
+
+Sequence the work as public content, our own acquisition, first signed pilot, measured client delivery, then template reuse. Keep proposed pilot terms distinct from signed offers. Business cards follow verified domain, inbox, booking and contact routing.
