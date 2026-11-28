@@ -6,7 +6,7 @@ Each specialty has a record under `content/verticals/` and an introductory HTML 
 
 Each full-service studio has its own `studio.json` beside the specialty record. The same build publishes the studio directory and the five pages per agency under `/agencies/`. Edit the JSON and shared template, then regenerate. The desk stays the primary specialty offer.
 
-For independent hosting, run `python3 build_studios.py --export /tmp/ghostop-studios` and serve the corresponding specialty directory at `<specialty>.ghostop.ai`. Each export contains its stylesheet, credited photo, and absolute links back to the original desk. After DNS, hosting, HTTPS and navigation work on a custom host, add that specialty slug to the JSON array in `content/active-studio-hosts.json` and rebuild. Existing specialty URLs and printed cards remain valid.
+Keep every agency microsite under `/agencies/<specialty>/` on probookingdesk.com. The homepage tiles open the booking sales pages. Each sales page links directly to its matching agency. Keep `content/active-studio-hosts.json` empty.
 
 ## Current offer: free
 
