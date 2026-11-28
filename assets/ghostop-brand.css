@@ -9,11 +9,11 @@
   display: inline-flex;
   align-items: center;
   gap: .3rem;
-  padding: .18rem .45rem;
-  border: 1px solid #52667b;
-  border-radius: .3rem;
-  background: #12283d;
-  color: #f5f2e9;
+  min-height: 1.65rem;
+  padding: .2rem .6rem;
+  border-radius: .35rem;
+  background: #42698c;
+  color: #fff;
   font: 600 .72rem/1.4 system-ui, sans-serif;
   white-space: nowrap;
   text-decoration: none;
@@ -21,7 +21,13 @@
 
 .site-header .ghostop-affiliation:hover,
 .site-header .ghostop-affiliation:focus-visible {
-  text-decoration: underline;
+  background: #345777;
+  text-decoration: none;
+}
+
+.site-header .ghostop-affiliation:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 .ghostop-affiliation svg {
