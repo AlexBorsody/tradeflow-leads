@@ -60,7 +60,7 @@ selectedRecord.addEventListener("change", () => render(Number(selectedRecord.val
 contact.addEventListener("change", () => render(Number(selectedRecord.value), false));
 
 const workflow = {
-  name: "Pro Booking Desk — offline routing rehearsal",
+  name: "Pro Booking Desk: offline routing rehearsal",
   active: false, settings: { executionOrder: "v1" },
   nodes: [
     { id: "start", name: "Run sample", type: "n8n-nodes-base.manualTrigger", typeVersion: 1,
