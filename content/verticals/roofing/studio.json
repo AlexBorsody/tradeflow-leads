@@ -1,0 +1,41 @@
+{
+  "brand": "Ridge Ledger",
+  "audience": "Roofing companies",
+  "headline": "Turn your finished roofs into the next inspection",
+  "intro": "Your best sales material may already be in a project folder. We turn completed roofing work into a website and campaigns that explain your specialty, then connect inspection requests, estimator follow-up, and signed contracts so you can see what produced the next job.",
+  "services": [
+    {
+      "title": "Publish a portfolio with useful project detail",
+      "body": "Build project pages around the roofing systems, property types, and service areas you want to pursue. We work from approved photographs and your team’s scope notes to explain what the owner needed, what the proposal covered, and how the job progressed. Every example leads to a relevant inspection request."
+    },
+    {
+      "title": "Give replacements their own search campaign",
+      "body": "A homeowner comparing tile replacement contractors is shopping differently from someone seeking a small repair. We build distinct search and referral pages for the work you accept, with coverage and inspection expectations visible up front. We review inquiries with your estimators to see where the message attracts unsuitable jobs."
+    },
+    {
+      "title": "Keep the inspection record through weather delays",
+      "body": "We design a handoff between your website, estimator calendar, and job board. The proposed workflow identifies the property, owner contact, inspection purpose, and assigned estimator. When weather changes the schedule, your office can update the original visit and keep the proposal history in one place."
+    },
+    {
+      "title": "Attribute contracts to the original inquiry",
+      "body": "Track how many inquiries became completed inspections, delivered proposals, and signed jobs. Some decisions take months and some inspections move more than once. We structure the report around one property and opportunity, with an open pipeline view so a rain delay never reads as a fresh lead."
+    }
+  ],
+  "example": {
+    "title": "A replacement inspection that survives a rain delay",
+    "brief": "Imagine a roofer promoting a specific replacement system in its established territory. A homeowner finds a comparable project, requests an inspection, and agrees to move the visit after rain changes the estimator’s schedule.",
+    "steps": [
+      {"title": "Let a completed roof answer the first question", "body": "An approved project page shows the roof before and after replacement, identifies the material, and explains what the estimator reviewed. The next step is an inspection within the contractor’s territory."},
+      {"title": "Reschedule the same visit", "body": "The office contacts the homeowner with a new window and updates the original appointment. The property, first inquiry source, and assigned estimator stay attached to the upcoming visit."},
+      {"title": "Follow the proposal to a decision", "body": "After the inspection the estimator records when the proposal was delivered and who owns follow-up. The office can see whether the job is still open, signed, or declined."}
+    ],
+    "measure": "Compare completed inspections and signed replacements against the original inquiries. Review weather postponements separately from customer cancellations, and allow open proposals their normal decision period before judging how a campaign performed."
+  },
+  "approach": [
+    {"title": "Choose the roofs you want to repeat", "body": "Select a roofing system and a service territory. We review a few completed jobs with the estimator to identify which details prospective owners consistently ask to see."},
+    {"title": "Build the project library and intake", "body": "We turn your approved images into searchable project pages and design an inspection request that gives the office enough context to route each property to the right estimator."},
+    {"title": "Review the proposal book", "body": "Once inquiries arrive, we match the source to the inspection and proposal status. We use those records to choose the next projects to feature and territories to promote."}
+  ],
+  "question": "Which completed roof would you put in front of your next ideal customer?",
+  "input": "Bring photographs you can publish, the roof systems you install, and your usual steps from inspection to signed proposal. We'll use one job to define the portfolio, the campaign, and the estimating handoff."
+}

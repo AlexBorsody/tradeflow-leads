@@ -1,0 +1,59 @@
+{
+  "brand": "Span Ledger",
+  "audience": "General contractors and design-build firms",
+  "headline": "Win more of the projects you want to build",
+  "intro": "A homeowner looking at a finished addition wants to know whether your team could build something similar on their lot. We turn your project archive into a website, a search campaign and an estimating workflow built around the work you want next.",
+  "services": [
+    {
+      "title": "Project stories and websites",
+      "body": "We interview the project lead and build a story around the original brief, the site constraint and the decision that made the job work. Your approved plans, progress shots and finished photography give prospective owners a way to judge your work before asking for an estimate."
+    },
+    {
+      "title": "Search campaigns for the right jobs",
+      "body": "Choose the contract types, neighborhoods and project sizes your crews can serve. We build pages and campaigns around those combinations and review incoming requests with your estimator. If an addition campaign keeps attracting small repair calls, we revise the search terms and the offer."
+    },
+    {
+      "title": "Estimate intake and field tools",
+      "body": "We design the intake around what your estimator needs before a site walk. Capture the property location, rough scope, timeframe and existing drawings, then assign the request to an owner. We can scope a connection to your job software once we see how your office creates a project."
+    },
+    {
+      "title": "Reporting from site walk to contract",
+      "body": "A busy estimating calendar can still produce an empty construction schedule. We map each project to its source, site walk, proposal and signed agreement so you can compare the work each channel brings in. Keep revised bids under the same project when an owner changes the scope."
+    }
+  ],
+  "example": {
+    "title": "A second-story addition, from photo to site walk",
+    "brief": "Illustrative campaign for a builder who wants more additions on occupied homes. The work begins with an owner-approved project and ends with an estimator deciding whether a walkthrough makes sense.",
+    "steps": [
+      {
+        "title": "Explain one difficult decision",
+        "body": "Pair the final exterior with an early plan. Let the project lead explain how the team arranged access while the owners remained in the house. Invite visitors planning similar work to describe their site."
+      },
+      {
+        "title": "Give estimating a useful brief",
+        "body": "The form asks for the address, desired rooms and approximate start window. The office checks the site against its service area and calls back to discuss the budget range before offering a walkthrough."
+      },
+      {
+        "title": "Carry the project through pricing",
+        "body": "The estimator records the visit against the original inquiry. If the owner later asks for a revised design, the office updates that project and keeps the existing estimator responsible for the next call."
+      }
+    ],
+    "measure": "Review how many eligible addition inquiries reached a site walk, received a proposal and eventually signed. A weekly list of outside-area requests or small repair jobs gives the campaign manager specific changes to make."
+  },
+  "approach": [
+    {
+      "title": "Choose your next contract",
+      "body": "Walk us through a finished job you would happily repeat. We’ll ask why it fit your crew, how the owner found you and which parts of estimating consumed the most time."
+    },
+    {
+      "title": "Build from the job file",
+      "body": "With permission to use the material, we turn project photographs, scope notes and the superintendent’s account into a project page. Your estimator reviews the questions and the route each answer takes."
+    },
+    {
+      "title": "Review the bid board",
+      "body": "Sit down with the person responsible for proposals. Review each open opportunity by source and next action, then decide whether to adjust the campaign, the intake questions or the follow-up."
+    }
+  ],
+  "question": "Which kind of contract would you take three more of next year?",
+  "input": "Bring one project you want to repeat, its approximate contract range, your service area and a sample of the fields on your estimate sheet. Redact owner names and street addresses."
+}

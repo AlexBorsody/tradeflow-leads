@@ -1,0 +1,29 @@
+{
+  "brand": "Listening Hours",
+  "audience": "Therapists and group practices",
+  "headline": "Help people find a therapist with an opening",
+  "intro": "A prospective client can spend an evening reading therapist profiles before learning that nobody has an opening at the right time. We build practice websites, search campaigns and intake tools that make availability, payment options and appointment format easier to understand before the first call.",
+  "services": [
+    {"title": "Profiles that answer practical questions", "body": "Give each therapist room to describe their approach in their own voice. We design an identity and profile system that puts office location, session format, payment arrangements and introductory-call availability within reach. The practice can update a single clinician's availability or profile without rewriting the whole website."},
+    {"title": "Search campaigns matched to openings", "body": "A group looking to fill weekday daytime hours should make that schedule visible on the page people reach from search. We plan campaigns around the services, locations and appointment formats your practice confirms it can offer, with a review step whenever intake capacity changes."},
+    {"title": "Routing for the first conversation", "body": "Map how an introductory-call request reaches the intake coordinator and how staff confirm a time. We can design a small availability directory, one clear handoff and a supported connection to your scheduling system. Detailed personal histories stay in the practice's designated clinical intake process."},
+    {"title": "A useful picture of practice capacity", "body": "We design an aggregate view of inquiries, introductory calls attended and available openings by format or office. The practice gets a way to identify where requests are accumulating and which schedules still have room. Staff can review lead sources without putting diagnoses or clinical notes in advertising reports."}
+  ],
+  "example": {
+    "title": "Two clinicians open weekday telehealth hours",
+    "brief": "A group practice has space for new weekday telehealth appointments while its evening office schedule is full. The intake coordinator wants prospective clients to discover that distinction before they call.",
+    "steps": [
+      {"title": "Put practical choices together", "body": "A visitor can see the schedule window, telehealth format and payment information beside the two therapist profiles. The practice identifies who verifies eligibility and what the first conversation covers."},
+      {"title": "Give the coordinator a request they can route", "body": "The visitor chooses a contact preference and time window. The coordinator verifies the actual opening, agrees a time through the practice's approved channel and hands clinical fit questions to the therapist."},
+      {"title": "Keep availability current", "body": "The intake lead updates the openings when either therapist's schedule fills. The site then shows the practice's current contact or waitlist route so visitors know what response they can expect."}
+    ],
+    "measure": "Compare requests for weekday telehealth with introductory calls attended and open appointment capacity over the same period. Review the time between request and staff response using aggregate figures, with individual care decisions remaining in the clinical system."
+  },
+  "approach": [
+    {"title": "Listen to the intake desk", "body": "We review the questions people routinely ask before they agree to an introductory call. Your intake lead identifies which answers can be public, who maintains them and when a clinician should take over."},
+    {"title": "Design with the clinicians", "body": "Each clinician reviews their service descriptions, office details and profile. We test the request journey with a fictional visitor and give the practice a way to change availability as caseloads change."},
+    {"title": "Review demand alongside capacity", "body": "The owner and intake coordinator compare aggregate inquiries with the openings they actually wanted to fill. Together we choose whether to adjust the published hours, the campaign or the first-call process."}
+  ],
+  "question": "Which openings are hard to fill even when other clinicians or time slots have a waitlist?",
+  "input": "Bring a sample weekly schedule, your current clinician directory and the steps your coordinator uses to arrange an introductory call. Leave individual client information out of the discussion."
+}

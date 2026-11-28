@@ -1,0 +1,29 @@
+{
+  "brand": "Aster Hours",
+  "audience": "Med spas and aesthetic practices",
+  "headline": "Give every treatment its own booking path",
+  "intro": "A guest comparing laser packages has different questions from a regular booking a facial. We design med spa brands, websites and campaigns around those decisions, then connect the guest to the person, room and appointment type that your practice can actually offer.",
+  "services": [
+    {"title": "A treatment menu guests can navigate", "body": "Organize your website around how guests choose. A facial page can show duration and add-ons, a laser page can explain the first consultation, and a body contouring page can show how a series is booked. We build the visual identity, photography brief and service pages around the menu your team approves."},
+    {"title": "Search campaigns by treatment and location", "body": "Choose which services have room for new guests before buying traffic. We can pair separate search campaigns with pages for hair removal, peels, facials or injectables. Each page names the location, describes the first visit in your words and sends questions to a coordinator familiar with that service."},
+    {"title": "Booking tools for shared rooms and devices", "body": "A provider can appear free while the laser room is occupied. We map the calendars that govern an appointment, check what your software exposes and design a booking handoff around those constraints. Where staff must confirm a slot, the guest sees a request pending confirmation."},
+    {"title": "Reporting on first visits and returning guests", "body": "A reschedule can look like a new booking in an advertising report. We define a first consultation, an attended treatment and a returning guest with your manager. A dashboard can then show which campaigns bring first visits and which services refill openings from the existing waitlist."}
+  ],
+  "example": {
+    "title": "A laser studio adds Thursday consultations",
+    "brief": "A med spa has Thursday room availability and wants to introduce first-time guests to its laser services. The manager needs to see whether promoting those hours adds visits to the week.",
+    "steps": [
+      {"title": "Publish the first-visit plan", "body": "The landing page introduces the location and coordinator, explains the consultation fee supplied by the practice, and gives visitors one way to request Thursday availability. Treatment suitability stays with the practitioner."},
+      {"title": "Put requests on the right calendar", "body": "The coordinator receives the requested day and contact preference, checks staff and room availability, and confirms a time through the practice's booking system. Each request has one owner."},
+      {"title": "Reconcile Thursday at the front desk", "body": "After Thursday's appointments the manager compares first-time arrivals, cancellations and reschedules. A guest moved from Friday remains attached to the original booking, so successive calendar changes can be followed."}
+    ],
+    "measure": "Review first consultations attended, subsequent treatment bookings and total occupied hours across both days. If Thursday fills by moving guests from Friday, the report should show exactly how many new appointments the campaign added."
+  },
+  "approach": [
+    {"title": "Walk through one real service", "body": "Your manager shows us the published menu and demonstrates how staff book a first visit using a sample appointment. Together we identify the decision that most often sends a guest back to the phone."},
+    {"title": "Build around staff availability", "body": "We design the brand and guest journey alongside the people who manage the appointments. Your team approves treatment descriptions, pricing language and photography permissions before the new pages go public."},
+    {"title": "Decide which service to expand", "body": "Review the first inquiries against available hours, attended consultations and the time staff spent following up. Use that evidence to choose the next treatment, location or device to promote."}
+  ],
+  "question": "Which treatment would you promote tomorrow if you could fill the right room at the right time?",
+  "input": "Bring your treatment menu, a sample week of available rooms and provider hours, and the link guests use to book today. Aggregate counts are enough."
+}

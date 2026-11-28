@@ -1,0 +1,41 @@
+{
+  "brand": "Plenum Studio",
+  "audience": "Heating and air conditioning contractors",
+  "headline": "Put the systems you install in front of homeowners",
+  "intro": "Your dispatch board can be full while an installation crew still has a gap next Thursday. We design HVAC websites, search campaigns, and estimating tools around the work you want to book, from single-room mini-splits to whole-home system replacements.",
+  "services": [
+    {
+      "title": "A website for the way people buy a system",
+      "body": "Give the homeowner replacing an aging system a clear place to start. We organize your site around installation, repair, and maintenance, then build replacement pages with your own equipment lines, job photos, coverage area, and description of the estimate visit. Your team signs off on each product and offer."
+    },
+    {
+      "title": "Search campaigns by system and service area",
+      "body": "Build separate campaigns for the jobs your crews actually install. A ductless addition and a whole-home heat pump deserve different examples, search terms, and landing pages. We review the calls with your office, exclude requests for equipment you do not service, and set spend around adviser availability."
+    },
+    {
+      "title": "Estimate requests your dispatcher can use",
+      "body": "We map the route from a web inquiry to your dispatch board. A proposed intake tool can capture the service ZIP, property type, requested work, and preferred window. Together we check which fields your current software accepts and where a dispatcher needs to confirm before the homeowner receives a time."
+    },
+    {
+      "title": "Follow a replacement from click to installation",
+      "body": "A returning call about an open estimate should stay attached to the original opportunity. We design reporting that ties the first inquiry to the adviser visit, quoted system, signed work, and completed installation. Owners can compare campaigns against installed jobs while seeing the estimates still awaiting a decision."
+    }
+  ],
+  "example": {
+    "title": "A ductless campaign for homes with a new addition",
+    "brief": "Imagine a contractor with room for more ductless projects in two service zones. This campaign concept gives a homeowner with a new room a useful starting point and gives the comfort adviser enough context to prepare.",
+    "steps": [
+      {"title": "Show a comparable room", "body": "The page opens with an authorized installation photo and explains what the estimate covers. A homeowner can see which locations the team serves and how to ask for a visit."},
+      {"title": "Prepare the adviser", "body": "The estimate request collects the property location, rooms involved, and a preferred callback window. The office confirms the assignment and sends the homeowner the appointment details through its usual channel."},
+      {"title": "Reconnect the quote to the campaign", "body": "The adviser records the proposal against the existing opportunity. If the owner calls back weeks later, the office can reopen the same record and preserve the original source."}
+    ],
+    "measure": "Compare the number of completed estimate visits with proposals and installations from the same set of inquiries. Keep open proposals visible and review them again after the usual decision window has passed."
+  },
+  "approach": [
+    {"title": "Choose capacity to fill", "body": "Pick one system line, a territory, and an installation window your crew can serve. We review how the office handles repair, maintenance, and replacement calls that enter through the same number."},
+    {"title": "Build the homeowner’s route", "body": "We write the service pages with your team, plan the search campaign, and walk a sample inquiry from the website to the adviser. The dispatcher checks what arrives at their desk."},
+    {"title": "Review the sold work", "body": "Once the campaign runs, bring the install calendar and quote outcomes to the review. Together we decide which system pages deserve more spend and which service areas need a tighter boundary."}
+  ],
+  "question": "Which installations would you like to see on next month's crew calendar?",
+  "input": "Bring your install territory, the systems you sell, and a rough count of recent estimates and completed replacements. We can scope the website, campaign, and dispatch handoff around one crew."
+}

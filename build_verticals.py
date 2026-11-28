@@ -5,6 +5,8 @@ from html import escape
 from pathlib import Path
 from string import Template
 
+from build_studios import active_hosts, build_studios, studio_address
+
 ROOT = Path(__file__).resolve().parent
 
 def render_dashboard(requests):
@@ -27,7 +29,7 @@ def render_dashboard(requests):
     )
 
 
-def render_agency_pages(output, agency, dashboard):
+def render_agency_pages(output, agency, dashboard, studio_link):
     template = Template((ROOT / "templates/agency-page.html").read_text())
     base = "/" + output.parent.relative_to(ROOT).as_posix() + "/"
     home = base if output.name == "index.html" else base + output.name
@@ -38,7 +40,8 @@ def render_agency_pages(output, agency, dashboard):
     acquisition = (f'<p class="section-lead">{a["acquisition"]}</p>'
                    f'<h2>What happens after the inquiry</h2><p>{a["handoff"]}</p>'
                    f'<p><a href="{base}dashboard.html">Explore the sample lead dashboard</a></p>'
-                   f'<a class="btn" href="{base}pilot.html">Discuss a campaign</a>')
+                   f'<a class="btn" href="{base}pilot.html">Discuss a campaign</a>'
+                   f'<p>{studio_link}</p>')
     booking = (f'<p class="section-lead">{a["prepare"]}</p>'
                '<p>We’ll choose one service, one source of demand and one outcome to measure. '
                'Bring aggregate figures and leave individual client details out of the booking.</p>'
@@ -59,6 +62,7 @@ def render_agency_pages(output, agency, dashboard):
 
 def build():
     template = Template((ROOT / "templates/vertical.html").read_text())
+    active = active_hosts()
     for source in sorted((ROOT / "content/verticals").glob("*/vertical.json")):
         fields = json.loads(source.read_text())
         fields["dashboard"] = render_dashboard(fields.pop("sample_requests"))
@@ -69,12 +73,17 @@ def build():
         fields["intro"] = source.with_name("intro.html").read_text().strip()
         fields["sections"] = "\n".join(section["html"] for section in fields["sections"])
         output.parent.mkdir(parents=True, exist_ok=True)
-        links, home = render_agency_pages(output, fields["agency"], fields["dashboard"])
+        studio = json.loads(source.with_name("studio.json").read_text())
+        url = studio_address(source.parent.name, active)
+        fields["studio_link"] = (f'<a href="{escape(url)}">Explore {escape(studio["brand"])}, '
+                                 f'the full-service agency for {escape(studio["audience"].lower())}</a>')
+        links, home = render_agency_pages(output, fields["agency"], fields["dashboard"], fields["studio_link"])
         fields["navigation"] = links
         fields["home"] = home
         fields["specialty"] = escape(fields["agency"]["specialty"])
         page = template.substitute(fields).replace('href="/book/"', 'href="pilot.html"')
         output.write_text(page)
+    build_studios()
 
 if __name__ == "__main__":
     build()

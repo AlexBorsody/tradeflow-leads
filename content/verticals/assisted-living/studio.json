@@ -1,0 +1,59 @@
+{
+  "brand": "Porchlight Stories",
+  "audience": "Assisted living owners and community operators",
+  "headline": "Show families what a visit can tell them",
+  "intro": "Families want a feel for an ordinary afternoon at your community before they arrange a tour. We build websites, search campaigns and admissions tools that show daily life clearly and give each family a named person and a practical next step.",
+  "services": [
+    {
+      "title": "Community identity and websites",
+      "body": "We build each community page around its own apartments, shared spaces, people and routines. A family can look at a floor plan, learn how meals work and see where to park for a visit. Your team chooses the photography and confirms permission for every resident story."
+    },
+    {
+      "title": "Search and referral campaigns",
+      "body": "Help families searching near a parent’s home compare the location, tour options and apartment types you offer. We also build clear referral information for community partners. Admissions approves the details and tells us which locations have room for more tours before a campaign goes out."
+    },
+    {
+      "title": "Tour scheduling and admissions tools",
+      "body": "We map the calendar, callback requests and admissions handoffs across your buildings. A daughter calling from another state should know who will meet her parent and how to join a visit. Your staff handle questions about care, eligibility, availability and the move-in decision."
+    },
+    {
+      "title": "Reporting from first tour to move-in",
+      "body": "We design reports that distinguish a first inquiry, an attended tour, a return visit and a move-in. Review direct inquiries alongside professional referrals by building and apartment type. When siblings call about the same move, admissions can link the contacts and preserve the original source."
+    }
+  ],
+  "example": {
+    "title": "One tour for a family in two cities",
+    "brief": "A tour-planning concept for a community with private suites. An older adult wants to visit in person while a daughter would like to join from another city.",
+    "steps": [
+      {
+        "title": "Show what the visit includes",
+        "body": "The tour page has a suite layout, an example itinerary approved by staff and a guide to the visitor entrance. It explains whom to call to ask about access or arranging a remote guest."
+      },
+      {
+        "title": "Coordinate with one host",
+        "body": "A named admissions contact confirms the in-person appointment, the visitor’s preferred way to hear from the community and whether the daughter can join remotely. The family receives one agreed set of arrangements."
+      },
+      {
+        "title": "Follow the family’s timetable",
+        "body": "After the tour, the host records attendance and the next step the family requested. If another relative wants to visit, admissions adds a return tour to the same inquiry."
+      }
+    ],
+    "measure": "Compare first tours attended, return visits and move-ins by community and original referral source. Review how long each decision took before judging a campaign. Reports for marketing use aggregate outcomes and leave care details with admissions."
+  },
+  "approach": [
+    {
+      "title": "Take the family tour",
+      "body": "Walk through the building with the admissions director and listen to the questions that come up in each space. Those questions guide the photography brief, floor-plan captions and online tour information."
+    },
+    {
+      "title": "Prepare a page for each community",
+      "body": "Collect approved photos, apartment descriptions, directions and the team’s preferred way to receive requests. Give each building a clear owner who can update availability and verify what the website promises."
+    },
+    {
+      "title": "Check the admissions handoff",
+      "body": "Rehearse a sample tour request with the coordinator who will receive it. Agree who confirms the visit, what goes into the admissions record and how the owner will review results."
+    }
+  ],
+  "question": "What do families learn on your tour that they can’t discover on your website today?",
+  "input": "Bring the public information for one community, a typical tour itinerary, the apartment types you want to feature and aggregate counts of inquiries, first tours and move-ins."
+}

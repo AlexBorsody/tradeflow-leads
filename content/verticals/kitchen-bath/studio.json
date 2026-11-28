@@ -1,0 +1,59 @@
+{
+  "brand": "Joinery House",
+  "audience": "Kitchen and bath design studios",
+  "headline": "Give homeowners a reason to meet your designers",
+  "intro": "A beautiful room earns a second look. The story behind its layout can earn a design meeting. We build brands, websites and showroom campaigns that show how your designers think, then help interested homeowners take the first step with the right person.",
+  "services": [
+    {
+      "title": "Portfolios that explain the design",
+      "body": "We organize your portfolio by the decisions a homeowner faces, from gaining storage in a narrow kitchen to planning a bathroom for two. Pair finished photography with drawings, material selections and an account of the brief. Each story leads to a consultation with your studio."
+    },
+    {
+      "title": "Search for design and remodeling work",
+      "body": "We build separate campaigns for full-room design, cabinetry packages and installation work according to your actual offer. Someone researching a replacement cabinet door should land somewhere different from a homeowner planning an entire kitchen. We review that distinction with the designers answering inquiries."
+    },
+    {
+      "title": "Showroom appointment tools",
+      "body": "Give a first-time visitor a useful choice between a showroom introduction and an in-home planning visit. We design the request form, reminders and designer handoff around your calendar. Where your systems support it, an approved integration carries the room brief into the project record."
+    },
+    {
+      "title": "Design pipeline reporting",
+      "body": "See which project galleries bring visitors who attend a meeting, commission a design or sign for construction. We define those steps with your team and tie purchasing decisions back to the original household inquiry, even when a partner returns to the showroom separately."
+    }
+  ],
+  "example": {
+    "title": "A galley kitchen with room for two cooks",
+    "brief": "A concept for a studio selling full kitchen remodels. A sample design story follows a household from its first layout question to a meeting with a designer.",
+    "steps": [
+      {
+        "title": "Make the layout readable",
+        "body": "A drawn plan and two sightlines explain how the designer made room for a second cook. Captions describe the pantry placement, the open door clearance and where small appliances live."
+      },
+      {
+        "title": "Ask how the household uses the room",
+        "body": "The meeting request asks what gets in the way when the family cooks, which elements they want to keep and when they hope to start. Rough dimensions are optional for the first conversation."
+      },
+      {
+        "title": "Put the brief in the designer’s hands",
+        "body": "The designer receives the answers before the showroom visit and chooses relevant layouts to discuss. After the visit, the team records whether the homeowner requested a measure, a design proposal or more time."
+      }
+    ],
+    "measure": "Follow households from the featured kitchen to an attended design meeting and then to a signed design agreement. Record product-only visits separately so a busy tile display doesn’t overstate demand for full kitchen projects."
+  },
+  "approach": [
+    {
+      "title": "Walk the showroom together",
+      "body": "Show us what people stop to touch and which display leads to a design conversation. Those observations help us choose the rooms, materials and questions that belong on the website."
+    },
+    {
+      "title": "Edit the project collection",
+      "body": "We select a small set of projects that show different budgets, footprints and priorities. Your designers review the descriptions and choose where a plan drawing explains more than an extra photograph."
+    },
+    {
+      "title": "Follow the next design inquiry",
+      "body": "Trace one request from the website to the team calendar and the proposal. We use that walkthrough to define who calls, how a measure is arranged and when to review outcomes."
+    }
+  ],
+  "question": "Which showroom conversation most often turns into the kind of design work you want?",
+  "input": "Bring a favorite finished room, one floor plan you can share, your design and installation service area, and an outline of the steps from first meeting to design agreement."
+}

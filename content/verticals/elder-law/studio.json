@@ -1,0 +1,59 @@
+{
+  "brand": "Folio Bridge",
+  "audience": "Elder law and estate planning firms",
+  "headline": "Help the right families find your firm",
+  "intro": "The adult child arranging a first call may live three states away from the parent who will meet the attorney. We design practice websites, search campaigns and intake tools around how families find your firm and how your attorneys accept work.",
+  "services": [
+    {
+      "title": "Practice identity and websites",
+      "body": "We turn your attorneys’ descriptions of their work into practice-area pages a family can read together. Show the people handling the first meeting, where the firm practices, which meeting formats it offers and what to expect from the initial call. Your attorneys approve the language before publication."
+    },
+    {
+      "title": "Search and professional referrals",
+      "body": "Give an accountant referring a client and a family searching for an estate planning attorney clear ways to reach intake. We develop resource pages and search campaigns around the matters you accept. Your firm decides which jurisdictions to feature and who reviews every public explanation."
+    },
+    {
+      "title": "Intake design and scheduling",
+      "body": "We map the route from a basic callback request to the firm’s own intake procedure. Decide who checks the inquiry, how the team acknowledges receipt and when staff can offer a meeting. Sensitive documents and the firm’s conflict review stay in the systems your attorneys approve."
+    },
+    {
+      "title": "Reporting on retained matters",
+      "body": "See whether a speaking engagement, a professional introduction or a search campaign brings people who meet an attorney and engage the firm. We design reports around aggregate counts and your own definition of an engagement. A returning client’s new request can be tracked separately."
+    }
+  ],
+  "example": {
+    "title": "From an estate planning talk to a first meeting",
+    "brief": "A sample campaign for a firm hosting an educational session. A dedicated page helps attendees share the firm’s details with a spouse or parent and request a follow-up conversation.",
+    "steps": [
+      {
+        "title": "Leave attendees with a useful page",
+        "body": "The page identifies the presenting attorney, links to the firm’s approved materials and explains how the initial conversation works. A family member who missed the talk can get the same context."
+      },
+      {
+        "title": "Offer a discreet callback",
+        "body": "Visitors can leave a preferred contact method and a convenient time. Intake staff call back under the firm’s process to establish who needs assistance and decide what information belongs in formal intake."
+      },
+      {
+        "title": "Hand scheduling to the firm",
+        "body": "Once the firm decides an inquiry can proceed, the coordinator offers a meeting with the appropriate attorney. The original seminar source stays with the inquiry through scheduling and the subsequent engagement decision."
+      }
+    ],
+    "measure": "Compare referrals from the talk with callbacks completed, first meetings attended and engagements opened over the following months. A family sharing the resource page with several relatives still represents a single inquiry when the firm confirms the connection."
+  },
+  "approach": [
+    {
+      "title": "Choose your practice focus",
+      "body": "Review the matters your attorneys want to handle, where they practice and how clients currently arrive. We use those answers to make the site’s navigation and search priorities specific."
+    },
+    {
+      "title": "Write with the intake team",
+      "body": "Listen to the questions staff can answer on a first call and mark where an attorney takes over. Draft pages, seminar follow-ups and scheduling messages go to the firm for review."
+    },
+    {
+      "title": "Review outcomes with the partners",
+      "body": "Agree how the firm identifies a new engagement and when intake should stop follow-up. Then review aggregate results by practice area and source before deciding where the next campaign belongs."
+    }
+  ],
+  "question": "Which matters would your partners like to attract more often?",
+  "input": "Bring your practice-area list, jurisdictions served, intake stages and the name of the person who approves public copy. Aggregate counts of meetings and new engagements are enough to scope reporting."
+}

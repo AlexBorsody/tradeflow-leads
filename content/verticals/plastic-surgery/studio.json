@@ -1,0 +1,29 @@
+{
+  "brand": "Contour Office",
+  "audience": "Plastic surgeons and surgical practices",
+  "headline": "Bring the right inquiries to your consult days",
+  "intro": "Patients may spend months comparing procedures and surgeons before they contact a practice. We shape the brand, procedure library and coordinator experience around that decision, then help your practice follow each source of demand from a first conversation through an attended consultation and a surgical booking.",
+  "services": [
+    {"title": "A practice identity that reflects the surgeon", "body": "We turn the surgeon's approach into a coherent identity, photography direction and website. Each procedure page can carry a surgeon-approved explanation, consultation details, verified credentials and a gallery drawn from material the practice has permission to publish. Patients can choose which procedure to read about at their own pace."},
+    {"title": "Procedure-specific search and campaign planning", "body": "A campaign for eyelid consultations needs a different destination from one introducing post-pregnancy body procedures. We organize search terms and landing pages by the procedures the practice offers, the surgeon's operating schedule and the coordinator's capacity. Marketing copy and ad creative go to the practice for approval before launch."},
+    {"title": "A coordinator workspace for consult requests", "body": "We map what happens between the initial phone call, the coordinator's response and the surgeon's next available consult day. The proposed workspace gives each request an owner and a next action. We check available integrations first, and leave clinical histories, photographs and postoperative questions in the appropriate practice channels."},
+    {"title": "Source reporting that allows time to decide", "body": "A procedure booked in November can start with an inquiry in August. We design reporting that preserves the original source through the decision period. Review consult attendance, surgical bookings and cancellations by procedure and inquiry month, with a separate view for people still considering their options."}
+  ],
+  "example": {
+    "title": "A surgeon opens a monthly facial consult day",
+    "brief": "A surgical practice wants to introduce a dedicated facial consultation day. The coordinator needs to reserve seats for first consultations while preserving the surgeon's existing follow-up appointments.",
+    "steps": [
+      {"title": "Build a useful procedure library", "body": "The surgeon reviews the language for each procedure page. Visitors can find consultation logistics, office details and approved examples, then request a conversation with the coordinator when they are ready."},
+      {"title": "Keep the calendars distinct", "body": "The coordinator sees the inquiry source, location preference and contact details in the approved workflow. Staff verify the date and send instructions directly. Requests from existing postoperative patients follow the established care channel."},
+      {"title": "Keep undecided consults visible", "body": "After each consult day the practice records visits attended and procedures booked. Decisions still pending stay open so the manager can revisit the same group after another scheduling cycle."}
+    ],
+    "measure": "Compare inquiries with completed consultations on each monthly date. Then review later procedure bookings against the original group and source. Count cancellation or rescheduling events separately so the surgeon can see how much consult capacity was actually used."
+  },
+  "approach": [
+    {"title": "Start with a surgeon and a coordinator", "body": "We ask both sides of the practice to describe one consultation from first inquiry to surgical booking. Their answers set the editorial brief, the calendar rules and the measures used to evaluate the project."},
+    {"title": "Approve the public record", "body": "Your team reviews credentials, surgeon biographies, procedures and media permissions. We build the site and coordinator handoff around those approved materials, including a clear path for existing patients to reach the practice."},
+    {"title": "Test the complete request", "body": "A demonstration request lets staff check the initial response, assignment and booking instructions. After launch the practice can review aggregate consult activity and make adjustments for the next available dates."}
+  ],
+  "question": "Which procedure would benefit most from a dedicated consultation day, and how long do patients usually take to decide?",
+  "input": "Bring the surgeon's procedure list, available consultation blocks, the coordinator's current handoff and aggregate counts of recent consults and surgical bookings. Sample schedules can use invented names."
+}

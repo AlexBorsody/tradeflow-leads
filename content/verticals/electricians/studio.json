@@ -1,0 +1,41 @@
+{
+  "brand": "Copper Relay",
+  "audience": "Electrical contractors",
+  "headline": "Help customers find the electrical work you specialize in",
+  "intro": "A commercial property manager seeking a tenant build-out and a homeowner planning an EV charger need different ways into your business. We build the brand, website, campaigns, and estimating workflow around the kinds of electrical contracts your team is equipped to take.",
+  "services": [
+    {
+      "title": "Put your installation portfolio to work",
+      "body": "Give each line of work a clear place on your website. We turn approved project photos and estimator notes into pages for panel upgrades, residential charging, or commercial fit-outs. We identify your role on each job, the territory you serve, and the right person to contact about comparable work."
+    },
+    {
+      "title": "Find customers with a specific project",
+      "body": "A homeowner searching for charger installation has different questions from a builder looking for an electrical bid. We develop separate search campaigns, referral pages, and calls to action. Your office helps us refine the targeting by flagging supply-only shoppers, out-of-area requests, and jobs outside your scope."
+    },
+    {
+      "title": "Build a better handoff to estimating",
+      "body": "Design a survey request that asks for the site address, property type, contact, and requested installation. We can scope an integration with your estimating system so commercial bid documents reach the right desk and residential requests reach the survey calendar. The licensed electrician retains the technical assessment."
+    },
+    {
+      "title": "See which surveys become accepted work",
+      "body": "Separate residential surveys from commercial bids in the reporting. We map the milestones from first inquiry through quote and acceptance, with enough detail to distinguish a return call from a second job. That lets you compare marketing sources against the work your crews eventually deliver."
+    }
+  ],
+  "example": {
+    "title": "An EV charger inquiry with a clear next visit",
+    "brief": "A residential contractor wants to offer charger surveys in selected ZIP codes. This example shows where the website can help someone request a survey and where the estimator takes responsibility for the site.",
+    "steps": [
+      {"title": "Explain the survey", "body": "The service page shows the territory and describes who attends the visit, what the electrician will assess, and when the homeowner can expect a quote. An installation example illustrates the finished work."},
+      {"title": "Send the right request", "body": "A short form records the property type, parking location, and preferred contact window. The office can identify a condo association inquiry and assign it to the appropriate estimator."},
+      {"title": "Keep ownership through the quote", "body": "After the site visit, the estimator updates the opportunity with the quote and decision date. A request for revised scope stays on that job record through installation."}
+    ],
+    "measure": "Track survey requests, completed visits, quotes, and accepted jobs by property type. Review inquiries your office declined with the campaign team to see whether the service page or geographic targeting needs a change."
+  },
+  "approach": [
+    {"title": "Set the bid criteria", "body": "We meet with the person who accepts new work and document the project types, property types, and travel limits that make a survey worth an estimator’s time."},
+    {"title": "Document a real installation", "body": "Choose a project you have permission to show. We turn the scope, finished photographs, and practical decisions into a service page a prospective customer can use to recognize a similar need."},
+    {"title": "Trace a survey request", "body": "The office rehearses a homeowner request and a commercial inquiry before launch. We check who gets each, what information travels with it, and where the team records its decision."}
+  ],
+  "question": "What would make the next ten survey requests worth sending an estimator to?",
+  "input": "Bring one residential or commercial job you want more of, your bid criteria, and your current survey request form. We can sketch the customer journey and estimate what the site and office integration require."
+}
