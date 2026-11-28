@@ -14,3 +14,43 @@
 @media(max-width:370px){.route{flex-direction:column}.route>span{transform:rotate(90deg)}.hero-actions{align-items:flex-start}.lab-controls select{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .channel-note{margin:1.4rem 0 0;color:var(--muted);font-size:.91rem}.channel-note a{font-weight:600}.desk-home .market-intro p{max-width:65ch}
+
+.recipe-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  counter-reset: recipe-step;
+}
+
+.recipe-steps li {
+  counter-increment: recipe-step;
+  position: relative;
+  padding: 1.15rem 1.2rem 1.15rem 3.6rem;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
+
+.recipe-steps li::before {
+  content: counter(recipe-step);
+  position: absolute;
+  top: 1.15rem;
+  left: 1.05rem;
+  display: grid;
+  width: 1.8rem;
+  height: 1.8rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f0d5;
+  font: 650 .8rem var(--mono);
+}
+
+.recipe-steps h3 { font-size: 1.2rem; line-height: 1.25; margin: 0 0 .4rem; }
+.recipe-steps p { font-size: .95rem; color: var(--muted); margin: 0; }
+
+@media (max-width: 680px) {
+  .recipe-steps { grid-template-columns: 1fr; }
+}
