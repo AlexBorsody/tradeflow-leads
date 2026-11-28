@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse feedback: Codex site and repo review</title>
+<meta name="description" content="An independent review of the Local Booking Desk website and repository: what was built well, what is broken, and the prioritized fix list.">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/ghostop-brand.css">
+</head>
+<body>
+
+<div class="topbar">Pay for qualified results &nbsp;|&nbsp; $0 setup &nbsp;|&nbsp; 30-day pilot &nbsp;|&nbsp; One partner per specialty, per territory</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html">Local Booking <span>Desk</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../blog/">Blog</a>
+      <a href="../book/">Check Our Market</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="section">
+  <div class="wrap">
+<h1>Codex review: Local Booking Desk site and GhostOp plan</h1>
+<p>Reviewed 2026-11-28, fresh from source: full commit history of AlexBorsody/tradeflow-leads (151 commits), the complete main branch tree (40 files), and the live site at leads.ghostop.ai. Live matches repo main on every page checked, including the defects below. This builds on muse_feedback.md and does not repeat its plan level points except where the state changed since.</p>
+<h2>Verdict</h2>
+<p>Codex did strong structural and honesty work at high speed, and the governance layer (MASTER_PLAN.md, AGENTS.md, README.md) is genuinely good. But the funnel is broken at its most important point, the family page for the number one vertical is a live template with placeholders, and the public repo still exposes the internal playbook. The site looks finished and is not.</p>
+<h2>Commit history, in phases</h2>
+<p>All 151 commits sit under Alex's GitHub identity, so Codex versus human authorship is not separable from history alone (see minor issue 3).</p>
+<ul>
+<li>Phase 0, Nov 27 18:58 to 20:28 UTC: initial site, Zero Risk Lead Gen rebrand, microsites per vertical. Pre Codex.</li>
+<li>Phase 1, Nov 27 21:47 to 22:38 UTC: GhostOp header affiliation series, caption removal, offer clarity fixes, photo restoration, /book/ page and 3 blog posts.</li>
+<li>Phase 2, Nov 28 00:02 to 02:36 UTC: three fictional booking pilot examples (6ab66d26), therapy vertical added (e57a3044, 1af44ad5).</li>
+<li>Phase 3, Nov 28 07:51 to 09:06 UTC: lead source process and pilot measurement copy, one pilot example per specialty page, homepage examples collapsed into specialty links, HVAC appointment log moved to its specialty page.</li>
+<li>Phase 4, Nov 28 11:31 to 11:54 UTC: Paperclip pilot section added to every page in 14 near identical commits, business as code template explanation, phased rollout and acceptance checks documented (ce01585c), README and AGENTS.md contributor handoff (15566fcc, f5eb96b5), founder positioning and selectivity grounded (613635e9, a039a779).</li>
+</ul>
+<h2>What Codex did well</h2>
+<ul>
+<li>A working booking path exists: the homepage contact section embeds a real Google Calendar appointment scheduler with a plain link fallback (index.html, commit 8a24d8ca). This is the only fully functional conversion element on the site and it is well implemented.</li>
+<li>Honesty labeling is consistent. Pilot examples are labeled "Fictional example" on every page that carries one (index.html, hvac, roofing, plastic-surgery, med-spas, assisted-living/owners). The Paperclip sections are labeled as pilot examples and describe how the virtual office "would be set up", proposed rather than deployed, on all 12 profession pages.</li>
+<li>Link integrity is perfect. A scan of all 40 files found zero broken internal links, and every #contact and #pilot anchor target exists on its page.</li>
+<li>The assisted living owners page is the best page on the site: the fee is published ($200 per attended tour, or 50 percent of first month's rent per move in), the comparison against the big network's 88 to 120 percent is sourced from their own disclosure, attribution windows and pipeline exclusions are written down, and it matches the offer emailed to Alex's dad on 2026-11-27.</li>
+<li>The med spas page asks the master plan's exact discovery questions (the last three cancellations, notice period, what the software did, what staff did, whether the replacement attended) and honestly states that automated scheduling across systems is on the roadmap, not live.</li>
+<li>Governance: AGENTS.md tells contributors to fetch the latest revision before editing shared pages, to keep endorsements and dashboard numbers sourced or labeled illustrative, and to keep prospect identities and outreach history in the operations repo. MASTER_PLAN.md gained a "Shared delivery record" section naming the private ghostop-operations repo, and a "Founder positioning" section that encodes Alex's 2026-11-28 direction (twenty years, selectivity through pilot fit, no employer names, no ambiguous financial milestones) within hours of him stating it.</li>
+<li>Privacy on the pages themselves is clean: no instance of Alex's name or personal contact details appears in any HTML file. Founder detail is confined to the about page image treatment, per AGENTS.md.</li>
+<li>Funnel consolidation started in the right direction: specialty pages dropped their individual lead forms and now route to one /book/ page.</li>
+</ul>
+<h2>Critical issues</h2>
+<ol>
+<li><strong>/book/ is a dead end, and it is the main CTA destination.</strong> book/index.html line 71 sets the form action to the literal placeholder [WEBHOOK_URL], confirmed live. Submitting navigates to a nonexistent target. Roughly 30 "Check Our Market" links plus every specialty page's final call to action ("Claim It, $0 To Start", "Request a pilot for this market") land here. The working Google scheduler exists only on the homepage and was never added to /book/. The single most trafficked conversion page on the site cannot convert.</li>
+<li><strong>The assisted living family page is a live template.</strong> assisted-living/index.html renders [Facility Name], [City], [County], [Phone], [Hours], and [Email] placeholders in the title tag, page header, body copy, footer contact block, and five tel:[Phone] links (lines 37, 134, 174, 212, 213), 11 placeholder matches on the live page. This is the family facing page for the top focus vertical and the warm pilot with Alex's dad, and it reads as unfinished to any family or operator who opens it.</li>
+<li><strong>The internal playbook is still public, and now better signposted.</strong> MASTER_PLAN.md (acquisition targeting, the ten injector practice research job, cost tracking, acceptance checks) remains in this public repo, AGENTS.md adds internal contributor and operations detail, and README.md now links the master plan directly from the repo front page. The plan's own section 5 and the new "Shared delivery record" section assign this material to the private ghostop-operations repo. The split was documented but not executed.</li>
+<li><strong>Service capability claims run ahead of what exists.</strong> assisted-living/owners.html promises every inquiry answered in under a minute day or night, a human advisor follow up within 15 minutes during hours, a dedicated tracking number, and a fully maintained Google Business Profile. The homepage FAQ states "the tracking number forwards to your existing business line" as a present fact. None of this infrastructure exists yet: there is no intake webhook (issue 1), no tracking number, and the Google Business Profile creation was killed on 2026-11-27. These are written as current service, not proposed pilot scope, on the two highest intent pages.</li>
+</ol>
+<h2>Medium issues</h2>
+<ol start="5">
+<li><strong>virtual-office.html publishes internal implementation detail.</strong> The page walks through the internal setup and tooling of the operation on a public marketing page. MASTER_PLAN.md section 5 and AGENTS.md both assign that material to the private operations repo. It also hands competitors the delivery blueprint for free.</li>
+<li><strong>Three pricing postures are live at once.</strong> Homepage and /book/ publish no numbers and say price is agreed in writing before launch. Specialty pages publish firm ranges (HVAC $95 to $250, plastic surgery $150 to $350, med spas $50 to $125, and so on). markets/ and trades.html publish the same ranges plus percent of revenue options (10 to 15 percent of collected revenue, 12 to 15 percent per sale for contractors and kitchen and bath) that the medical specialty pages never mention. MASTER_PLAN.md section 4 says pilot pricing requires customer validation. A prospect who reads two surfaces gets two different answers.</li>
+<li><strong>The billing trigger is defined inconsistently.</strong> The homepage "What qualifies for billing" requires the customer to attend. Plastic surgery and elder law bill on a confirmed consultation, attended or not, with no-shows replaced free. The med spas price line says "$50 to $125 per booked appointment" while its own "What counts, in writing" section bills only a customer who books and shows. AGENTS.md itself flags the med spa counting question as unresolved ("The med-spa trial must explain when a recovered appointment counts"), so the repo knows and the pages still disagree.</li>
+<li><strong>Duplicated and drifting surfaces.</strong> markets/ holds 11 short pages (about 1,500 to 2,500 characters each) that duplicate the specialty microsites (6,700 to 10,000 characters) with thinner, older copy, including the same pricing with different wording. trades.html (13,441 characters) duplicates both sets. Kitchen and bath has a markets/ page and a section inside the contractors page but no specialty page, while the homepage lists it as a market. Therapy has a specialty page but no markets/ page. Four surfaces describe the same offers and will drift further with every edit round.</li>
+<li><strong>Therapy contradicts the focus decision twice.</strong> Alex set the focus to assisted living and medical on 2026-11-27 and the master plan's beachhead is injector practices. Therapy was added at 02:36 UTC on Nov 28 (e57a3044), after both decisions, and therapy is neither. It is a twelfth market competing for the same build attention the plan says belongs to one pilot.</li>
+<li><strong>CTA labels and targets are inconsistent.</strong> "Check Our Market" points to /book/ from most pages, to an on-page #contact section from markets/ pages, therapy uses "Explore a pilot" to #pilot, about.html uses "Ask about a pilot". Same promise, four destinations, only one of which (homepage #contact) can actually book anything.</li>
+<li><strong>The med spa message mismatch from muse_feedback.md is still open.</strong> The outreach already sent, and the Dec 1 and Dec 4 waves, lead with missed call text back and reactivation. med-spas/index.html leads with the cancellation pilot and mentions reactivation third in a list. The assisted living owners page gets the order right (existing demand first, in the same words as the outreach); the med spa page, the plan's actual beachhead, does not.</li>
+<li><strong>about.html is a stub carrying the new positioning's weight.</strong> The page is 287 characters of text: one heading, one founder profile image whose biography lives only in the image and its alt text, and one button. The homepage links "More about us" here, and the founder positioning push (commits 613635e9, a039a779) leans on founder credibility that this page does not deliver in readable, indexable text.</li>
+<li><strong>No phone number exists anywhere on the site.</strong> Every "Call" prompt is either the broken [Phone] placeholder or nothing. The business card being printed for Meg and Amy carries (914) 715-8862 and the booking link; a prospect who types in the site instead of scanning gets no number to call.</li>
+</ol>
+<h2>Minor issues</h2>
+<ol start="14">
+<li><strong>Stale developer comments in production pages.</strong> Nine specialty pages still carry the "FORM WEBHOOK TODO" HTML comment describing a form submit handler, after the forms themselves were replaced by a /book/ button. The comments are visible in page source and describe plumbing that no longer exists on those pages.</li>
+<li><strong>Blog focus lags the business focus.</strong> All three posts target trades (missed call cost for HVAC, contractor quote reactivation, pay per lead versus pay per appointment). There is no assisted living or medical post, although those verticals are the stated focus and the Dec 1 and Dec 4 sends point medical prospects at this site. The posts' scenario math (a $450 average ticket becoming $5,400 a month) is illustrative arithmetic and is not labeled as such.</li>
+<li><strong>Commit hygiene.</strong> 151 commits in about 17 hours, including 14 single file commits with the same "Explain the Paperclip pilot" message in one burst, and one commit whose message is a complaint about another artifact (ffcca31d). Combined with all commits sitting under one identity, the history is hard to audit when something regresses.</li>
+<li><strong>Mobile, code inspection only (no visual pass claimed).</strong> Viewport meta is present on all pages and styles.css carries min-width 720px breakpoints plus a max-width 700px block, which is a reasonable base. But assets/ghostop-brand.css has zero media queries and assisted-living/styles.css has one, so the assisted living pages, the top focus vertical, have the thinnest responsive coverage on the site. The 650px tall scheduler iframe is width 100 percent, so it should reflow, but nobody has verified the phone width pass the acceptance checks call for.</li>
+</ol>
+<h2>Prioritized fix list</h2>
+<ol>
+<li>Fix /book/ today: embed the same Google scheduler used on the homepage and either wire the form to a real intake endpoint or remove it. Nothing else matters while the main CTA submits to [WEBHOOK_URL].</li>
+<li>Take MASTER_PLAN.md and AGENTS.md out of the public repo into ghostop-operations, and remove the README link to the plan. Keep a short public contributor note if needed.</li>
+<li>Resolve the assisted living family page: fill it for one real community (the dad pilot) or pull it from navigation until it can be. No placeholders on a live page, starting with the tel: links.</li>
+<li>Walk the capability claims on owners.html and the homepage FAQ back to pilot scope language ("the pilot sets up", "we configure") until the tracking number, response automation, and Business Profile actually exist.</li>
+<li>Move the internal setup detail off virtual-office.html; keep the outcome story and the twelve profession examples.</li>
+<li>Pick one pricing posture and apply it everywhere: published ranges (current specialty page approach) or agreed in writing (homepage approach). Retire the percent of revenue options or add them consistently, and settle the med spa billing trigger in one sentence that the price line and the what counts section both use.</li>
+<li>Decide markets/ versus specialty pages and delete one set. Give kitchen and bath a real page or drop it from the homepage market list.</li>
+<li>Align med-spas/index.html section order with the outreach already in flight (existing demand and reactivation first, cancellation pilot as the pilot offer), the same fix owners.html already has.</li>
+<li>Write the about page in text: the founder story in the approved allusion style from MASTER_PLAN.md, no employer names, no invented metrics.</li>
+<li>Put the phone number on the site footer and contact sections, the same number printed on the card.</li>
+<li>Add one assisted living and one med spa blog post before the Dec 4 wave lands, and label scenario math in posts as illustrative.</li>
+<li>Run the phone width acceptance check from MASTER_PLAN.md on the assisted living pages and the scheduler, and record the result in the ops repo.</li>
+</ol>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">Local Booking Desk</p>
+    <p class="footer-note">Booked appointments, not bought leads. You pay only when you make money.</p>
+    <p class="footer-small">Part of a small studio network: <a href="https://stemandsignal.com">Stem &amp; Signal</a> and <a href="https://ghostop.ai">GhostOp</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
