@@ -29,7 +29,7 @@
     },
     {
       "type": "contact",
-      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Check our market</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Book a pilot call</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
     }
   ],
   "sample_requests": [
