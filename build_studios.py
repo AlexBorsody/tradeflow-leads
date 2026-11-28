@@ -240,6 +240,7 @@ def build_studios(export=None):
             assets = directory / "assets"
             assets.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / "assets/studios/studio.css", assets / "studio.css")
+            shutil.copyfile(ROOT / "assets/studios/tampa-bay.svg", assets / "tampa-bay.svg")
             if slug in credits:
                 (assets / "photos").mkdir(exist_ok=True)
                 shutil.copyfile(credits_file.parent / f"{slug}.webp", assets / "photos" / f"{slug}.webp")

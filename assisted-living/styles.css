@@ -260,3 +260,5 @@ section { padding: 44px 0; }
   .lead-form .btn { width: auto; }
   .split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: start; }
 }
+
+.agency-route {background:#eff4ee;border-bottom:1px solid #c7d6cb}.agency-route .wrap {padding-block:.65rem}.agency-route a {color:#254a40;text-decoration:underline;text-underline-offset:.2em;font:600 .94rem/1.45 system-ui,sans-serif}

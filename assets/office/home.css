@@ -33,3 +33,6 @@
 .pitch-list details > p, .pitch-links { margin: .1rem 1rem .65rem 2.25rem; font-size: .93rem; }
 .pitch-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: 1rem; }
 .pitch-links a { font-weight: 600; text-underline-offset: .18em; }
+
+.hero-copy > .desk-label { flex-wrap: wrap; }
+.hero-copy > .desk-label img { width: 143px; height: auto; }

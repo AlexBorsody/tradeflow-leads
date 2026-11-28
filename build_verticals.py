@@ -29,7 +29,7 @@ def render_dashboard(requests):
     )
 
 
-def render_agency_pages(output, agency, dashboard, studio_link):
+def render_agency_pages(output, agency, dashboard, studio_link, agency_services):
     template = Template((ROOT / "templates/agency-page.html").read_text())
     base = "/" + output.parent.relative_to(ROOT).as_posix() + "/"
     home = base if output.name == "index.html" else base + output.name
@@ -64,7 +64,7 @@ def render_agency_pages(output, agency, dashboard, studio_link):
     ]
     for title, headline, description, body in pages:
         page = template.substitute(title=title, headline=headline, description=description,
-                                   body=body, specialty=a["specialty"], home=home, links=links)
+                                   body=body, specialty=a["specialty"], home=home, links=links, agency_services=agency_services)
         (output.parent / routes[title]).write_text(page)
     return links, home
 
@@ -86,12 +86,17 @@ def build():
         url = studio_address(source.parent.name, active)
         fields["studio_link"] = (f'<a href="{escape(url)}">Explore {escape(studio["brand"])}, '
                                  f'the full-service agency for {escape(studio["audience"].lower())}</a>')
-        links, home = render_agency_pages(output, fields["agency"], fields["dashboard"], fields["studio_link"])
+        fields["agency_services"] = (f'<a href="{escape(url)}services/">Explore our full agency services for '
+                                    f'{escape(studio["audience"].lower())} <span aria-hidden="true">→</span></a>')
+        links, home = render_agency_pages(output, fields["agency"], fields["dashboard"], fields["studio_link"], fields["agency_services"])
         fields["navigation"] = links
         fields["home"] = home
         fields["specialty"] = escape(fields["agency"]["specialty"])
         page = template.substitute(fields).replace('href="/book/"', 'href="pilot.html"')
         output.write_text(page)
+        # Older printed and shared links must still reach the assisted living sales page.
+        if source.parent.name == "assisted-living":
+            output.with_name("owners.html").write_text(page)
     build_studios()
 
 if __name__ == "__main__":

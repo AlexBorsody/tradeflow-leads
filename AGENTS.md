@@ -3,3 +3,5 @@
 Fetch main before editing. Keep the homepage cross-market and specialty examples on their own pages. Preserve printed URLs and the GhostOp affiliation. Use approved artwork and verified claims. Label illustrations and proposed integrations. Keep outreach records, test reports and the operating plan in the private operations repository.
 
 Check links, anchors, booking and mobile layout before publishing.
+
+Homepage market tiles open the matching booking vertical. Keep all-market and agency-directory links off vertical pages. Link to the matching full-service studio from each vertical page. Keep directory links off the homepage and preserve legacy assisted living URLs.
