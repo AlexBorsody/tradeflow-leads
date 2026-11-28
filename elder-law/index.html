@@ -3,6 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elder Law and Estate Planning | GhostOp Booking Desk</title><meta name="description" content="Follow up on scheduling requests that have already reached your office. Your firm handles conflicts checks, legal questions and urgent deadlines before a meeting is confirmed.">
 <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="/assets/ghostop-brand.css">
+<link rel="stylesheet" href="/assets/dashboard.css"><script defer src="/assets/dashboard.js"></script>
 </head><body>
 <header class="site-header"><div class="wrap header-inner">
 <div class="ghostop-brand-group"><a class="logo" href="/">GhostOp Booking <span>Desk</span></a>
@@ -17,6 +18,23 @@
 <section class="section section-alt" id="virtual-office"><div class="wrap">
 <p class="eyebrow">Virtual Office · Example workflow</p>
 <h2>Schedule an estate-planning consultation</h2><p>The firm clears conflicts and marks an inquiry ready for scheduling. The agent then offers an attorney’s available consultation time and records attendance. Legal advice and case acceptance stay with the attorney.</p>
+<details class="office-preview" id="dashboard">
+<summary>Explore the client dashboard</summary>
+<div class="office-panel">
+<p class="office-kicker">Client dashboard · Fictional weekly sample</p>
+<h3>Inquiry pipeline</h3>
+<div class="office-metrics"><div><strong>5</strong><span>Inquiries</span></div><div><strong>2</strong><span>Awaiting booking</span></div><div><strong>1</strong><span>Scheduled</span></div><div><strong>2</strong><span>Attended</span></div></div>
+<label hidden class="office-filter">Show leads <select><option>All stages</option><option>New</option><option>Following up</option><option>Scheduled</option><option>Attended</option></select></label>
+<div class="office-scroll" role="region" aria-label="Sample lead records" tabindex="0">
+<table><thead><tr><th>Lead</th><th>Request</th><th>Source</th><th>Stage</th><th>Next step</th></tr></thead><tbody><tr data-stage="New"><th scope="row">#101</th><td>Estate planning consultation</td><td>Search</td><td>New</td><td>Check fit</td></tr>
+<tr data-stage="Following up"><th scope="row">#102</th><td>Trust review</td><td>Referral</td><td>Following up</td><td>Await reply</td></tr>
+<tr data-stage="Scheduled"><th scope="row">#103</th><td>Planning intake</td><td>Website</td><td>Scheduled</td><td>Confirm time</td></tr>
+<tr data-stage="Attended"><th scope="row">#104</th><td>Estate planning consultation</td><td>Search</td><td>Attended</td><td>Review outcome</td></tr>
+<tr data-stage="Attended"><th scope="row">#105</th><td>Trust review</td><td>Referral</td><td>Attended</td><td>Review outcome</td></tr></tbody></table>
+</div>
+<p><strong>Sources this week</strong> · Search (2) · Referral (2) · Website (1)</p>
+</div></details>
+
 </div></section>
 <section class="section" id="how"><div class="wrap"><h2>Estate planning consultations</h2><div class="grid grid-2"><div class="card"><h3>First conversation</h3><p>Identify the requested service and jurisdiction without collecting confidential case details.</p></div><div class="card"><h3>Booking handoff</h3><p>Have the firm complete its conflict check before confirming the consultation.</p></div></div></div></section>
 <section class="section section-alt" id="what-counts"><div class="wrap">

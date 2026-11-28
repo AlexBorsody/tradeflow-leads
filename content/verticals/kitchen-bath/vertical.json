@@ -21,5 +21,10 @@
       "type": "section-3",
       "html": "<section class=\"section\"><div class=\"wrap\"><h2>Kitchen and bath pilot questions</h2><details><summary>Do showroom visits count?</summary><p>Agree on the appointment type before the pilot. Product-only shoppers fall outside the design consultation offer.</p></details><details><summary>How do we track longer projects?</summary><p>Review consultation dates and attendance each week. Record signed work separately when it closes.</p></details></div></section>"
     }
+  ],
+  "sample_requests": [
+    "Kitchen design visit",
+    "Bath remodel estimate",
+    "Showroom consultation"
   ]
 }

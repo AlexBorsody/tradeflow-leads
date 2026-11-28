@@ -3,6 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Electricians | GhostOp Booking Desk</title><meta name="description" content="Use open requests for one type of electrical work. Match the property and project to the electrician’s service area and survey windows.">
 <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="/assets/ghostop-brand.css">
+<link rel="stylesheet" href="/assets/dashboard.css"><script defer src="/assets/dashboard.js"></script>
 </head><body>
 <header class="site-header"><div class="wrap header-inner">
 <div class="ghostop-brand-group"><a class="logo" href="/">GhostOp Booking <span>Desk</span></a>
@@ -17,6 +18,23 @@
 <section class="section section-alt" id="virtual-office"><div class="wrap">
 <p class="eyebrow">Virtual Office · Example workflow</p>
 <h2>Book EV charger site surveys</h2><p>An intake agent records the property ZIP and requested installation date. A scheduler offers a survey with the designated estimator. The electrician determines technical feasibility during the visit.</p>
+<details class="office-preview" id="dashboard">
+<summary>Explore the client dashboard</summary>
+<div class="office-panel">
+<p class="office-kicker">Client dashboard · Fictional weekly sample</p>
+<h3>Inquiry pipeline</h3>
+<div class="office-metrics"><div><strong>5</strong><span>Inquiries</span></div><div><strong>2</strong><span>Awaiting booking</span></div><div><strong>1</strong><span>Scheduled</span></div><div><strong>2</strong><span>Attended</span></div></div>
+<label hidden class="office-filter">Show leads <select><option>All stages</option><option>New</option><option>Following up</option><option>Scheduled</option><option>Attended</option></select></label>
+<div class="office-scroll" role="region" aria-label="Sample lead records" tabindex="0">
+<table><thead><tr><th>Lead</th><th>Request</th><th>Source</th><th>Stage</th><th>Next step</th></tr></thead><tbody><tr data-stage="New"><th scope="row">#101</th><td>EV charger survey</td><td>Search</td><td>New</td><td>Check fit</td></tr>
+<tr data-stage="Following up"><th scope="row">#102</th><td>Panel upgrade</td><td>Referral</td><td>Following up</td><td>Await reply</td></tr>
+<tr data-stage="Scheduled"><th scope="row">#103</th><td>Rewiring estimate</td><td>Website</td><td>Scheduled</td><td>Confirm time</td></tr>
+<tr data-stage="Attended"><th scope="row">#104</th><td>EV charger survey</td><td>Search</td><td>Attended</td><td>Review outcome</td></tr>
+<tr data-stage="Attended"><th scope="row">#105</th><td>Panel upgrade</td><td>Referral</td><td>Attended</td><td>Review outcome</td></tr></tbody></table>
+</div>
+<p><strong>Sources this week</strong> · Search (2) · Referral (2) · Website (1)</p>
+</div></details>
+
 </div></section>
 <section class="section" id="how"><div class="wrap"><h2>Electrical service visits</h2><div class="grid grid-2"><div class="card"><h3>First conversation</h3><p>Record the requested work, from a panel estimate to a fixture installation.</p></div><div class="card"><h3>Booking handoff</h3><p>Confirm property access and assign the right appointment length.</p></div></div></div></section>
 <section class="section section-alt" id="what-counts"><div class="wrap">

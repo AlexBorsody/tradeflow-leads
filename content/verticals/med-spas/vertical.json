@@ -44,5 +44,12 @@
       "type": "contact",
       "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\"><h2>Bring three gaps from one service</h2><p>Pick a service, such as facials or laser hair removal. Bring the appointment length, notice given and whether each opening refilled. Counts and timings are enough for a first conversation.</p><a class=\"btn\" href=\"/book/\">Discuss a med-spa pilot</a></div></section>"
     }
+  ],
+  "sample_requests": [
+    "Laser hair removal",
+    "Facial",
+    "Body contouring",
+    "Skin consultation",
+    "Injector follow-up"
   ]
 }

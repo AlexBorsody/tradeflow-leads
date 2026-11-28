@@ -55,5 +55,10 @@
       "type": "start",
       "html": "<section id=\"start\">\n    <div class=\"wrap\">\n      <h2>Start with one location</h2>\n      <p>Your market is either open, or it goes to the community down the road. Tell us the location, current occupancy, and who confirms tours. We reply with the tracking setup and a 30 day pilot plan for that building, with the fee confirmed in writing.</p>\n      <p>\n        <a class=\"btn\" href=\"/book/\">Ask about a community pilot</a>\n      </p>\n      <p class=\"form-note\">$0 to join. $0 per lead. Choose a qualified attended tour fee or an attributed move-in fee. Pilot availability is limited to one community per market at a time.</p>\n    </div>\n  </section>"
     }
+  ],
+  "sample_requests": [
+    "Family tour",
+    "Private suite tour",
+    "Second family visit"
   ]
 }

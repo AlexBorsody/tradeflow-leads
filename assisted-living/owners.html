@@ -3,6 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For Facility Owners | GhostOp Booking Desk for Assisted Living</title><meta name="description" content="GhostOp Booking Desk for assisted living communities. Pay only per qualified tour or per move-in, with the fee published up front. A 30-day pilot with written terms.">
 <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="/assets/ghostop-brand.css">
+<link rel="stylesheet" href="/assets/dashboard.css"><script defer src="/assets/dashboard.js"></script>
 </head><body>
 <header class="site-header"><div class="wrap header-inner">
 <div class="ghostop-brand-group"><a class="logo" href="/">GhostOp Booking <span>Desk</span></a>
@@ -30,6 +31,23 @@
 <section class="section section-alt" id="virtual-office"><div class="wrap">
 <p class="eyebrow">Virtual Office · Example workflow</p>
 <h2>Fill a family tour opening</h2><p>A coordinator matches a family’s preferred location and tour time to the community’s calendar. The report distinguishes a scheduled tour from an attended tour. Admissions staff handle care and placement decisions.</p>
+<details class="office-preview" id="dashboard">
+<summary>Explore the client dashboard</summary>
+<div class="office-panel">
+<p class="office-kicker">Client dashboard · Fictional weekly sample</p>
+<h3>Inquiry pipeline</h3>
+<div class="office-metrics"><div><strong>5</strong><span>Inquiries</span></div><div><strong>2</strong><span>Awaiting booking</span></div><div><strong>1</strong><span>Scheduled</span></div><div><strong>2</strong><span>Attended</span></div></div>
+<label hidden class="office-filter">Show leads <select><option>All stages</option><option>New</option><option>Following up</option><option>Scheduled</option><option>Attended</option></select></label>
+<div class="office-scroll" role="region" aria-label="Sample lead records" tabindex="0">
+<table><thead><tr><th>Lead</th><th>Request</th><th>Source</th><th>Stage</th><th>Next step</th></tr></thead><tbody><tr data-stage="New"><th scope="row">#101</th><td>Family tour</td><td>Search</td><td>New</td><td>Check fit</td></tr>
+<tr data-stage="Following up"><th scope="row">#102</th><td>Private suite tour</td><td>Referral</td><td>Following up</td><td>Await reply</td></tr>
+<tr data-stage="Scheduled"><th scope="row">#103</th><td>Second family visit</td><td>Website</td><td>Scheduled</td><td>Confirm time</td></tr>
+<tr data-stage="Attended"><th scope="row">#104</th><td>Family tour</td><td>Search</td><td>Attended</td><td>Review outcome</td></tr>
+<tr data-stage="Attended"><th scope="row">#105</th><td>Private suite tour</td><td>Referral</td><td>Attended</td><td>Review outcome</td></tr></tbody></table>
+</div>
+<p><strong>Sources this week</strong> · Search (2) · Referral (2) · Website (1)</p>
+</div></details>
+
 </div></section>
 <section class="section"><div class="wrap"><h2>Family tours and move-ins</h2><div class="grid grid-2"><div class="card"><h3>First conversation</h3><p>Confirm the family’s preferences, move timeline, and interest in touring the community.</p></div><div class="card"><h3>Booking handoff</h3><p>Coordinate with admissions and record attendance and any eventual move-in.</p></div></div></div></section>
 <section class="section-white">
