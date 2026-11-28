@@ -76,7 +76,8 @@ const workflow = {
     "Sample inquiries": {main: [[{node: "Apply booking rules", type: "main", index: 0}]]}
   }
 };
+// The homepage download link was removed (owner, 2026-11-28); guard so the demo still renders without it.
 const download = document.querySelector("#download-flow");
-download.href = URL.createObjectURL(new Blob([JSON.stringify(workflow, null, 2)], {type: "application/json"}));
+if (download) download.href = URL.createObjectURL(new Blob([JSON.stringify(workflow, null, 2)], {type: "application/json"}));
 for (const el of document.querySelectorAll("[data-enhanced]")) el.hidden = false;
 render(0, true);
