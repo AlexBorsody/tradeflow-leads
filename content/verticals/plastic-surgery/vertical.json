@@ -25,7 +25,7 @@
     },
     {
       "type": "pricing",
-      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$120 per qualified, attended consultation</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">Free right now</p><p>We are not charging while we win our first customers. There is no setup fee and no per-appointment fee. If we ever propose a price, you see it in writing first and can say no. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
     },
     {
       "type": "faq",

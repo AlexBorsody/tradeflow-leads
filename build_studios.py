@@ -145,7 +145,9 @@ def work_body(studio, paths, demo, dashboard, office):
 def studio_body(studio, paths, leads):
     return (pagehead("About the studio", studio["brand"], "A GhostOp agency for " + studio["audience"].lower() + ".")
             + '<section class="slab"><div class="frame split"><div><h2>The team behind the work</h2></div>'
-            + '<div><p>Alex Borsody built a digital agency helping businesses acquire customers through search. '
+            # Privacy: keep the founder unnamed here. The published pages were already changed
+            # by hand; this keeps a rebuild from putting the name back.
+            + '<div><p>The studio founder built a digital agency helping businesses acquire customers through search. '
             + 'His software integration work in utilities brings a second skill to the studio: tracing what happens '
             + 'when a request crosses a website, an inbox and a scheduling system.</p>'
             + '<p class="actions">' + link("https://ghostop.ai/", "Explore GhostOp’s technical work")
