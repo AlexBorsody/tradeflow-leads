@@ -45,6 +45,12 @@ def render_agency_pages(output, agency, dashboard, studio_link):
                    '<a href="/#virtual-office">See the virtual office in action</a></p>'
                    f'<a class="btn" href="{base}pilot.html">Discuss a campaign</a>'
                    f'<p>{studio_link}</p>')
+    acquisition += ('<details class="pilot-terms"><summary>What if our team already works these inquiries?</summary>'
+                    '<p>Start with three recent requests and check the current owner, last contact and appointment record. '
+                    'If your team already follows through and the visits happen, we pass on recovery. '
+                    'Where a gap remains, the pilot gives one desk daily ownership and a written attendance rule. '
+                    'Follow-up ends on reply, opt-out or the agreed end date. Extending a sequence beyond the '
+                    '30-day pilot requires continued terms.</p></details>')
     booking = (f'<p class="section-lead">{a["prepare"]}</p>'
                '<p>We’ll choose one service, one source of demand and one outcome to measure. '
                'Bring aggregate figures and leave individual client details out of the booking.</p>'
