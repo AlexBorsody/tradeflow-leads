@@ -1,6 +1,6 @@
 {
   "path": "electricians/index.html",
-  "title": "Electricians | GhostOp Booking Desk",
+  "title": "Electricians | Pro Booking Desk",
   "description": "Use open requests for one type of electrical work. Match the property and project to the electrician’s service area and survey windows.",
   "stylesheet": "../styles.css",
   "office_title": "Book EV charger site surveys",
@@ -36,5 +36,12 @@
     "EV charger survey",
     "Panel upgrade",
     "Rewiring estimate"
-  ]
+  ],
+  "agency": {
+    "specialty": "Electrical Contractor",
+    "headline": "Get qualified site surveys for installation work",
+    "acquisition": "An EV charger installation often starts with questions about the parking location and panel. Explain the survey process and let the homeowner request a visit for the specific installation they need.",
+    "handoff": "Keep the electrician responsible for technical assessment. Track survey attendance, quotes and completed installations by service so panel upgrades and charger jobs can be evaluated independently.",
+    "prepare": "Bring your target installation type, survey windows and recent quote acceptance counts."
+  }
 }

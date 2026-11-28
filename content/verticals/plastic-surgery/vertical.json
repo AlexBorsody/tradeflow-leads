@@ -1,6 +1,6 @@
 {
   "path": "plastic-surgery/index.html",
-  "title": "Plastic Surgery | GhostOp Booking Desk",
+  "title": "Plastic Surgery | Pro Booking Desk",
   "description": "Start with people who asked for a consultation and never chose a time. Your coordinator sets the surgeon, appointment length and available consult days.",
   "stylesheet": "../styles.css",
   "office_title": "Recover a surgeon’s consultation opening",
@@ -40,5 +40,12 @@
     "First consultation",
     "Consultation reschedule",
     "Surgeon consultation"
-  ]
+  ],
+  "agency": {
+    "specialty": "Plastic Surgery",
+    "headline": "Fill the surgeon’s consult days with relevant inquiries",
+    "acquisition": "A patient researching eyelid surgery has different questions from someone considering a body procedure. A procedure-specific page can introduce the surgeon, describe the consultation and explain the next step in the practice’s own terms.",
+    "handoff": "Route scheduling questions to the coordinator and clinical questions to the care team. Review consults attended and procedures scheduled separately, allowing for the time patients take to decide.",
+    "prepare": "Bring one procedure, the next available consult dates and recent inquiry-to-consult counts."
+  }
 }

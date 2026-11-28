@@ -1,6 +1,6 @@
 {
   "path": "elder-law/index.html",
-  "title": "Elder Law and Estate Planning | GhostOp Booking Desk",
+  "title": "Elder Law and Estate Planning | Pro Booking Desk",
   "description": "Follow up on scheduling requests that have already reached your office. Your firm handles conflicts checks, legal questions and urgent deadlines before a meeting is confirmed.",
   "stylesheet": "../styles.css",
   "office_title": "Schedule an estate-planning consultation",
@@ -36,5 +36,12 @@
     "Estate planning consultation",
     "Trust review",
     "Planning intake"
-  ]
+  ],
+  "agency": {
+    "specialty": "Elder Law",
+    "headline": "Help families find the right first meeting",
+    "acquisition": "An adult child arranging care for a parent and a couple updating an estate plan have different reasons for calling. Give each a clear description of the firm’s services, meeting format and intake contact.",
+    "handoff": "The intake team confirms the matter and runs its own conflicts check. Follow the original inquiry through consultation and engagement so the firm can see which matters its marketing actually attracts.",
+    "prepare": "Bring one matter type, the firm’s intake steps and a count of consultations that became engagements."
+  }
 }

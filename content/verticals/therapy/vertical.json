@@ -1,6 +1,6 @@
 {
   "path": "therapy/index.html",
-  "title": "Therapy Practice Scheduling | GhostOp Booking Desk",
+  "title": "Therapy Practice Scheduling | Pro Booking Desk",
   "description": "Administrative intake follow-up and introductory-call scheduling for therapy practices.",
   "stylesheet": "../styles.css",
   "office_title": "Offer an earlier introductory call",
@@ -22,5 +22,12 @@
     "Introductory call",
     "Availability inquiry",
     "Telehealth introduction"
-  ]
+  ],
+  "agency": {
+    "specialty": "Therapy Practice",
+    "headline": "Make it easier to find an available first call",
+    "acquisition": "A prospective client may need an evening appointment, a telehealth option or a particular payment arrangement. Publish those practical details beside the introductory-call request so people can judge fit before contacting the practice.",
+    "handoff": "The desk routes scheduling requests by availability and format. Clinicians handle clinical fit. Review inquiry volume, introductory calls attended and available capacity without collecting clinical histories in marketing tools.",
+    "prepare": "Bring the appointment formats you offer, hours accepting new clients and aggregate first-call counts."
+  }
 }

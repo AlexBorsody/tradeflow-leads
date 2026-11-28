@@ -1,6 +1,6 @@
 {
   "path": "contractors/index.html",
-  "title": "Contractors and Remodeling | GhostOp Booking Desk",
+  "title": "Contractors and Remodeling | Pro Booking Desk",
   "description": "Start with project inquiries that have scope and an address but no visit on the calendar. Set the job types, project size and neighborhoods your crew can take.",
   "stylesheet": "../styles.css",
   "office_title": "Keep one crew’s estimate calendar useful",
@@ -44,5 +44,12 @@
     "Project walkthrough",
     "Addition estimate",
     "Renovation consultation"
-  ]
+  ],
+  "agency": {
+    "specialty": "Contractor",
+    "headline": "Put viable projects on the estimator’s calendar",
+    "acquisition": "Show completed work that matches the project size you want next. Pair each example with the scope, service area and a walkthrough request that asks what the owner wants to change.",
+    "handoff": "Qualify for scope, ownership and timing before assigning the estimator. Follow the project from walkthrough to proposal to signed contract, even when the decision takes several months.",
+    "prepare": "Bring a representative finished project, your preferred contract range and estimator availability."
+  }
 }

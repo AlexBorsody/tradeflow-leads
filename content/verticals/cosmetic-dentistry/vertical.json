@@ -1,6 +1,6 @@
 {
   "path": "cosmetic-dentistry/index.html",
-  "title": "Cosmetic Dentistry and Implants | GhostOp Booking Desk",
+  "title": "Cosmetic Dentistry and Implants | Pro Booking Desk",
   "description": "A cancellation can leave a gap that a hygiene appointment cannot fill. Start with one implant or cosmetic consultation type and the chair time your practice has available.",
   "stylesheet": "../styles.css",
   "office_title": "Match a cosmetic consultation to chair time",
@@ -40,5 +40,12 @@
     "Veneer consultation",
     "Smile design visit",
     "Whitening consultation"
-  ]
+  ],
+  "agency": {
+    "specialty": "Cosmetic Dentistry",
+    "headline": "Reach patients ready to discuss a new smile",
+    "acquisition": "An implant inquiry often starts with a question about cost. A veneer inquiry may start with a photo. Give each treatment its own consultation path, with practice-approved answers and a clear first appointment.",
+    "handoff": "Track which inquiries reach the treatment coordinator, which patients attend and which plans they accept. An accepted treatment plan may span several visits, so count the patient acquisition once.",
+    "prepare": "Bring one treatment type, consultation capacity and aggregate counts of attended consults and accepted plans."
+  }
 }

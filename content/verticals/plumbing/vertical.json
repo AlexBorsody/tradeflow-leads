@@ -1,6 +1,6 @@
 {
   "path": "plumbing/index.html",
-  "title": "Plumbing | GhostOp Booking Desk",
+  "title": "Plumbing | Pro Booking Desk",
   "description": "Start with estimate requests for one service, such as water-heater replacement. Your dispatcher chooses which ZIP codes and visit lengths fit the route.",
   "stylesheet": "../styles.css",
   "office_title": "Group planned plumbing estimates by route",
@@ -36,5 +36,12 @@
     "Water heater replacement",
     "Repiping estimate",
     "Sewer inspection"
-  ]
+  ],
+  "agency": {
+    "specialty": "Plumbing",
+    "headline": "Build demand for planned plumbing work",
+    "acquisition": "A homeowner comparing tankless water heaters needs a different booking path from an emergency caller. Show which installations you handle, where crews travel and what an estimate visit includes.",
+    "handoff": "Group planned estimates by route. Match completed visits to accepted quotes and installations, and keep emergency dispatch on its existing line.",
+    "prepare": "Bring one installation category, dispatch zones and the number of estimates that became jobs."
+  }
 }

@@ -1,6 +1,6 @@
 {
   "path": "hvac/index.html",
-  "title": "HVAC | GhostOp Booking Desk",
+  "title": "HVAC | Pro Booking Desk",
   "description": "Choose one service area and a list of open replacement quotes. Your comfort adviser keeps ownership of active conversations and sets the hours available for estimates.",
   "stylesheet": "../styles.css",
   "office_title": "Fill a replacement-estimate window",
@@ -48,5 +48,12 @@
     "System replacement",
     "Heat pump estimate",
     "AC installation"
-  ]
+  ],
+  "agency": {
+    "specialty": "HVAC",
+    "headline": "Win replacement estimates your crew can serve",
+    "acquisition": "A homeowner comparing heat pumps needs different information from someone seeking an emergency repair. A replacement campaign should name the systems, service area and estimate process before offering an adviser visit.",
+    "handoff": "Keep existing proposals with the adviser who priced them. Report on attended estimates, proposals issued and installations sold so returning calls do not inflate new demand.",
+    "prepare": "Bring a replacement service area, adviser availability and recent estimate-to-install counts."
+  }
 }

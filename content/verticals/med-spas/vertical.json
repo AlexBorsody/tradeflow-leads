@@ -1,6 +1,6 @@
 {
   "path": "med-spas/index.html",
-  "title": "Med Spas | GhostOp Booking Desk",
+  "title": "Med Spas | Pro Booking Desk",
   "description": "See how a med spa can match an opening to the right service, provider, room and waitlist guest. Explore facials, laser appointments, consultations and injectables.",
   "stylesheet": "../styles.css",
   "office_title": "A laser appointment opens at 2 p.m. What happens next?",
@@ -51,5 +51,12 @@
     "Body contouring",
     "Skin consultation",
     "Injector follow-up"
-  ]
+  ],
+  "agency": {
+    "specialty": "Med Spa",
+    "headline": "Turn treatment interest into a first visit",
+    "acquisition": "Someone looking for laser hair removal wants to know which areas you treat, who performs the service and how to book a consultation. Build that path separately from the facial menu or the body-contouring package.",
+    "handoff": "A guest who clicks the booking link but still has a question should reach the coordinator familiar with that service. Track consult attendance and subsequent purchases separately from returning guests moving an appointment.",
+    "prepare": "Bring the service menu, one room’s availability and the number of first consultations that led to a treatment."
+  }
 }

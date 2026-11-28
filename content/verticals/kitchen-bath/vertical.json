@@ -1,6 +1,6 @@
 {
   "path": "markets/kitchen-bath/index.html",
-  "title": "Kitchen & bath remodeling appointment booking | GhostOp Booking Desk",
+  "title": "Kitchen & bath remodeling appointment booking | Pro Booking Desk",
   "description": "Fill a kitchen design consultation",
   "stylesheet": "../../styles.css",
   "office_title": "Fill a kitchen design consultation",
@@ -26,5 +26,12 @@
     "Kitchen design visit",
     "Bath remodel estimate",
     "Showroom consultation"
-  ]
+  ],
+  "agency": {
+    "specialty": "Kitchen & Bath",
+    "headline": "Win design consultations for projects worth quoting",
+    "acquisition": "A homeowner planning a full kitchen remodel wants to see layouts, cabinetry choices and finished spaces. Build a project page around a real renovation and invite the homeowner to discuss their room with a designer.",
+    "handoff": "Capture the room, rough scope and desired start date. Track showroom meetings separately from in-home design visits, then reconnect the proposal and signed work to the original inquiry.",
+    "prepare": "Bring a kitchen or bath project you want to repeat, a designer’s calendar and recent proposal outcomes."
+  }
 }
