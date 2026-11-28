@@ -51,3 +51,7 @@ flowchart TD
 Website copy and acceptance checks live here. The private operations repo holds HANDOFF.md for delivery status, COMPETITORS.md for source-backed reuse decisions and PROCESS.md for the acquisition and recovery paths. Both repos have AGENTS.md entry points. Update the applicable record with the commit and observed outcome when a test, deployment, outreach send or pilot finishes.
 
 Sequence the work as public content, our own acquisition, first signed pilot, measured client delivery, then template reuse. Keep proposed pilot terms distinct from signed offers. Business cards follow verified domain, inbox, booking and contact routing.
+
+## Founder positioning
+
+Lead with twenty years of experience spanning local search, agency ownership, startup founding, applied AI and critical systems. Use the founder profile artwork for identifying detail. Express selectivity through pilot fit and direct evidence. Keep employer names, implied endorsements and ambiguous financial milestones out of public claims.
