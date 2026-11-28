@@ -8,6 +8,8 @@ Each full-service studio has its own `studio.json` beside the specialty record. 
 
 Keep every agency microsite under `/agencies/<specialty>/` on probookingdesk.com. The homepage tiles open the booking sales pages. Each sales page links directly to its matching agency. Keep `content/active-studio-hosts.json` empty.
 
+Homepage specialty picker (`index.html`, `details.specialty-picker`; styles in `assets/office/home.css`). Owner decision, 2026-11-28: keep the tiles collapsed so they do not fill the page, but make the closed state stand out. The summary is a full-width navy band with a "Pick your specialty" label, the "Explore specialties" heading, a one-line list of the verticals and an orange Show/Hide button. If you add or remove a vertical tile, update that one-line list too.
+
 ## Current offer: free
 
 Owner decision, 2026-11-28: nothing is charged while the first customers are won. The $120 per shown appointment and the assisted-living tour and move-in fees are withdrawn. Every pricing section, the homepage pilot terms, the blog comparison and the top bar now say the desk is free right now. The wording was changed in `content/verticals/` and in the published pages together, so a rebuild keeps it. Do not publish a price again without the owner's say-so. A second pass the same day removed leftover fee language that contradicted the free offer: the homepage hero ("You pay per qualified visit"), the "Pay for verified attendance" step, the booking page, blog footers and the assisted-living pages (fee disclosure, invoicing and billing wording). Phrases that say something is not charged, such as "no setup fee", were kept.
