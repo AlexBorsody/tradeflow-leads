@@ -8,8 +8,6 @@ We get you booked jobs. You pay only when you make money. No retainer, no ad spe
 
 - Main site: https://alexborsody.github.io/tradeflow-leads/
 - Trades: https://alexborsody.github.io/tradeflow-leads/trades.html
-- Assisted living (families): https://alexborsody.github.io/tradeflow-leads/assisted-living/
-- Assisted living (owners): https://alexborsody.github.io/tradeflow-leads/assisted-living/owners.html
 
 ## Layout
 
