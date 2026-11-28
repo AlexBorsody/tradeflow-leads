@@ -10,7 +10,7 @@ For independent hosting, run `python3 build_studios.py --export /tmp/ghostop-stu
 
 ## Current offer: free
 
-Owner decision, 2026-11-28: nothing is charged while the first customers are won. The $120 per shown appointment and the assisted-living tour and move-in fees are withdrawn. Every pricing section, the homepage pilot terms, the blog comparison and the top bar now say the desk is free right now. The wording was changed in `content/verticals/` and in the published pages together, so a rebuild keeps it. Do not publish a price again without the owner's say-so.
+Owner decision, 2026-11-28: nothing is charged while the first customers are won. The $120 per shown appointment and the assisted-living tour and move-in fees are withdrawn. Every pricing section, the homepage pilot terms, the blog comparison and the top bar now say the desk is free right now. The wording was changed in `content/verticals/` and in the published pages together, so a rebuild keeps it. Do not publish a price again without the owner's say-so. A second pass the same day removed leftover fee language that contradicted the free offer: the homepage hero ("You pay per qualified visit"), the "Pay for verified attendance" step, the booking page, blog footers and the assisted-living pages (fee disclosure, invoicing and billing wording). Phrases that say something is not charged, such as "no setup fee", were kept.
 
 Known gap: several published pages carry hand edits that their sources lack, such as "free 30-day trial" where the source says "30-day pilot". Running `build_verticals.py` today would undo those edits. Bring the sources up to date before the next full rebuild. `build_studios.py` no longer names the founder, matching the published studio pages.
 
