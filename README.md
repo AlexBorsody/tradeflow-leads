@@ -12,6 +12,8 @@ Homepage specialty picker (`index.html`, `details.specialty-picker`; styles in `
 
 Owner decision, 2026-11-28: the line under the homepage lab ("Browser rehearsal with sample data" and the "Download the same rules for n8n" link) was removed. `demo.js` still builds the workflow but only attaches it if `#download-flow` exists.
 
+Footer badge row (`.bay-signature`, owner 2026-11-28): on pages that load `styles.css` it carries the `wrap` class so the Chamber pill and Made in Tampa Bay seal line up with the footer text instead of hugging the screen edges. The seal is 64px square on every page (it was a 96x21 box that squashed the round seal). GhostOp is linked from the header badge and once in the footer network line.
+
 ## Current offer: free
 
 Owner decision, 2026-11-28: nothing is charged while the first customers are won. The $120 per shown appointment and the assisted-living tour and move-in fees are withdrawn. Every pricing section, the homepage pilot terms, the blog comparison and the top bar now say the desk is free right now. The wording was changed in `content/verticals/` and in the published pages together, so a rebuild keeps it. Do not publish a price again without the owner's say-so. A second pass the same day removed leftover fee language that contradicted the free offer: the homepage hero ("You pay per qualified visit"), the "Pay for verified attendance" step, the booking page, blog footers and the assisted-living pages (fee disclosure, invoicing and billing wording). Phrases that say something is not charged, such as "no setup fee", were kept.
