@@ -1,17 +1,11 @@
 # Local Booking Desk
 
-Appointment booking for local businesses, including contractors, assisted living communities, plastic surgeons, and dental practices.
+GhostOp's multi-market appointment-booking website. The homepage helps visitors choose a specialty. The virtual office explains the reusable workflow. The first acquisition experiment targets independent Tampa Bay injector practices.
 
-We get you booked jobs. You pay only when you make money. No retainer, no ad spend, no long contract.
+- [Live website](https://leads.ghostop.ai/)
+- [Virtual office and specialty examples](https://leads.ghostop.ai/virtual-office.html)
+- [First injector pilot](https://leads.ghostop.ai/med-spas/#cancellation-pilot)
+- [Master plan and acceptance checks](MASTER_PLAN.md)
+- [Contributor handoff](AGENTS.md)
 
-## Live site
-
-- Main site: https://alexborsody.github.io/tradeflow-leads/
-- Trades: https://alexborsody.github.io/tradeflow-leads/trades.html
-
-## Layout
-
-- `index.html`, `trades.html`, `styles.css` - main Local Booking Desk site
-- `assisted-living/` - assisted living lead pages (family page, owners page, shared stylesheet)
-
-Static site, served with GitHub Pages from the `main` branch root.
+GitHub Pages serves static HTML from the main branch root. Website source belongs here. Client operations belong in the separate private ghostop-operations repository.
