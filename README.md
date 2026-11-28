@@ -12,6 +12,8 @@ Homepage specialty picker (`index.html`, `details.specialty-picker`; styles in `
 
 Owner decision, 2026-11-28: the line under the homepage lab ("Browser rehearsal with sample data" and the "Download the same rules for n8n" link) was removed. `demo.js` still builds the workflow but only attaches it if `#download-flow` exists.
 
+Header brand strip and footer (owner, 2026-11-28): the owner preferred the earlier strip under the header, so the "Part of GhostOp.ai" badge and Made in Tampa Bay seal sit there again (removed from inside the header), now inside the page container (`.wrap` on main pages, `.frame` on agency microsites) so the right edge matches the nav. Footers are the sitemap links plus the Chamber and Tampa Bay icons; the footer brand name and the "small studio network" line were removed.
+
 Footer badge row (`.bay-signature`, owner 2026-11-28): on pages that load `styles.css` it carries the `wrap` class so the Chamber pill and Made in Tampa Bay seal line up with the footer text instead of hugging the screen edges. The seal is 64px square on every page (it was a 96x21 box that squashed the round seal). GhostOp is linked from the header badge and once in the footer network line.
 
 ## Current offer: free
