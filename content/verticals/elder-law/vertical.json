@@ -1,0 +1,35 @@
+{
+  "path": "elder-law/index.html",
+  "title": "Elder Law and Estate Planning | Local Booking Desk",
+  "description": "Follow up on scheduling requests that have already reached your office. Your firm handles conflicts checks, legal questions and urgent deadlines before a meeting is confirmed.",
+  "stylesheet": "../styles.css",
+  "office_title": "Schedule an estate-planning consultation",
+  "workflow": "The firm clears conflicts and marks an inquiry ready for scheduling. The agent then offers an attorney’s available consultation time and records attendance. Legal advice and case acceptance stay with the attorney.",
+  "nav": {
+    "Virtual Office": "#virtual-office",
+    "Pricing": "#pricing",
+    "Questions": "#faq"
+  },
+  "sections": [
+    {
+      "type": "how",
+      "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>Estate planning consultations</h2><div class=\"grid grid-2\"><div class=\"card\"><h3>First conversation</h3><p>Identify the requested service and jurisdiction without collecting confidential case details.</p></div><div class=\"card\"><h3>Booking handoff</h3><p>Have the firm complete its conflict check before confirming the consultation.</p></div></div></div></section>"
+    },
+    {
+      "type": "what-counts",
+      "html": "<section class=\"section section-alt\" id=\"what-counts\"><div class=\"wrap\">\n  <h2>Which visits count?</h2>\n  <p>Your office completes its own intake and records attendance at an eligible consultation. Existing matters are excluded from new-inquiry billing.</p><p>We reconcile attended visits with your team’s records. Cancellations and no-shows carry no appointment fee. An existing contact can qualify for recovery only when the pilot terms include it.</p>\n</div></section>"
+    },
+    {
+      "type": "pricing",
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$100 to $250 per qualified, attended consultation</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+    },
+    {
+      "type": "faq",
+      "html": "<section class=\"section section-alt\" id=\"faq\"><div class=\"wrap\">\n  <h2>Questions from the desk</h2>\n  <details open><summary>What belongs in the scheduling message?</summary><p>The preferred meeting format and available time. Sensitive family circumstances, documents and legal advice belong in the firm’s intake process.</p></details>\n</div></section>"
+    },
+    {
+      "type": "contact",
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Check our market</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "path": "electricians/index.html",
+  "title": "Electricians | Local Booking Desk",
+  "description": "Use open requests for one type of electrical work. Match the property and project to the electrician’s service area and survey windows.",
+  "stylesheet": "../styles.css",
+  "office_title": "Book EV charger site surveys",
+  "workflow": "An intake agent records the property ZIP and requested installation date. A scheduler offers a survey with the designated estimator. The electrician determines technical feasibility during the visit.",
+  "nav": {
+    "Virtual Office": "#virtual-office",
+    "Pricing": "#pricing",
+    "Questions": "#faq"
+  },
+  "sections": [
+    {
+      "type": "how",
+      "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>Electrical service visits</h2><div class=\"grid grid-2\"><div class=\"card\"><h3>First conversation</h3><p>Record the requested work, from a panel estimate to a fixture installation.</p></div><div class=\"card\"><h3>Booking handoff</h3><p>Confirm property access and assign the right appointment length.</p></div></div></div></section>"
+    },
+    {
+      "type": "what-counts",
+      "html": "<section class=\"section section-alt\" id=\"what-counts\"><div class=\"wrap\">\n  <h2>Which visits count?</h2>\n  <p>The authorized property contact meets your electrician for an agreed site survey in the service area.</p><p>We reconcile attended visits with your team’s records. Cancellations and no-shows carry no appointment fee. An existing contact can qualify for recovery only when the pilot terms include it.</p>\n</div></section>"
+    },
+    {
+      "type": "pricing",
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$75 to $175 per qualified, attended site survey</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+    },
+    {
+      "type": "faq",
+      "html": "<section class=\"section section-alt\" id=\"faq\"><div class=\"wrap\">\n  <h2>Questions from the desk</h2>\n  <details open><summary>What happens to an urgent electrical problem?</summary><p>It goes directly to your dispatch procedure. The planned-work pilot handles site-survey scheduling.</p></details>\n</div></section>"
+    },
+    {
+      "type": "contact",
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Check our market</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
+    }
+  ]
+}

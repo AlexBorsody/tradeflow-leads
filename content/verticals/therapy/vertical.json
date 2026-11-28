@@ -1,0 +1,21 @@
+{
+  "path": "therapy/index.html",
+  "title": "Therapy Practice Scheduling | Local Booking Desk",
+  "description": "Administrative intake follow-up and introductory-call scheduling for therapy practices.",
+  "stylesheet": "../styles.css",
+  "office_title": "Offer an earlier introductory call",
+  "workflow": "The practice specifies clinician availability, appointment format and who requested earlier contact. The scheduler offers an introductory call through the practice’s approved system. Clinical intake stays with the clinician.",
+  "nav": {
+    "Virtual Office": "#virtual-office"
+  },
+  "sections": [
+    {
+      "type": "section-1",
+      "html": "<section class=\"section\"><div class=\"wrap\">\n    <img class=\"market-banner\" src=\"https://images.pexels.com/photos/3958398/pexels-photo-3958398.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800\" alt=\"A therapist reviewing notes in an office\">\n    <h2>What the pilot covers</h2>\n    <div class=\"grid grid-2\">\n      <article class=\"card\"><h3>Scheduling and reminders</h3><p>Agree on the call types, hours, and booking rules. Use your approved intake and scheduling tools to send a follow-up, offer an available time, and confirm or reschedule the call.</p></article>\n      <article class=\"card\"><h3>Practice-led intake</h3><p>Your practice handles symptoms, clinical fit, and urgent concerns through its intake process. The pilot reports scheduling activity and agreed outcomes.</p></article>\n    </div>\n  </div></section>"
+    },
+    {
+      "type": "pilot",
+      "html": "<section class=\"section section-alt\" id=\"pilot\"><div class=\"wrap\">\n    <h2>See if a pilot fits your practice</h2><details><summary>How do you handle HIPAA before a pilot?</summary><p>Before a workflow can use patient information, we review where the data goes, verify safeguards and put any required business associate agreements in place. For the pilot call, bring a count of missed openings and leave out patient names, contact details and treatment information.</p></details>\n    <p>Bring your current intake workflow and calendar to a 15-minute business call. We’ll review where inquiries stall and agree on scope and pricing before launch.</p>\n    <a class=\"btn\" href=\"/book/\">Book a pilot call</a>\n  </div></section>"
+    }
+  ]
+}

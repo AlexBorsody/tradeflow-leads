@@ -1,0 +1,25 @@
+{
+  "path": "markets/kitchen-bath/index.html",
+  "title": "Kitchen & bath remodeling appointment booking | Local Booking Desk",
+  "description": "Fill a kitchen design consultation",
+  "stylesheet": "../../styles.css",
+  "office_title": "Fill a kitchen design consultation",
+  "workflow": "The intake agent matches scope, budget range and location to the studio’s criteria. It offers an available designer’s time and tracks whether the household attended and requested a proposal.",
+  "nav": {
+    "Virtual Office": "#virtual-office"
+  },
+  "sections": [
+    {
+      "type": "section-1",
+      "html": "<section class=\"section\"><div class=\"wrap\"><h2>Kitchen and bath design consultations</h2><div class=\"grid grid-2\"><div class=\"card\"><h3>First conversation</h3><p>Ask which rooms are involved, the budget range, and the desired start date.</p></div><div class=\"card\"><h3>Booking handoff</h3><p>Confirm the homeowner and estimator can meet for a walkthrough.</p></div></div></div></section>"
+    },
+    {
+      "type": "section-2",
+      "html": "<section class=\"section\"><div class=\"wrap\"><h2>Check availability in your area</h2><p>Tell us your city and the appointments you want to book.</p><a class=\"btn\" href=\"/book/\">Check our market</a></div></section>"
+    },
+    {
+      "type": "section-3",
+      "html": "<section class=\"section\"><div class=\"wrap\"><h2>Kitchen and bath pilot questions</h2><details><summary>Do showroom visits count?</summary><p>Agree on the appointment type before the pilot. Product-only shoppers fall outside the design consultation offer.</p></details><details><summary>How do we track longer projects?</summary><p>Review consultation dates and attendance each week. Record signed work separately when it closes.</p></details></div></section>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "path": "roofing/index.html",
+  "title": "Roofing | Local Booking Desk",
+  "description": "When weather moves an inspection, start with the homeowner who already requested it. Your estimator sets the area, inspection type and next workable window.",
+  "stylesheet": "../styles.css",
+  "office_title": "Recover a weather-delayed inspection",
+  "workflow": "When a crew releases a new inspection window, the scheduler checks the original request and offers the homeowner a replacement time. The report links the rescheduled visit to the original inquiry.",
+  "nav": {
+    "Virtual Office": "#virtual-office",
+    "Pricing": "#pricing",
+    "Questions": "#faq"
+  },
+  "sections": [
+    {
+      "type": "how",
+      "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>Roof inspections and estimates</h2><div class=\"grid grid-2\"><div class=\"card\"><h3>First conversation</h3><p>Identify the roof concern, property address, and owner’s availability.</p></div><div class=\"card\"><h3>Booking handoff</h3><p>Schedule an inspection and give the estimator the project notes.</p></div></div></div></section>"
+    },
+    {
+      "type": "what-counts",
+      "html": "<section class=\"section section-alt\" id=\"what-counts\"><div class=\"wrap\">\n  <h2>Which visits count?</h2>\n  <p>An authorized property contact and estimator complete the agreed inspection in your service area. Reschedules count once.</p><p>We reconcile attended visits with your team’s records. Cancellations and no-shows carry no appointment fee. An existing contact can qualify for recovery only when the pilot terms include it.</p>\n</div></section>"
+    },
+    {
+      "type": "pilot-example",
+      "html": "<section class=\"section section-alt\" id=\"pilot-example\">\n    <div class=\"wrap\">\n      <h2>What a pilot could look like</h2>\n      <article class=\"card\">\n        <h3>Book inspections after a storm</h3>\n        <p><strong>Fictional example</strong></p>\n        <p>A roofing company receives 15 inspection requests over a weekend. In this fictional pilot, nine fit its service area and job criteria, five book, and four inspections take place. The log shows why each request was booked or screened out.</p>\n      </article>\n    </div>\n  </section>"
+    },
+    {
+      "type": "pricing",
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$125 to $300 per qualified, attended inspection</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+    },
+    {
+      "type": "faq",
+      "html": "<section class=\"section section-alt\" id=\"faq\"><div class=\"wrap\">\n  <h2>Questions from the desk</h2>\n  <details open><summary>What if weather cancels the second appointment too?</summary><p>The inspection stays open until the estimator records a completed visit or the homeowner declines. Each reschedule belongs to the original request.</p></details>\n</div></section>"
+    },
+    {
+      "type": "contact",
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Check our market</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
+    }
+  ]
+}

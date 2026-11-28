@@ -1,0 +1,43 @@
+{
+  "path": "contractors/index.html",
+  "title": "Contractors and Remodeling | Local Booking Desk",
+  "description": "Start with project inquiries that have scope and an address but no visit on the calendar. Set the job types, project size and neighborhoods your crew can take.",
+  "stylesheet": "../styles.css",
+  "office_title": "Keep one crew’s estimate calendar useful",
+  "workflow": "The intake agent checks project scope, service area and start window against the contractor’s preferences. Open estimates stay with their existing owner. A site visit counts once the estimator records attendance.",
+  "nav": {
+    "Virtual Office": "#virtual-office",
+    "Pricing": "#pricing",
+    "Questions": "#faq"
+  },
+  "sections": [
+    {
+      "type": "how",
+      "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>Project walkthroughs</h2><div class=\"grid grid-2\"><div class=\"card\"><h3>First conversation</h3><p>Capture the scope, property location, and target start date.</p></div><div class=\"card\"><h3>Booking handoff</h3><p>Book a site visit with the person who can approve the work.</p></div></div></div></section>"
+    },
+    {
+      "type": "kitchen-bath",
+      "html": "<section class=\"section\" id=\"kitchen-bath\"><div class=\"wrap\">\n  <h2>Kitchen and bath projects</h2>\n  <p><a href=\"/markets/kitchen-bath/\">See the design consultation pilot for remodelers</a></p>\n</div></section>"
+    },
+    {
+      "type": "what-counts",
+      "html": "<section class=\"section section-alt\" id=\"what-counts\"><div class=\"wrap\">\n  <h2>Which visits count?</h2>\n  <p>The decision-maker and estimator meet for an eligible project walkthrough in your service area.</p><p>We reconcile attended visits with your team’s records. Cancellations and no-shows carry no appointment fee. An existing contact can qualify for recovery only when the pilot terms include it.</p>\n</div></section>"
+    },
+    {
+      "type": "pilot-example",
+      "html": "<section class=\"section section-alt\" id=\"pilot-example\">\n    <div class=\"wrap\">\n      <h2>What a pilot could look like</h2>\n      <article class=\"card\">\n        <h3>Reopen quiet estimates</h3>\n        <p><strong>Fictional example</strong></p>\n        <p>A remodeler has 20 open quotes. In this example, follow-up leads to four booked walkthroughs and three that take place. The pilot log shows the original quote, the follow-up, and the visit outcome.</p>\n      </article>\n    </div>\n  </section>"
+    },
+    {
+      "type": "pricing",
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$200 to $350 per qualified, attended walkthrough</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+    },
+    {
+      "type": "faq",
+      "html": "<section class=\"section section-alt\" id=\"faq\"><div class=\"wrap\">\n  <h2>Questions from the desk</h2>\n  <details open><summary>What if someone already has a quote from us?</summary><p>Check the current estimator and job record first. Follow-up on that estimate belongs to its owner unless you agree a separate recovery scope.</p></details>\n</div></section>"
+    },
+    {
+      "type": "contact",
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\">\n  <h2>Check our market</h2>\n  <p>Bring your city, specialty and three recent scheduling gaps to a 15-minute business call.</p><a class=\"btn\" href=\"/book/\">Choose a time</a>\n</div></section>"
+    }
+  ]
+}
