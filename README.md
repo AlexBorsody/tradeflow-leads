@@ -18,6 +18,8 @@ Footer badge row (`.bay-signature`, owner 2026-11-28): on pages that load `style
 
 ## Current offer: free
 
+Lead with direct access to creative and technical producers. Explain savings through the work agents take on, such as keyword sorting and reporting. The homepage introduces managed search ads as optional phase 2 after the recovery pilot. Agree on the budget, payer and stopping point before any spend.
+
 Owner decision, 2026-11-28: nothing is charged while the first customers are won. The $120 per shown appointment and the assisted-living tour and move-in fees are withdrawn. Every pricing section, the homepage pilot terms, the blog comparison and the top bar now say the desk is free right now. The wording was changed in `content/verticals/` and in the published pages together, so a rebuild keeps it. Do not publish a price again without the owner's say-so. A second pass the same day removed leftover fee language that contradicted the free offer: the homepage hero ("You pay per qualified visit"), the "Pay for verified attendance" step, the booking page, blog footers and the assisted-living pages (fee disclosure, invoicing and billing wording). Phrases that say something is not charged, such as "no setup fee", were kept.
 
 Known gap, narrowed 2026-11-28: the "free 30-day trial" wording now lives in `build_verticals.py` and the assisted-living source, so a rebuild keeps it. A rebuild still changes two things that were edited by hand in the published pages only: assisted-living links that point to `owners.html`, and the example table on the HVAC page. Check those two diffs before committing a full rebuild. `build_studios.py` no longer names the founder, matching the published studio pages.
