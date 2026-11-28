@@ -25,10 +25,6 @@
       "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>From an inquiry to a confirmed visit</h2><p>Take a facial inquiry that arrives after closing. The proposed desk checks the requested service and preferred days, finds a matching opening and offers it through the practice’s approved channel. Before confirming, it checks the calendar again. If two guests ask for the same time, the second request goes back to the desk for another offer.</p></div></section>"
     },
     {
-      "type": "systems",
-      "html": "<section class=\"section section-alt\" id=\"systems\"><div class=\"wrap\">\n  <h2>Works alongside your booking system</h2>\n  <p>You keep your booking system. With your permission, the desk reads appointments, attendance and payments from it, so you can see which inquiries became paying visits.</p><p><strong>Planned connections, not live yet:</strong> Zenoti, Boulevard and Vagaro. Each publishes a way for a practice to grant access to its own records. We build them one at a time, starting with the system our first pilot practice uses. Use something else? Tell us on the call and we will check it.</p>\n</div></section>"
-    },
-    {
       "type": "what-counts",
       "html": "<section class=\"section\" id=\"what-counts\"><div class=\"wrap\"><h2>Did the practice actually recover a visit?</h2><p>Match each replacement to the original opening and the attendance record. If a guest moves from Friday to Tuesday, track Friday too. Review recovered visits alongside staff time, supplies and any cancellation fee the practice gave up.</p></div></section>"
     },
