@@ -1,6 +1,6 @@
 {
   "path": "hvac/index.html",
-  "title": "HVAC | Local Booking Desk",
+  "title": "HVAC | GhostOp Booking Desk",
   "description": "Choose one service area and a list of open replacement quotes. Your comfort adviser keeps ownership of active conversations and sets the hours available for estimates.",
   "stylesheet": "../styles.css",
   "office_title": "Fill a replacement-estimate window",

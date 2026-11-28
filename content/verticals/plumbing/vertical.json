@@ -1,6 +1,6 @@
 {
   "path": "plumbing/index.html",
-  "title": "Plumbing | Local Booking Desk",
+  "title": "Plumbing | GhostOp Booking Desk",
   "description": "Start with estimate requests for one service, such as water-heater replacement. Your dispatcher chooses which ZIP codes and visit lengths fit the route.",
   "stylesheet": "../styles.css",
   "office_title": "Group planned plumbing estimates by route",

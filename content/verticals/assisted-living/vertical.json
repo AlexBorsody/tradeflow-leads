@@ -1,7 +1,7 @@
 {
   "path": "assisted-living/owners.html",
-  "title": "For Facility Owners | Local Booking Desk for Assisted Living",
-  "description": "Local Booking Desk for assisted living communities. Pay only per qualified tour or per move-in, with the fee published up front. A 30-day pilot with written terms.",
+  "title": "For Facility Owners | GhostOp Booking Desk for Assisted Living",
+  "description": "GhostOp Booking Desk for assisted living communities. Pay only per qualified tour or per move-in, with the fee published up front. A 30-day pilot with written terms.",
   "stylesheet": "styles.css",
   "office_title": "Fill a family tour opening",
   "workflow": "A coordinator matches a family’s preferred location and tour time to the community’s calendar. The report distinguishes a scheduled tour from an attended tour. Admissions staff handle care and placement decisions.",
@@ -29,7 +29,7 @@
     },
     {
       "type": "what-counts",
-      "html": "<section class=\"section-white\" id=\"what-counts\">\n    <div class=\"wrap\">\n      <h2>What counts, in writing</h2>\n      <p><strong>A qualified tour</strong> is a family that fits your care levels and service area, booked for a confirmed time, who attends. <strong>A billable move-in</strong> is a resident who moves in from a referral we sourced or worked, verified against the shared log.</p>\n      <div class=\"cards two\">\n        <div class=\"card\">\n          <h3>Billable</h3>\n          <ul class=\"checklist\">\n            <li>A qualified tour that is attended</li>\n            <li>A move-in from a tagged Local Booking Desk referral</li>\n            <li>A move-in from a family in our 90 day nurture sequence, per the agreed attribution window</li>\n          </ul>\n        </div>\n        <div class=\"card\">\n          <h3>Never billed</h3>\n          <ul class=\"no-list\">\n            <li>Raw inquiries, names, or clicks</li>\n            <li>Families outside your care levels or area</li>\n            <li>Duplicates and families already in your pipeline, per the agreed rules</li>\n            <li>Tour no-shows: not billed on the per-tour option</li>\n          </ul>\n        </div>\n      </div>\n    </div>\n  </section>"
+      "html": "<section class=\"section-white\" id=\"what-counts\">\n    <div class=\"wrap\">\n      <h2>What counts, in writing</h2>\n      <p><strong>A qualified tour</strong> is a family that fits your care levels and service area, booked for a confirmed time, who attends. <strong>A billable move-in</strong> is a resident who moves in from a referral we sourced or worked, verified against the shared log.</p>\n      <div class=\"cards two\">\n        <div class=\"card\">\n          <h3>Billable</h3>\n          <ul class=\"checklist\">\n            <li>A qualified tour that is attended</li>\n            <li>A move-in from a tagged GhostOp Booking Desk referral</li>\n            <li>A move-in from a family in our 90 day nurture sequence, per the agreed attribution window</li>\n          </ul>\n        </div>\n        <div class=\"card\">\n          <h3>Never billed</h3>\n          <ul class=\"no-list\">\n            <li>Raw inquiries, names, or clicks</li>\n            <li>Families outside your care levels or area</li>\n            <li>Duplicates and families already in your pipeline, per the agreed rules</li>\n            <li>Tour no-shows: not billed on the per-tour option</li>\n          </ul>\n        </div>\n      </div>\n    </div>\n  </section>"
     },
     {
       "type": "section-6",
