@@ -480,3 +480,17 @@ a { color: var(--orange-dark); }
 .agency-route { background: #eff4ee; border-bottom: 1px solid #c7d6cb; }
 .agency-route .wrap { padding-block: .65rem; }
 .agency-route a { color: #254a40; font: 600 .94rem/1.45 system-ui,sans-serif; text-decoration: underline; text-underline-offset: .2em; }
+
+.site-header .chamber-member {
+  margin-inline-start: auto;
+  color: #f1f5f9;
+  font: 600 .72rem/1.2 "Segoe UI", Arial, sans-serif;
+  text-align: right;
+  white-space: nowrap;
+}
+.chamber-member small {
+  display: block;
+  color: #c4d1de;
+  font-size: .62rem;
+  font-weight: 400;
+}

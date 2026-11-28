@@ -34,7 +34,7 @@ def render_agency_pages(output, agency, dashboard, studio_link, agency_services)
     base = "/" + output.parent.relative_to(ROOT).as_posix() + "/"
     home = base if output.name == "index.html" else base + output.name
     routes = {"Client acquisition": "acquisition.html", "Dashboard": "dashboard.html", "Pilot call": "pilot.html"}
-    links = " ".join(f'<a href="{base}{path}">{name}</a>' for name, path in routes.items())
+    links = " ".join(f'<a href="{base}{path}">{name}</a>' for name, path in routes.items() if name != "Pilot call")
     a = {key: escape(value) for key, value in agency.items()}
     calendar_url = (ROOT / "content/booking-url.txt").read_text().strip()
     acquisition = (f'<p class="section-lead">{a["acquisition"]}</p>'
