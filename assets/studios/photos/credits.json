@@ -82,5 +82,12 @@
     "url": "https://www.pexels.com/photo/therapist-checking-notes-3958398/",
     "license": "Pexels License",
     "licenseUrl": "https://www.pexels.com/license/"
+  },
+  "auto-shops": {
+    "alt": "Mechanics working beneath a vehicle at a repair shop.",
+    "credit": "Sgt. Samuel Northrup, U.S. Army",
+    "url": "https://commons.wikimedia.org/wiki/File:Do-it-yourself_auto_care_140205-A-GJ352-020.jpg",
+    "license": "Public domain (US)",
+    "licenseUrl": ""
   }
 }

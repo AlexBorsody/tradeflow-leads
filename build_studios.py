@@ -11,6 +11,7 @@ ORIGIN = "https://leads.ghostop.ai"
 PAGES = {"home": "", "services": "services/", "work": "work/", "studio": "studio/", "contact": "contact/"}
 # The accent is decorative. Text uses the dark ink on a light paper or wash.
 PALETTES = {
+    "auto-shops": ("field", "#283c43", "#db8c56", "#edf1ed"),
     "med-spas": ("editorial", "#43263e", "#bb7798", "#f5eaf0"),
     "cosmetic-dentistry": ("editorial", "#193d48", "#76b9c0", "#e6f2f1"),
     "plastic-surgery": ("editorial", "#293d33", "#87a68d", "#edf2eb"),
@@ -25,6 +26,7 @@ PALETTES = {
     "assisted-living": ("editorial", "#3b3d22", "#a9b068", "#f1f1e6"),
 }
 GROUPS = {
+    "Automotive": ("auto-shops",),
     "Practices and aesthetics": ("med-spas", "cosmetic-dentistry", "plastic-surgery", "therapy"),
     "Building and home services": ("contractors", "kitchen-bath", "hvac", "roofing", "plumbing", "electricians"),
     "Families and care": ("assisted-living", "elder-law"),

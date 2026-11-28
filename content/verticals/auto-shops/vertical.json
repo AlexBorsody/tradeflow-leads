@@ -1,0 +1,50 @@
+{
+  "path": "auto-shops/index.html",
+  "title": "Independent Auto Repair & Auto Glass Shops | Pro Booking Desk",
+  "description": "Recover missed repair estimates and book inspections for independent repair, auto glass and moonroof shops.",
+  "stylesheet": "../styles.css",
+  "office_title": "A driver calls about a leaking moonroof",
+  "workflow": "The desk checks whether your shop handles that vehicle and whether an estimate is already open. If follow-up is permitted, it offers an available inspection window. Your technician diagnoses the issue and confirms the repair plan.",
+  "nav": {},
+  "sections": [
+    {
+      "type": "how",
+      "html": "<section class=\"section\" id=\"how\"><div class=\"wrap\"><h2>Start with three estimates that went quiet</h2><p>Pick one kind of work you want more of. Look at the last three drivers who asked about it. Did they get a callback, bring the vehicle in, approve the estimate, or go elsewhere? That tells us which part of the follow-up to test.</p></div></section>"
+    },
+    {
+      "type": "fit",
+      "html": "<section class=\"section\" id=\"fit\"><div class=\"wrap\"><h2>What fits an open bay?</h2><div class=\"grid grid-2\"><article class=\"card\"><h3>Independent repair shops</h3><p>Book diagnostic visits and follow up on open repair estimates. The service advisor chooses the job types, technician availability and drop-off windows.</p></article><article class=\"card\"><h3>Auto glass and moonroof specialists</h3><p>A cracked panel, a leak and a roof that sticks are different requests. Capture the vehicle year, make, model and what the driver noticed. The shop decides whether it can take the job and whether inspection or parts verification comes first.</p></article></div></div></section>"
+    },
+    {
+      "type": "what-counts",
+      "html": "<section class=\"section\" id=\"what-counts\"><div class=\"wrap\"><h2>Follow the estimate to the repair order</h2><p>Track the source, the inspection that took place, the estimate the driver approved and the completed repair. Match calls and texts about the same vehicle and job. Keep existing estimates separate from new inquiries so you can see what the desk recovered.</p></div></section>"
+    },
+    {
+      "type": "pricing",
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\"><h2>Free pilot for one service</h2><p>Start with a 30-day test using missed inquiries or open estimates you already have permission to follow up on. The pilot is free. Bring your shop hours, the work you want and the number of bays you can make available.</p></div></section>"
+    },
+    {
+      "type": "faq",
+      "html": "<section class=\"section\" id=\"faq\"><div class=\"wrap\"><h2>What gets promised to the driver?</h2><details><summary>Can the desk quote glass or promise same-day installation?</summary><p>Your shop confirms the part, price, technician and install window. Until then the desk can arrange a callback or an inspection.</p></details></div></section>"
+    },
+    {
+      "type": "contact",
+      "html": "<section class=\"section\" id=\"contact\"><div class=\"wrap\"><h2>Talk through three recent requests</h2><p>Bring three examples without customer names or phone numbers. We’ll map what happened after each call.</p><a class=\"btn\" href=\"/book/\">Book a 15-minute shop call</a></div></section>"
+    }
+  ],
+  "sample_requests": [
+    "Moonroof leak inspection",
+    "Windshield replacement estimate",
+    "Brake repair estimate follow-up"
+  ],
+  "agency": {
+    "specialty": "Independent Auto Shops",
+    "headline": "Get more of the jobs your shop wants",
+    "acquisition": "Choose one profitable service your technicians have room for. For a glass specialist, that could mean booking inspections for roof glass issues through a nearby body shop that refers those jobs out.",
+    "handoff": "Route the inquiry to the advisor who owns the estimate. Record whether the driver arrived, approved the work and picked up a repaired vehicle.",
+    "prepare": "Bring one service, a typical bay schedule and three anonymized inquiries. Tell us who handles estimates when the owner is working on a vehicle.",
+    "test_question": "Would a referral or a callback fill the next bay?",
+    "test_source": "Start with recoverable estimates if the phone already rings. Where fresh demand is needed, test one repair-shop referral relationship or a tightly scoped search campaign with an agreed budget.",
+    "test_measure": "Compare paid repair orders and gross profit per occupied bay hour. Count parts, technician time and acquisition costs when deciding whether to repeat the test."
+  }
+}

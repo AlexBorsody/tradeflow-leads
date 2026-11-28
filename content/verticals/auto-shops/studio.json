@@ -1,0 +1,71 @@
+{
+  "brand": "Bay Ledger",
+  "audience": "Independent auto repair and glass shops",
+  "headline": "Bring the right repairs into your bays",
+  "intro": "We build service websites, referral programs and estimate follow-up for owner-operated repair and glass shops. Start with the work you can take next week.",
+  "services": [
+    {
+      "title": "Give each specialty a clear service page",
+      "body": "Show which vehicles and jobs the shop accepts, what the first visit covers and how to request an estimate. A driver with roof glass trouble should know where to start."
+    },
+    {
+      "title": "Build a route for referral partners",
+      "body": "Give body shops and general repair shops a dedicated referral link and a clear description of the jobs you handle."
+    },
+    {
+      "title": "Connect inquiries to paid work",
+      "body": "Match missed calls, inspections and estimates to the repair order. Review the margin and time required for each source."
+    }
+  ],
+  "example": {
+    "title": "A moonroof inquiry from a neighborhood body shop",
+    "brief": "In this illustrative project, a glass specialist wants to track referrals through inspection and repair.",
+    "steps": [
+      {
+        "title": "Describe the issue",
+        "body": "The referring shop shares the service page with the driver, who selects a callback and identifies the vehicle."
+      },
+      {
+        "title": "Book the first inspection",
+        "body": "The advisor checks that the shop handles the vehicle and offers a bay when the right technician is available."
+      },
+      {
+        "title": "Close the loop",
+        "body": "Match the accepted estimate to the completed repair order and keep the referring shop on the source record."
+      }
+    ],
+    "measure": "Compare referred inspections, paid repairs and parts-adjusted margin with the time each job takes."
+  },
+  "approach": [
+    {
+      "title": "Review a normal shop day",
+      "body": "Start with three recent estimates and the hours when the phone is hardest to answer."
+    },
+    {
+      "title": "Test one service",
+      "body": "Agree on the vehicle types, intake questions and booking windows with the service advisor."
+    },
+    {
+      "title": "Check the repair orders",
+      "body": "Use completed jobs and gross profit to decide whether to add another service or referral partner."
+    }
+  ],
+  "question": "Which jobs would you put in an open bay tomorrow?",
+  "input": "Bring your service menu, shop hours and an anonymized estimate. We can trace the path from a missed call to a paid repair.",
+  "deliverable": {
+    "title": "A referral page and estimate tracker",
+    "scope": "One service page, a source-tagged referral link, and a record of inspection, approval and completion.",
+    "test": "An existing glass estimate should return to its advisor. A new referral should keep its source through to the repair order."
+  },
+  "desk_example": {
+    "title": "A driver requests an install before the part is confirmed",
+    "request": "Moonroof glass replacement",
+    "check": "The technician needs to verify the glass and available bay time.",
+    "decision": "Offer a callback for fitment verification and leave the install time open until the shop confirms."
+  },
+  "channels": {
+    "search": "Use the service and vehicle terms your shop actually supports. Keep opening hours and coverage accurate on the business listing.",
+    "proof": "Use permissioned repair photos and reviews from actual customers. Give referring body shops a direct link to the service they send you work for.",
+    "social": "Show what to bring to a glass inspection and link to the advisor. Track whether the inquiry becomes a paid job."
+  }
+}
