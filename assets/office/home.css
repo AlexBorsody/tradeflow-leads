@@ -34,5 +34,4 @@
 .pitch-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: 1rem; }
 .pitch-links a { font-weight: 600; text-underline-offset: .18em; }
 
-.hero-copy > .desk-label { flex-wrap: wrap; }
-.hero-copy > .desk-label img { width: 143px; height: auto; }
+.hero-copy > .origin-signature { display: block; width: 150px; max-width: 100%; height: auto; margin: 0 0 .65rem; }

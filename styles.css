@@ -321,6 +321,8 @@ a { color: var(--orange-dark); }
   padding: 36px 0;
 }
 
+.site-footer .bay-signature img { filter: brightness(0) invert(1); }
+
 .footer-brand { font-weight: 800; color: #fff; margin-bottom: 10px; }
 
 .footer-nav {
