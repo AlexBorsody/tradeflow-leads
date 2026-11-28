@@ -15,42 +15,21 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .channel-note{margin:1.4rem 0 0;color:var(--muted);font-size:.91rem}.channel-note a{font-weight:600}.desk-home .market-intro p{max-width:65ch}
 
-.recipe-steps {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-  counter-reset: recipe-step;
-}
 
-.recipe-steps li {
-  counter-increment: recipe-step;
-  position: relative;
-  padding: 1.15rem 1.2rem 1.15rem 3.6rem;
-  background: #fff;
-  border: 1px solid var(--rule);
-  border-radius: 10px;
+.desk-home #recipe-title { margin: 1.4rem 0 .5rem; font-size: 1.15rem; }
+.pitch-list { margin: 0; padding: 0; list-style: none; counter-reset: pitch; }
+.pitch-list li { counter-increment: pitch; border-bottom: 1px solid #bacabb; }
+.pitch-list li:first-child { border-top: 1px solid #bacabb; }
+.pitch-list summary {
+  display: grid; grid-template-columns: 1.55rem 1fr 1rem; gap: .5rem;
+  align-items: baseline; padding: .65rem .2rem; cursor: pointer;
+  font-weight: 650; line-height: 1.4; list-style: none;
 }
-
-.recipe-steps li::before {
-  content: counter(recipe-step);
-  position: absolute;
-  top: 1.15rem;
-  left: 1.05rem;
-  display: grid;
-  width: 1.8rem;
-  height: 1.8rem;
-  place-items: center;
-  border-radius: 50%;
-  background: #e5f0d5;
-  font: 650 .8rem var(--mono);
-}
-
-.recipe-steps h3 { font-size: 1.2rem; line-height: 1.25; margin: 0 0 .4rem; }
-.recipe-steps p { font-size: .95rem; color: var(--muted); margin: 0; }
-
-@media (max-width: 680px) {
-  .recipe-steps { grid-template-columns: 1fr; }
-}
+.pitch-list summary::-webkit-details-marker { display: none; }
+.pitch-list summary::before { content: counter(pitch, decimal-leading-zero); color: #466554; font: .77rem var(--mono); }
+.pitch-list summary::after { content: "+"; justify-self: end; color: #466554; }
+.pitch-list details[open] summary::after { content: "−"; }
+.pitch-list summary:focus-visible { outline: 3px solid #cb6f21; outline-offset: 2px; }
+.pitch-list details > p, .pitch-links { margin: .1rem 1rem .65rem 2.25rem; font-size: .93rem; }
+.pitch-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: 1rem; }
+.pitch-links a { font-weight: 600; text-underline-offset: .18em; }
