@@ -321,7 +321,7 @@ a { color: var(--orange-dark); }
   padding: 36px 0;
 }
 
-.site-footer .bay-signature img { filter: brightness(0) invert(1); }
+.bay-signature img { width: 84px; height: auto; vertical-align: middle; }
 
 .footer-brand { font-weight: 800; color: #fff; margin-bottom: 10px; }
 
