@@ -7,7 +7,7 @@ from pathlib import Path
 from string import Template
 
 ROOT = Path(__file__).resolve().parent
-ORIGIN = "https://leads.ghostop.ai"
+ORIGIN = "https://probookingdesk.com"
 PAGES = {"home": "", "services": "services/", "work": "work/", "studio": "studio/", "contact": "contact/"}
 # The accent is decorative. Text uses the dark ink on a light paper or wash.
 PALETTES = {
