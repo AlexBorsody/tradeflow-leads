@@ -37,5 +37,21 @@
     {"title": "Trace a survey request", "body": "The office rehearses a homeowner request and a commercial inquiry before launch. We check who gets each, what information travels with it, and where the team records its decision."}
   ],
   "question": "What would make the next ten survey requests worth sending an estimator to?",
-  "input": "Bring one residential or commercial job you want more of, your bid criteria, and your current survey request form. We can sketch the customer journey and estimate what the site and office integration require."
+  "input": "Bring one residential or commercial job you want more of, your bid criteria, and your current survey request form. We can sketch the customer journey and estimate what the site and office integration require.",
+  "deliverable": {
+    "title": "A survey form for the work you actually quote",
+    "scope": "A project request that distinguishes a homeowner’s charger installation from a property manager’s multi-unit project. Collect site contact and access details for the estimator. Leave technical assessment to the electrician.",
+    "test": "Submit a private-garage request and a shared-parking request. Each should reach the estimator equipped to scope that property."
+  },
+  "desk_example": {
+    "title": "The EV charger would go in shared parking",
+    "request": "Condo charger site survey",
+    "check": "The resident requested a visit. Access to the proposed shared parking site is still unconfirmed.",
+    "decision": "Ask the estimator what authorization and site access the office needs before offering a survey time."
+  },
+  "channels": {
+    "search": "Research charger installation, panel upgrade and rewiring terms against the estimator’s territory. Put survey windows and property types on the service page, then align the map listing and booking route.",
+    "proof": "Show an approved project with the electrician’s scope and the property type. Offer relevant charger installers or builders a useful link for joint projects, and publish only verified qualifications and customer feedback.",
+    "social": "Explain how a homeowner requests a charger survey versus how a property manager starts a shared-parking project. Send both audiences to the correct form and track which surveys produce a quote."
+  }
 }

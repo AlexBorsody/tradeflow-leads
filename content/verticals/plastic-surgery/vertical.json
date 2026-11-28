@@ -46,6 +46,9 @@
     "headline": "Fill the surgeon’s consult days with relevant inquiries",
     "acquisition": "A patient researching eyelid surgery has different questions from someone considering a body procedure. A procedure-specific page can introduce the surgeon, describe the consultation and explain the next step in the practice’s own terms.",
     "handoff": "Route scheduling questions to the coordinator and clinical questions to the care team. Review consults attended and procedures scheduled separately, allowing for the time patients take to decide.",
-    "prepare": "Bring one procedure, the next available consult dates and recent inquiry-to-consult counts."
+    "prepare": "Bring one procedure, the next available consult dates and recent inquiry-to-consult counts.",
+    "test_question": "Which consult day are you trying to fill?",
+    "test_source": "Choose a surgeon and a published consult session with open capacity. Show visitors who they would meet, where the session takes place and how the office confirms the consultation fee.",
+    "test_measure": "Check whether the added inquiries reach the right coordinator and attend. If that surgeon’s dates are already full, improve routing or release additional consult capacity before buying more traffic."
   }
 }

@@ -37,5 +37,21 @@
     {"title": "Review the route economics", "body": "Compare early inquiries with the work completed on each route. We use that review to adjust service areas, landing pages, and appointment availability before expanding the campaign."}
   ],
   "question": "Which planned jobs would you add to an existing route?",
-  "input": "Bring a service-zone map, the jobs your shop most wants to install, and a sample of your estimate process with customer details removed. We can scope the site and dispatch work from there."
+  "input": "Bring a service-zone map, the jobs your shop most wants to install, and a sample of your estimate process with customer details removed. We can scope the site and dispatch work from there.",
+  "deliverable": {
+    "title": "A dispatch sheet for planned installations",
+    "scope": "A service page and estimate request grouped by dispatch zone. The office sees the job type, property area, appointment length and whether the customer needs a new estimate or an update on existing work.",
+    "test": "Test an in-zone planned replacement and an urgent service call. They should reach the estimate route and dispatch line respectively."
+  },
+  "desk_example": {
+    "title": "A water-heater estimate lands outside today’s route",
+    "request": "Planned water-heater replacement",
+    "check": "The household is in the approved territory, but its zone has no estimate route today.",
+    "decision": "Offer the next date in that zone. Ask dispatch before promising an exception."
+  },
+  "channels": {
+    "search": "Compare planned water-heater, repiping and sewer-assessment searches by dispatch zone. Keep business listing hours and service areas accurate, and distinguish planned estimates from urgent service.",
+    "proof": "Publish an installation example approved by the property owner. Where an actual property-management or supplier partner maintains a service directory, offer the relevant installation page and verify the listing details.",
+    "social": "Build a short series showing what the estimator needs before a planned visit. Use a zone-specific request link and compare completed estimates with drive time."
+  }
 }

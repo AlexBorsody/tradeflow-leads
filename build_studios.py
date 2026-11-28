@@ -64,6 +64,14 @@ def panel(title, body, css="ask"):
     return f'<section class="{css}"><h3>{escape(title)}</h3><p>{escape(body)}</p></section>'
 
 
+def desk_example(example):
+    fields = (("Request", "request"), ("Desk check", "check"), ("Decision", "decision"))
+    trace = "".join(f'<div><dt>{label}</dt><dd>{escape(example[key])}</dd></div>'
+                    for label, key in fields)
+    return (f'<details class="desk-example"><summary>{escape(example["title"])}</summary>'
+            f'<dl>{trace}</dl></details>')
+
+
 def closeout(studio, contact):
     return (f'<section class="slab closeout"><div class="frame feature"><div>{eye("Project inquiries")}'
             f'<h2>{escape(studio["question"])}</h2></div><div><p>{escape(studio["input"])}</p>'
@@ -94,20 +102,34 @@ def home_body(studio, paths, artwork):
         f'<section class="slab tint"><div class="frame split"><div class="split-intro">{eye("Studio services")}'
         f'<h2>What we can build together</h2></div><div class="rows">{services}</div></div></section>'
         f'<section class="slab"><div class="frame feature"><div>{eye("Illustrative project")}<h2>{escape(ex["title"])}</h2></div>'
-        f'<div><p>{escape(ex["brief"])}</p>{link(paths["work"], "Explore the project brief")}</div></div></section>'
+        f'<div><p>{escape(ex["brief"])}</p>{desk_example(studio["desk_example"])}'
+        f'{link(paths["work"], "Explore the project brief")}</div></div></section>'
     )
 
 
 def services_body(studio, paths):
+    deliverable = studio["deliverable"]
+    channels = (("Keyword research and local search", "search"),
+                ("Social proof and link building", "proof"), ("Social media", "social"))
+    channel_options = "".join(
+        f'<details class="desk-example"><summary>{label}</summary>'
+        f'<p>{escape(studio["channels"][key])}</p></details>' for label, key in channels)
     services = ''.join(
         f'<article class="service" id="service-{i}"><h2>{escape(item["title"])}</h2><p>{escape(item["body"])}</p></article>'
         for i, item in enumerate(studio['services'], 1))
     return (pagehead(studio['brand'], "Agency services", studio['intro'])
             + f'<section class="slab"><div class="frame service-grid">{services}</div></section>'
+            + f'<section class="slab tint"><div class="frame split"><div>{eye("Sample deliverable")}'
+            + f'<h2>{escape(deliverable["title"])}</h2></div><div><p>{escape(deliverable["scope"])}</p>'
+            + panel("How to check the work", deliverable["test"], "acceptance") + '</div></div></section>'
+            + '<section class="slab"><div class="frame split"><div><h2>Where to expand after the pilot</h2></div>'
+            + '<div><p>We start with direct outreach and the inquiries already reaching your team. '
+            + 'Once you can trace an inquiry to a visit, choose a channel to test.</p>'
+            + channel_options + '</div></div></section>'
             + closeout(studio, paths["contact"]))
 
 
-def work_body(studio, paths, demo, dashboard):
+def work_body(studio, paths, demo, dashboard, office):
     ex = studio["example"]
     return (pagehead("Illustrative project", ex["title"], ex["brief"])
             + f'<section class="slab"><div class="frame split"><div class="split-intro">{eye("Project walkthrough")}'
@@ -115,7 +137,8 @@ def work_body(studio, paths, demo, dashboard):
             + rows(ex["steps"]) + '</div></section>'
             + f'<section class="slab tint"><div class="frame feature"><div>{eye("Pro Booking Desk")}<h2>Explore the booking workflow</h2></div>'
             + '<div><p>Follow a sample inquiry through the desk and inspect the fictional records in the dashboard.</p><div class="actions">'
-            + link(demo, "Open the booking demo", "btn") + link(dashboard, "View sample dashboard") + '</div></div></div></section>'
+            + link(demo, "Open the booking demo", "btn") + link(dashboard, "View sample dashboard")
+            + link(office, "Explore the GhostOp virtual office") + '</div></div></div></section>'
             + closeout(studio, paths["contact"]))
 
 
@@ -162,7 +185,7 @@ def render_studio(slug, studio, vertical, directory, canonical_root, standalone,
             body = services_body(studio, paths)
             title, description = "Agency services | " + studio['brand'], studio['services'][0]['body']
         elif key == "work":
-            body = work_body(studio, paths, demo, dashboard)
+            body = work_body(studio, paths, demo, dashboard, leads + "/#virtual-office")
             title, description = studio["example"]["title"] + " | " + studio['brand'], studio['example']['brief']
         elif key == "studio":
             body = studio_body(studio, paths, leads)

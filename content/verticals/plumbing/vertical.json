@@ -42,6 +42,9 @@
     "headline": "Build demand for planned plumbing work",
     "acquisition": "A homeowner comparing tankless water heaters needs a different booking path from an emergency caller. Show which installations you handle, where crews travel and what an estimate visit includes.",
     "handoff": "Group planned estimates by route. Match completed visits to accepted quotes and installations, and keep emergency dispatch on its existing line.",
-    "prepare": "Bring one installation category, dispatch zones and the number of estimates that became jobs."
+    "prepare": "Bring one installation category, dispatch zones and the number of estimates that became jobs.",
+    "test_question": "Can two estimate visits share the same trip?",
+    "test_source": "Choose a planned installation your crew wants and adjacent service areas it can cover together. Leave repair and emergency calls on the existing dispatch route.",
+    "test_measure": "Review completed installs alongside drive time and unaccepted estimates. A low inquiry price in a distant ZIP can still cost more per completed installation."
   }
 }

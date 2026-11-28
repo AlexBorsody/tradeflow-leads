@@ -66,6 +66,9 @@
     "headline": "Turn a family’s research into a community tour",
     "acquisition": "Families comparing communities want to understand apartments, daily life, visiting times and what happens on a tour. Use the community’s own information and photos, then offer a specific tour with the admissions team.",
     "handoff": "Keep one family inquiry together when several relatives contact the community. Track tour attendance, repeat visits and eventual move-ins over the family’s decision period.",
-    "prepare": "Bring one community’s tour schedule, available apartment types and aggregate tour-to-move-in counts."
+    "prepare": "Bring one community’s tour schedule, available apartment types and aggregate tour-to-move-in counts.",
+    "test_question": "Can admissions offer the kind of visit the family wants?",
+    "test_source": "Choose a community with a relevant apartment type and available tour staff. Use current community photos and the actual tour itinerary to set expectations before a family travels.",
+    "test_measure": "Review first family tours, return visits and attributed move-ins separately. If families want an apartment type that is unavailable, update the campaign before inviting more families to tour."
   }
 }

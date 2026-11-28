@@ -55,5 +55,21 @@
     }
   ],
   "question": "Which showroom conversation most often turns into the kind of design work you want?",
-  "input": "Bring a favorite finished room, one floor plan you can share, your design and installation service area, and an outline of the steps from first meeting to design agreement."
+  "input": "Bring a favorite finished room, one floor plan you can share, your design and installation service area, and an outline of the steps from first meeting to design agreement.",
+  "deliverable": {
+    "title": "A design brief from one finished room",
+    "scope": "A project page showing the original floor plan, the constraint the designer worked around and the finished room. Add a first-meeting checklist covering layout, installation scope and who will be at the design review.",
+    "test": "Test a cabinet-only shopper and a homeowner planning a full kitchen. Each should find the right appointment with one choice."
+  },
+  "desk_example": {
+    "title": "A cabinet shopper asks for a home design visit",
+    "request": "Replacement cabinet doors",
+    "check": "The homeowner wants a product quote. The in-home slot is reserved for design-and-install projects.",
+    "decision": "Send the showroom inquiry to the product desk. Leave the designer’s field slot open."
+  },
+  "channels": {
+    "search": "Separate product-only searches from terms such as full kitchen design and installation. Update showroom hours, the designer consultation link and the map listing so homeowners arrive expecting the right meeting.",
+    "proof": "Publish a design story that credits the cabinetmaker and countertop fabricator with permission. Give collaborators a project link and include approved homeowner comments about the design process.",
+    "social": "Turn an approved floor plan and finished-room photos into a short walkthrough of one layout decision. Send interested homeowners to a design appointment, while product shoppers can reach the showroom desk."
+  }
 }

@@ -25,5 +25,21 @@
     {"title": "Follow the first inquiries through", "body": "A coordinator walks a demonstration inquiry through each office's process with us. Once launched, aggregate consultation and acceptance figures guide revisions to campaign targeting, page content and the handoff."}
   ],
   "question": "Which treatment deserves more consultation time on your calendar, and who owns the next step after the visit?",
-  "input": "Bring one treatment page, the offices where consultations take place, current booking instructions and a recent count of consultations and accepted plans. Leave patient records in the practice system."
+  "input": "Bring one treatment page, the offices where consultations take place, current booking instructions and a recent count of consultations and accepted plans. Leave patient records in the practice system.",
+  "deliverable": {
+    "title": "One request across two locations",
+    "scope": "A location selector and coordinator handoff for a chosen service. The confirmation shows which office, which type of appointment and how to reach the coordinator if the patient needs to move it.",
+    "test": "Move a sample consultation between offices. Both desks should see who owns the request and which appointment was canceled."
+  },
+  "desk_example": {
+    "title": "The patient asks for the other office",
+    "request": "First implant consultation",
+    "check": "Office B has an opening. Office A still holds a consultation for the same request.",
+    "decision": "Transfer the request to B’s coordinator. Retire the old appointment once the transfer is confirmed."
+  },
+  "channels": {
+    "search": "Research the phrases patients use for implant and veneer consultations, then check which office offers each visit. Align the office pages, map listings and consultation links with the treatment coordinator’s schedule.",
+    "proof": "Create a guide for referring dentists showing consultation types, locations and the referral route. Offer it to actual referring practices. Show verifiable clinician qualifications and only publish patient stories with appropriate permission.",
+    "social": "Use a coordinator-led video to walk through the first consultation and what the practice asks patients to bring. Link to that office’s appointment page and measure attended first consultations."
+  }
 }

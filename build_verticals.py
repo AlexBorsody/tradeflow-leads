@@ -38,8 +38,11 @@ def render_agency_pages(output, agency, dashboard, studio_link):
     a = {key: escape(value) for key, value in agency.items()}
     calendar_url = (ROOT / "content/booking-url.txt").read_text().strip()
     acquisition = (f'<p class="section-lead">{a["acquisition"]}</p>'
+                   f'<h2>{a["test_question"]}</h2><p>{a["test_source"]}</p>'
                    f'<h2>What happens after the inquiry</h2><p>{a["handoff"]}</p>'
-                   f'<p><a href="{base}dashboard.html">Explore the sample lead dashboard</a></p>'
+                   f'<h2>How to judge the pilot</h2><p>{a["test_measure"]}</p>'
+                   f'<p><a href="{base}dashboard.html">Explore the sample lead dashboard</a> · '
+                   '<a href="/#virtual-office">See the virtual office in action</a></p>'
                    f'<a class="btn" href="{base}pilot.html">Discuss a campaign</a>'
                    f'<p>{studio_link}</p>')
     booking = (f'<p class="section-lead">{a["prepare"]}</p>'

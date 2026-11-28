@@ -57,6 +57,9 @@
     "headline": "Turn treatment interest into a first visit",
     "acquisition": "Someone looking for laser hair removal wants to know which areas you treat, who performs the service and how to book a consultation. Build that path separately from the facial menu or the body-contouring package.",
     "handoff": "A guest who clicks the booking link but still has a question should reach the coordinator familiar with that service. Track consult attendance and subsequent purchases separately from returning guests moving an appointment.",
-    "prepare": "Bring the service menu, one room’s availability and the number of first consultations that led to a treatment."
+    "prepare": "Bring the service menu, one room’s availability and the number of first consultations that led to a treatment.",
+    "test_question": "Which service actually has room for a new guest?",
+    "test_source": "Pick a treatment with recurring unsold time. Use a first-visit page for new guests and your approved waitlist for existing package holders. Keep the source when someone changes dates.",
+    "test_measure": "If a full week of laser time leaves facial rooms idle, shift the campaign to the service with capacity. Compare added occupied hours across the week before paying to widen the audience."
   }
 }

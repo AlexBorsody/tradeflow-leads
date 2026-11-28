@@ -54,6 +54,9 @@
     "headline": "Win replacement estimates your crew can serve",
     "acquisition": "A homeowner comparing heat pumps needs different information from someone seeking an emergency repair. A replacement campaign should name the systems, service area and estimate process before offering an adviser visit.",
     "handoff": "Keep existing proposals with the adviser who priced them. Report on attended estimates, proposals issued and installations sold so returning calls do not inflate new demand.",
-    "prepare": "Bring a replacement service area, adviser availability and recent estimate-to-install counts."
+    "prepare": "Bring a replacement service area, adviser availability and recent estimate-to-install counts.",
+    "test_question": "Are advisers short of estimates or installers short of capacity?",
+    "test_source": "Compare open estimate visits with upcoming installation weeks. If installers are committed, start by following up on existing proposals with realistic timing.",
+    "test_measure": "Match installations back to the original estimate cohort. An adviser with a full diary and few quoted replacements may need a better service-area or job-type filter."
   }
 }

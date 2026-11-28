@@ -55,5 +55,21 @@
     }
   ],
   "question": "Which kind of contract would you take three more of next year?",
-  "input": "Bring one project you want to repeat, its approximate contract range, your service area and a sample of the fields on your estimate sheet. Redact owner names and street addresses."
+  "input": "Bring one project you want to repeat, its approximate contract range, your service area and a sample of the fields on your estimate sheet. Redact owner names and street addresses.",
+  "deliverable": {
+    "title": "A project page that earns a site visit",
+    "scope": "A finished-project story pairing photos with scope, approximate timeline and the decisions the builder handled. Its inquiry form asks what the homeowner wants to change and when they want construction to begin.",
+    "test": "Try an addition inquiry and a small repair on the same page. Only the project type the team wants should reach the addition estimator."
+  },
+  "desk_example": {
+    "title": "An addition request already has an open estimate",
+    "request": "Second-story addition walkthrough",
+    "check": "The homeowner used a different email. The property and open proposal match the estimator’s existing job.",
+    "decision": "Send the new question to that estimator and attach it to the existing project."
+  },
+  "channels": {
+    "search": "Compare searches for additions, whole-home renovation and smaller repairs with your preferred contract size. Show the neighborhoods the crew serves in the map listing and in a small set of relevant project pages.",
+    "proof": "Turn a completed addition into a photo story with owner approval and a clear description of your scope. Ask the architect or supplier credited on the job to link to the finished project where it fits their portfolio.",
+    "social": "Publish a short framing-to-finish sequence from a single build. Invite homeowners planning comparable work to request a walkthrough and retain the post as the inquiry source."
+  }
 }

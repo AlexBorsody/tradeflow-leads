@@ -25,5 +25,21 @@
     {"title": "Decide which service to expand", "body": "Review the first inquiries against available hours, attended consultations and the time staff spent following up. Use that evidence to choose the next treatment, location or device to promote."}
   ],
   "question": "Which treatment would you promote tomorrow if you could fill the right room at the right time?",
-  "input": "Bring your treatment menu, a sample week of available rooms and provider hours, and the link guests use to book today. Aggregate counts are enough."
+  "input": "Bring your treatment menu, a sample week of available rooms and provider hours, and the link guests use to book today. Aggregate counts are enough.",
+  "deliverable": {
+    "title": "A booking menu the front desk can test",
+    "scope": "A printable service-to-calendar map showing appointment length, room or device, provider and which visits require a coordinator. Start with a facial, a laser consultation and a return visit from a package.",
+    "test": "Ask two staff members to book the same sample guest. They should pick the same visit type and see the same availability."
+  },
+  "desk_example": {
+    "title": "A package holder wants to move a Friday session",
+    "request": "Earlier laser appointment",
+    "check": "The device is free Thursday. The only qualified operator is already booked.",
+    "decision": "Keep Friday reserved. Ask the coordinator for the next opening with both resources."
+  },
+  "channels": {
+    "search": "Compare searches for first laser consultations, facial packages and body contouring with the rooms your manager wants to fill. Keep the treatment menu, location hours and booking links consistent across the website and map listing.",
+    "proof": "Build a practitioner-approved first-visit guide. Ask relevant wellness partners to link to it when they refer a guest. Use staff introductions, current room photos and guest feedback cleared for publication as proof.",
+    "social": "Film a short room tour or walk through how to book a facial with an add-on. Give each post a service-specific booking link so the practice can see which topics lead to first visits."
+  }
 }

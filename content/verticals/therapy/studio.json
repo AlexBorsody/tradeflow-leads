@@ -25,5 +25,21 @@
     {"title": "Review demand alongside capacity", "body": "The owner and intake coordinator compare aggregate inquiries with the openings they actually wanted to fill. Together we choose whether to adjust the published hours, the campaign or the first-call process."}
   ],
   "question": "Which openings are hard to fill even when other clinicians or time slots have a waitlist?",
-  "input": "Bring a sample weekly schedule, your current clinician directory and the steps your coordinator uses to arrange an introductory call. Leave individual client information out of the discussion."
+  "input": "Bring a sample weekly schedule, your current clinician directory and the steps your coordinator uses to arrange an introductory call. Leave individual client information out of the discussion.",
+  "deliverable": {
+    "title": "An availability page an intake coordinator can maintain",
+    "scope": "A small directory showing who has recurring openings by day, format and payment arrangement. Give the intake coordinator a way to close a slot and a clear route for requests that need clinician review.",
+    "test": "Remove a clinician’s evening availability. A prospective client should no longer be offered that evening when requesting an introduction."
+  },
+  "desk_example": {
+    "title": "An evening request reaches a daytime-only practice",
+    "request": "Recurring evening sessions",
+    "check": "The clinician has time for an introductory call, but no recurring evening appointment.",
+    "decision": "Keep the intake request with the coordinator. Offer the practice-approved options before arranging an introduction."
+  },
+  "channels": {
+    "search": "Research practical search terms such as evening appointments or weekday telehealth. Compare advertised formats and availability with clinician openings and keep the practice’s public location and contact details current.",
+    "proof": "Offer a clear referral page to community organizations with an existing relationship to the practice. Establish trust through verified clinician biographies, languages and session formats. Patient testimonials are unnecessary for this approach.",
+    "social": "Create posts answering practical questions about an introductory call and availability. Direct readers to the intake page instead of asking them to share personal histories in comments or messages."
+  }
 }

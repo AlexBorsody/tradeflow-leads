@@ -42,6 +42,9 @@
     "headline": "Get qualified site surveys for installation work",
     "acquisition": "An EV charger installation often starts with questions about the parking location and panel. Explain the survey process and let the homeowner request a visit for the specific installation they need.",
     "handoff": "Keep the electrician responsible for technical assessment. Track survey attendance, quotes and completed installations by service so panel upgrades and charger jobs can be evaluated independently.",
-    "prepare": "Bring your target installation type, survey windows and recent quote acceptance counts."
+    "prepare": "Bring your target installation type, survey windows and recent quote acceptance counts.",
+    "test_question": "Which installation jobs are already a good fit?",
+    "test_source": "Pick a property type and installation category that your estimator regularly quotes. Show one relevant completed job, then ask who can provide access for the site visit.",
+    "test_measure": "Check how many survey slots reach a written quote. If electricians repeatedly arrive without access, change the intake question before spending more to fill those slots."
   }
 }

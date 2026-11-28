@@ -55,5 +55,21 @@
     }
   ],
   "question": "Which matters would your partners like to attract more often?",
-  "input": "Bring your practice-area list, jurisdictions served, intake stages and the name of the person who approves public copy. Aggregate counts of meetings and new engagements are enough to scope reporting."
+  "input": "Bring your practice-area list, jurisdictions served, intake stages and the name of the person who approves public copy. Aggregate counts of meetings and new engagements are enough to scope reporting.",
+  "deliverable": {
+    "title": "A referral route your intake team can recognize",
+    "scope": "A page for one professional referral source or public talk, with the firm’s matter categories, meeting format and intake contact. Staff can carry the original source into the matter record after their own review.",
+    "test": "Send two sample requests about the same meeting. Staff should see the connection and have one place to record referral credit."
+  },
+  "desk_example": {
+    "title": "Two relatives inquire after the same estate-planning talk",
+    "request": "First estate-planning meeting",
+    "check": "The intake team sees matching contact context. The firm has yet to confirm whom it may represent.",
+    "decision": "Give the requests to the same intake owner for review. Wait for the firm to clear scheduling."
+  },
+  "channels": {
+    "search": "Research how families search for estate-planning meetings, existing-document reviews and other matters the firm accepts. Keep office locations, meeting options and intake details consistent across the site and directory listings.",
+    "proof": "Give professional referrers and seminar hosts a firm-approved resource page they can cite. Use verifiable attorney backgrounds and published education materials to establish credibility without disclosing client matters.",
+    "social": "Repurpose an approved public talk into short posts about meeting logistics or the firm’s process. Route individual legal questions to intake and track registrations and attended first meetings separately."
+  }
 }

@@ -55,5 +55,21 @@
     }
   ],
   "question": "What do families learn on your tour that they can’t discover on your website today?",
-  "input": "Bring the public information for one community, a typical tour itinerary, the apartment types you want to feature and aggregate counts of inquiries, first tours and move-ins."
+  "input": "Bring the public information for one community, a typical tour itinerary, the apartment types you want to feature and aggregate counts of inquiries, first tours and move-ins.",
+  "deliverable": {
+    "title": "A tour invitation for families coordinating from different cities",
+    "scope": "An admissions page with tour length, meeting point, available tour formats and a contact for family members who need to join remotely. Admissions retains the family record and invitation list.",
+    "test": "Add a second relative to a sample tour. Both should receive the agreed arrangements while the admissions log shows one household."
+  },
+  "desk_example": {
+    "title": "A daughter books after her brother has already toured",
+    "request": "Family visit to the same community",
+    "check": "The admissions director recognizes the family and confirms this would be a return visit.",
+    "decision": "Attach the visit to the existing admissions record and preserve the original referral source."
+  },
+  "channels": {
+    "search": "Research searches by community location and tour intent. Keep address, directions, tour hours and current community information consistent across map listings and each property’s page.",
+    "proof": "Offer actual referral partners a link to the community’s tour guide and admissions contact. Use current property photos and authorized family comments to show what visitors can see for themselves.",
+    "social": "Publish a staff-led tour of a common space or an accessibility walkthrough with the community’s approval. Link to the tour desk and compare first family tours with repeat family visits."
+  }
 }

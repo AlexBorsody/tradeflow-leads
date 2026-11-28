@@ -46,6 +46,9 @@
     "headline": "Reach patients ready to discuss a new smile",
     "acquisition": "An implant inquiry often starts with a question about cost. A veneer inquiry may start with a photo. Give each treatment its own consultation path, with practice-approved answers and a clear first appointment.",
     "handoff": "Track which inquiries reach the treatment coordinator, which patients attend and which plans they accept. An accepted treatment plan may span several visits, so count the patient acquisition once.",
-    "prepare": "Bring one treatment type, consultation capacity and aggregate counts of attended consults and accepted plans."
+    "prepare": "Bring one treatment type, consultation capacity and aggregate counts of attended consults and accepted plans.",
+    "test_question": "Is the bottleneck chair time or the first callback?",
+    "test_source": "Trace the last three unbooked consultation requests in the practice system. A request waiting on the coordinator calls for a different test from a week with no consult chair available.",
+    "test_measure": "Start with one consultation type at one office. Compare completed first consults with plans presented to that same group. Review plan acceptance later, after patients have had time to decide."
   }
 }

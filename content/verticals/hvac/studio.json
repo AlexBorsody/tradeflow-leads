@@ -37,5 +37,21 @@
     {"title": "Review the sold work", "body": "Once the campaign runs, bring the install calendar and quote outcomes to the review. Together we decide which system pages deserve more spend and which service areas need a tighter boundary."}
   ],
   "question": "Which installations would you like to see on next month's crew calendar?",
-  "input": "Bring your install territory, the systems you sell, and a rough count of recent estimates and completed replacements. We can scope the website, campaign, and dispatch handoff around one crew."
+  "input": "Bring your install territory, the systems you sell, and a rough count of recent estimates and completed replacements. We can scope the website, campaign, and dispatch handoff around one crew.",
+  "deliverable": {
+    "title": "A replacement campaign your dispatcher can switch off",
+    "scope": "A system-specific estimate page tied to the adviser’s service ZIP codes and estimate windows. Include a separate dispatch route for current customers seeking service.",
+    "test": "Close an adviser’s route for the day. New replacement requests should reach the next available window while repair callers still reach dispatch."
+  },
+  "desk_example": {
+    "title": "A repair customer clicks the replacement ad",
+    "request": "Same-day service request",
+    "check": "The homeowner needs an existing unit repaired. Today’s available window belongs to a replacement adviser.",
+    "decision": "Route to service dispatch and keep the replacement estimate window open."
+  },
+  "channels": {
+    "search": "Compare search terms for heat-pump replacement and ductless additions with repair demand. Align service areas and estimate hours in the business listing, and give service customers a route to dispatch.",
+    "proof": "Feature an approved installation with details about the property and project scope. Check that eligible manufacturer or trade directories link to the correct page and invite genuine feedback after completed work.",
+    "social": "Use an adviser-led installation walkthrough to show homeowners what an estimate visit covers. Give the post a replacement-estimate link and direct breakdown calls to the service line."
+  }
 }

@@ -46,6 +46,9 @@
     "headline": "Build a roof inspection pipeline you can follow through to sale",
     "acquisition": "A homeowner researching a replacement wants to know which roofs you work on and what an inspection covers. Connect examples of comparable jobs to an inspection request within the estimator’s territory.",
     "handoff": "Record the property and estimator once. When weather forces a change, move the existing inspection. Review completed inspections, proposals and signed replacements against the original source.",
-    "prepare": "Bring the roofing system you want to sell, service territory and recent inspection-to-contract counts."
+    "prepare": "Bring the roofing system you want to sell, service territory and recent inspection-to-contract counts.",
+    "test_question": "Which roofs do you want the estimator to spend a morning on?",
+    "test_source": "Lead with a finished roof that matches the systems and territory you want to serve. Ask enough about the property to distinguish a replacement discussion from a repair request.",
+    "test_measure": "Separate weather-delayed inspections from lost inquiries. Review completed inspections and signed replacements after the rescheduled group has had time to receive its proposals."
   }
 }

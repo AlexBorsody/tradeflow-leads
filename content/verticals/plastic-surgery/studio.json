@@ -25,5 +25,21 @@
     {"title": "Test the complete request", "body": "A demonstration request lets staff check the initial response, assignment and booking instructions. After launch the practice can review aggregate consult activity and make adjustments for the next available dates."}
   ],
   "question": "Which procedure would benefit most from a dedicated consultation day, and how long do patients usually take to decide?",
-  "input": "Bring the surgeon's procedure list, available consultation blocks, the coordinator's current handoff and aggregate counts of recent consults and surgical bookings. Sample schedules can use invented names."
+  "input": "Bring the surgeon's procedure list, available consultation blocks, the coordinator's current handoff and aggregate counts of recent consults and surgical bookings. Sample schedules can use invented names.",
+  "deliverable": {
+    "title": "A consult-day handoff your coordinator can rehearse",
+    "scope": "A procedure-specific inquiry page, coordinator reply and consult-day roster. The practice approves the surgeon’s details, consultation fee and which questions require a clinician.",
+    "test": "Have the coordinator rehearse a scheduling request and a clinical question. They should end up with different owners."
+  },
+  "desk_example": {
+    "title": "A consult request includes a suitability question",
+    "request": "First facial surgery consultation",
+    "check": "The caller asks whether a procedure is appropriate before selecting a date.",
+    "decision": "Route the question to the practice through approved intake. Leave the consultation unconfirmed."
+  },
+  "channels": {
+    "search": "Group search terms by consultation type and surgeon availability. Review each location’s map listing, practice hours and appointment link against the procedure pages the clinical team approves.",
+    "proof": "Publish a practice-approved surgeon profile with verifiable credentials and a consultation guide that referring practices can link to. The practice controls permission and review for any patient imagery or testimonials.",
+    "social": "Build short posts around the questions a coordinator can answer publicly, such as where to park or how a consult day runs. Route individual medical questions to the practice’s existing intake channel."
+  }
 }
