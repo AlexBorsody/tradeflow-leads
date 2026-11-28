@@ -33,7 +33,7 @@
     },
     {
       "type": "pricing",
-      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$95 to $250 per qualified, attended estimate visit</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">$120 per qualified, attended estimate visit</p><p>This is an indicative range. We agree on the exact fee, scope and exclusions before launch. The recovery pilot starts with existing inquiries and requires no ad budget.</p>\n</div></section>"
     },
     {
       "type": "faq",
