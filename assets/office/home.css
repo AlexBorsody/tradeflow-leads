@@ -35,3 +35,28 @@
 .pitch-links a { font-weight: 600; text-underline-offset: .18em; }
 
 .hero-copy > .origin-signature { display: block; width: clamp(96px, 8vw, 112px); max-width: 100%; height: auto; margin: 0 0 .65rem; }
+
+.specialty-picker { border-bottom: 1px solid var(--line); }
+.specialty-picker > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+  cursor: pointer;
+  list-style: none;
+}
+.specialty-picker > summary::-webkit-details-marker { display: none; }
+.specialty-picker > summary h2 { margin: 0; font-size: clamp(1.55rem, 3vw, 2.25rem); }
+.specialty-picker > summary::after {
+  content: "";
+  width: .65rem;
+  height: .65rem;
+  flex: none;
+  margin-inline-end: .3rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.specialty-picker[open] > summary::after { transform: rotate(225deg); }
+.specialty-picker > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
