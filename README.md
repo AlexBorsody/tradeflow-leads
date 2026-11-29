@@ -45,3 +45,12 @@ Owner rule, 2026-11-28: no em dashes anywhere on the site, in copy, titles, scri
 ## Join our team page
 
 Added 2026-11-28 at the owner's request: `/join/` (hand-built from the booking page shell) and a "Join our team" pill in the footer of every page and in `templates/vertical.html`, next to the GhostOp pill. Owner rule: the page only invites people to get in touch. It says nothing about pay, shares or terms; he discusses those with each person himself. Do not add them. `templates/studio.html` and `templates/agency-page.html` do not carry the footer pills, so a rebuild of those pages would drop the link along with the other pills.
+
+## Seal placement and Chamber badge (2026-11-29)
+
+Owner rules, both applied to every page, `templates/` and the build scripts:
+
+- The Made in Tampa Bay seal must not add white space. The strip under the header now has zero height and the 55px seal hangs 8px into the space that was already there, right-aligned with the nav. Do not give that strip padding or height again. `styles.css` reserves room on the right of the agency link band so its text clears the seal.
+- The Tampa Bay Chamber of Commerce pill and its image are removed until the owner confirms he has been accepted as a member. Do not restore them before then. Earlier notes in this file that mention a Chamber pill describe the footer before this change. The unused `.chamber-member` styles are left in `styles.css` for when the badge returns.
+
+Checked in headless Chrome at 390px and 1280px on the homepage, a specialty page, a studio page, the booking page and the join page.

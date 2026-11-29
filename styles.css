@@ -494,3 +494,7 @@ a { color: var(--orange-dark); }
   font-size: .62rem;
   font-weight: 400;
 }
+
+/* Seal clearance (owner, 2026-11-29): the Made in Tampa Bay seal now hangs from a zero-height strip under the
+   header, so it adds no white space. On pages that open with the agency link band, keep the link text clear of it. */
+main > .agency-route:first-child .wrap { padding-right: 84px; min-height: 55px; }
