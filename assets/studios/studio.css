@@ -85,3 +85,5 @@ h3{font:600 clamp(1.25rem,1.9vw,1.65rem)/1.16 var(--display);letter-spacing:-.02
 .bay-signature img { width: 84px; height: auto; vertical-align: middle; }
 /* Offer line under the booking buttons. Dark text on any background, set per section below. */
 .free-note{font:600 .95rem/1.45 var(--sans);margin-top:.9rem;max-width:40ch}
+/* Gap between the intro and the custom app line in the hero. */
+.hero .lede+p{margin-top:.9rem}
