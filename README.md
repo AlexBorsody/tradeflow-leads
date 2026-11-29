@@ -41,3 +41,7 @@ Added 2026-11-28 at the owner's request (About page, plus a lean-model line in t
 ## Style rule: no em dashes
 
 Owner rule, 2026-11-28: no em dashes anywhere on the site, in copy, titles, scripts or generated pages. Use a period, comma or colon. The last one (the workflow name in `assets/office/demo.js`) was removed that day. Check before committing with `grep -rIl '—\|&mdash;' .`.
+
+## Join our team page
+
+Added 2026-11-28 at the owner's request: `/join/` (hand-built from the booking page shell) and a "Join our team" pill in the footer of every page and in `templates/vertical.html`, next to the GhostOp pill. The program is single level: a partner who introduces a business earns a share of what that business pays, and the owner keeps a share for the platform and the work. Nobody is paid for recruiting other people; the owner dropped the multi-level idea. The page publishes no percentages because the split is not set, and it says plainly that partner pay starts when customers start paying, since the desk is free today. The owner wants the first proven partners offered a bigger role. Add the split to the page once he sets it. `templates/studio.html` and `templates/agency-page.html` do not carry the footer pills, so a rebuild of those pages would drop the link along with the other pills.
