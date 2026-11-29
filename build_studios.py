@@ -43,6 +43,28 @@ def studio_address(slug, active):
     return f"https://{slug}.ghostop.ai/" if slug in active else f"/agencies/{slug}/"
 
 
+# Offer line (owner, 2026-11-28): everything is free while we win our first customers.
+# It sits under every call to action on the specialty sites so the price is never a question.
+FREE = "Free right now while we win our first customers."
+# One label for every booking button, so a visitor always knows what the next step is.
+CALL = "Book a 15-minute call"
+# The same three steps open every specialty site. Plain wording on purpose (grade 6 or so).
+START = (
+    {"title": "1. A 15-minute call", "body": "Tell us which work you want more of. No slides."},
+    {"title": "2. We build the first piece", "body": "One page, one campaign or one follow-up flow, built around that work. " + FREE},
+    {"title": "3. You see what it brought in", "body": "Inquiries, booked visits and paid work in one view. Then you decide what comes next."},
+)
+
+
+def free_note():
+    return f'<p class="free-note">{escape(FREE)}</p>'
+
+
+def first_sentence(text):
+    """Short summary for the home page service list, taken from the service's own copy."""
+    return text.split(". ")[0].rstrip(".") + "."
+
+
 def link(href, label, css="textlink"):
     return f'<a class="{css}" href="{escape(href)}">{escape(label)}</a>'
 
@@ -77,7 +99,7 @@ def desk_example(example):
 def closeout(studio, contact):
     return (f'<section class="slab closeout"><div class="frame feature"><div>{eye("Project inquiries")}'
             f'<h2>{escape(studio["question"])}</h2></div><div><p>{escape(studio["input"])}</p>'
-            f'{link(contact, "Plan a project", "btn")}</div></div></section>')
+            f'{link(contact, CALL, "btn")}{free_note()}</div></div></section>')
 
 
 def visual(visual_info, studio, assets, slug):
@@ -95,12 +117,16 @@ def visual(visual_info, studio, assets, slug):
 
 def home_body(studio, paths, artwork):
     ex = studio["example"]
-    services = ''.join(f'<div class="row"><h3>{link(paths["services"] + "#service-" + str(i), s["title"], "service-link")}</h3></div>'
+    # Each service shows its first sentence, so the list says something without a tap.
+    services = ''.join(f'<div class="row"><h3>{link(paths["services"] + "#service-" + str(i), s["title"], "service-link")}</h3>'
+                       f'<p>{escape(first_sentence(s["body"]))}</p></div>'
                        for i, s in enumerate(studio['services'], 1))
     return (
         f'<section class="frame hero"><div>{eye(studio["audience"])}<h1>{escape(studio["headline"])}</h1>'
         f'<p class="lede">{escape(studio["intro"])}</p><div class="actions">'
-        f'{link(paths["contact"], "Discuss a project", "btn")}{link(paths["work"], "View a sample project")}</div></div>{artwork}</section>'
+        f'{link(paths["contact"], CALL, "btn")}{link(paths["work"], "See a sample project")}</div>{free_note()}</div>{artwork}</section>'
+        f'<section class="slab"><div class="frame split"><div class="split-intro">{eye("How it starts")}'
+        f'<h2>Three steps, no contract</h2></div>{rows(START)}</div></section>'
         f'<section class="slab tint"><div class="frame split"><div class="split-intro">{eye("Studio services")}'
         f'<h2>What we can build together</h2></div><div class="rows">{services}</div></div></section>'
         f'<section class="slab"><div class="frame feature"><div>{eye("Illustrative project")}<h2>{escape(ex["title"])}</h2></div>'
@@ -152,6 +178,8 @@ def studio_body(studio, paths, leads):
             + '<div><p>The studio founder built a digital agency helping businesses acquire customers through search. '
             + 'His software integration work in utilities brings a second skill to the studio: tracing what happens '
             + 'when a request crosses a website, an inbox and a scheduling system.</p>'
+            # Lean-model line: same point as the main site's "Why we cost less". No competitor is named.
+            + '<p>There is no office lease and no layers of account managers. You work with the person who builds it.</p>'
             + '<p class="actions">' + link("https://ghostop.ai/", "Explore GhostOp’s technical work")
             + link(leads + "/#about", "Meet the team behind the booking desk") + '</p></div></div></section>'
             + f'<section class="slab tint"><div class="frame split"><div>{eye("Working together")}<h2>How the project runs</h2></div>'
@@ -159,10 +187,10 @@ def studio_body(studio, paths, leads):
 
 
 def contact_body(studio, calendar):
-    return (pagehead("Project inquiries", "Discuss a project", studio["question"])
+    return (pagehead("Project inquiries", CALL, studio["question"])
             + '<section class="slab"><div class="frame split"><div class="split-intro"><h2>Book an introduction</h2>'
             + '<p>Choose a time on our shared GhostOp booking calendar. The first call is 15 minutes.</p>'
-            + '<div class="actions">' + link(calendar, "Choose a time", "btn") + '</div></div><div>'
+            + '<div class="actions">' + link(calendar, "Choose a time", "btn") + '</div>' + free_note() + '</div><div>'
             + panel("What to bring", studio["input"])
             + '<div class="row"><h3>What comes next</h3><p>We’ll agree on the business problem, who owns the current workflow, '
             + 'and what evidence would justify the investment. We can then scope the deliverables and the approvals your team needs.</p></div>'
@@ -175,6 +203,9 @@ def render_studio(slug, studio, vertical, directory, canonical_root, standalone,
     booking_base = "/" + Path(vertical["path"]).parent.as_posix() + "/"
     leads = ORIGIN if standalone else ""
     demo = leads + booking_path + "#virtual-office"
+    if slug == "assisted-living":
+        # The operator demo lives on owners.html. The plain path is the family-facing page.
+        demo = leads + "/assisted-living/owners.html#virtual-office"
     dashboard = leads + booking_base + "dashboard.html"
     family, ink, accent, wash = PALETTES[slug]
     calendar = (ROOT / "content/booking-url.txt").read_text().strip()
@@ -198,7 +229,7 @@ def render_studio(slug, studio, vertical, directory, canonical_root, standalone,
             body = contact_body(studio, calendar)
             title, description = "Project inquiries | " + studio['brand'], studio['input']
         nav = []
-        for name, label in [("services", "Services"), ("work", "Sample work"), ("studio", "Studio"), ("contact", "Start a project")]:
+        for name, label in [("services", "Services"), ("work", "Sample work"), ("studio", "Studio"), ("contact", "Book a call")]:
             current = ' aria-current="page"' if key == name else ''
             style = ' class="inquire"' if name == "contact" else ''
             nav.append(f'<a href="{paths[name]}"{style}{current}>{label}</a>')
