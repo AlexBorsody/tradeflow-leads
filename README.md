@@ -12,6 +12,8 @@ Homepage specialty picker (`index.html`, `details.specialty-picker`; styles in `
 
 Owner decision, 2026-11-28: the line under the homepage lab ("Browser rehearsal with sample data" and the "Download the same rules for n8n" link) was removed. `demo.js` still builds the workflow but only attaches it if `#download-flow` exists.
 
+Footer GhostOp link (owner, 2026-11-28): every footer badge row has a "GhostOp.ai" pill next to the Chamber Member pill, same pill style; templates included.
+
 Header GhostOp button (owner, 2026-11-28): the "Part of GhostOp.ai" button sits in the header next to the logo on every page (`.ghostop-brand-group`; styled by `assets/ghostop-brand.css` on Pro Booking Desk pages, inline on agency microsites). The strip under the header now holds only the Made in Tampa Bay seal, 55px, right-aligned with the nav. Templates match, so rebuilds keep it.
 
 Header brand strip and footer (owner, 2026-11-28): the owner preferred the earlier strip under the header, so the "Part of GhostOp.ai" badge and Made in Tampa Bay seal sit there again (removed from inside the header), now inside the page container (`.wrap` on main pages, `.frame` on agency microsites) so the right edge matches the nav. Footers are the sitemap links plus the Chamber and Tampa Bay icons; the footer brand name and the "small studio network" line were removed.
