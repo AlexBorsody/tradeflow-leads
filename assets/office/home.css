@@ -36,22 +36,36 @@
 
 .hero-copy > .origin-signature { display: block; width: clamp(96px, 8vw, 112px); max-width: 100%; height: auto; margin: 0 0 .65rem; }
 
-/* Specialty picker (homepage). Collapsed by default; the summary is a navy band with an
-   orange Show/Hide button so the section reads as a clear call to action, not a footnote. */
-.specialty-picker { background: var(--navy-dark); border-block: 1px solid #344f69; }
-.specialty-picker > summary { cursor: pointer; list-style: none; }
-.specialty-picker > summary::-webkit-details-marker { display: none; }
-.picker-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem 2rem;
-  padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+/* Specialty picker (homepage). Collapsed by default.
+   2026-11-28: the old full-width navy band read as a section divider. It is now a contained
+   card (page width, rounded, border + shadow) with a peek row of specialty chips, an orange
+   Show/Hide button with a chevron, and a lift on hover so it clearly reads as tap-to-open. */
+.specialty-picker {
+  width: min(1134px, calc(100% - 2 * clamp(20px, 4vw, 64px)));
+  margin: clamp(2rem, 4.5vw, 3.75rem) auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(13, 35, 57, .06), 0 10px 28px rgba(13, 35, 57, .10);
+  overflow: hidden;
+  transition: box-shadow .18s, border-color .18s, transform .18s;
 }
-.picker-copy { display: grid; gap: .45rem; min-width: 0; }
-.desk-home .specialty-picker .desk-label { color: #ffd2b0; margin: 0; }
-.desk-home .specialty-picker > summary h2 { margin: 0; color: #fff; font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.05; }
-.picker-sub { color: #c9d6e2; max-width: 62ch; font-size: clamp(.95rem, 1.3vw, 1.06rem); }
+.specialty-picker:not([open]):hover { border-color: #f0b58c; box-shadow: 0 2px 4px rgba(13, 35, 57, .08), 0 16px 36px rgba(13, 35, 57, .16); transform: translateY(-2px); }
+.specialty-picker > summary {
+  cursor: pointer;
+  list-style: none;
+  display: block;
+  /* Orange accent strip on the left edge: a card cue, not a divider. */
+  border-left: 5px solid var(--orange);
+  padding: clamp(1.25rem, 2.6vw, 2rem) clamp(1.1rem, 3vw, 2.25rem);
+}
+.specialty-picker > summary::-webkit-details-marker { display: none; }
+.specialty-picker[open] > summary { border-bottom: 1px solid var(--line); background: var(--bg-alt); }
+.picker-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.picker-copy { display: grid; gap: .4rem; min-width: 0; }
+.desk-home .specialty-picker .desk-label { margin: 0; }
+.desk-home .specialty-picker > summary h2 { margin: 0; color: var(--navy-dark); font-size: clamp(1.65rem, 3vw, 2.5rem); line-height: 1.08; }
+.picker-sub { color: var(--muted); max-width: 64ch; font-size: clamp(.93rem, 1.2vw, 1.02rem); }
 .picker-toggle {
   flex: none;
   display: inline-flex;
@@ -59,26 +73,53 @@
   gap: .6rem;
   background: var(--orange);
   color: var(--navy-dark);
-  border-radius: 7px;
-  padding: .85rem 1.2rem;
+  border-radius: 999px;
+  padding: .8rem 1.25rem;
   font-weight: 650;
   white-space: nowrap;
+  box-shadow: 0 3px 10px rgba(232, 106, 23, .3);
 }
+/* Chevron: points down when closed, up when open. */
 .picker-toggle::after {
   content: "";
   width: .5rem;
   height: .5rem;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
   transform: translateY(-2px) rotate(45deg);
+  transition: transform .18s;
 }
 .specialty-picker > summary:hover .picker-toggle { background: #f6863b; }
 .specialty-picker[open] .picker-toggle::after { transform: translateY(2px) rotate(225deg); }
 .picker-toggle .when-open, .specialty-picker[open] .picker-toggle .when-closed { display: none; }
 .specialty-picker[open] .picker-toggle .when-open { display: inline; }
-.specialty-picker > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
-.specialty-picker #specialties { background: var(--bg); padding-block: .5rem 1rem; }
+/* Peek row: small photo chips preview what is inside. Hidden once open (the tiles take over). */
+.picker-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
+.picker-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .3rem .8rem .3rem .3rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-alt);
+  color: var(--navy);
+  font-size: .88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.picker-chip img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; display: block; }
+.picker-chip.picker-more { padding-left: .8rem; background: #fff3ea; border-color: #f3c7a6; color: #ac4b0a; }
+.specialty-picker[open] .picker-chips { display: none; }
+.specialty-picker > summary:focus-visible { outline: 3px solid #ac4b0a; outline-offset: -3px; border-radius: 16px 16px 0 0; }
+.specialty-picker #specialties { padding-block: .25rem .75rem; }
+/* Tile sections sit inside the card, so trim the page gutters. */
+.specialty-picker #specialties .wrap { max-width: none; padding-inline: clamp(1.1rem, 3vw, 2.25rem); }
 @media (max-width: 680px) {
   .picker-bar { flex-direction: column; align-items: flex-start; }
-  .picker-toggle { width: 100%; justify-content: center; }
+  .picker-toggle { width: 100%; justify-content: center; order: 3; }
+  .picker-chip { font-size: .82rem; }
+  /* On phones show four chips plus the "+ more" chip so the peek stays one or two rows. */
+  .picker-chip:nth-child(n+5):not(.picker-more) { display: none; }
 }
+@media (prefers-reduced-motion: reduce) { .specialty-picker, .picker-toggle::after { transition: none; } .specialty-picker:not([open]):hover { transform: none; } }

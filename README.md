@@ -10,6 +10,8 @@ Keep every agency microsite under `/agencies/<specialty>/` on probookingdesk.com
 
 Homepage specialty picker (`index.html`, `details.specialty-picker`; styles in `assets/office/home.css`). Owner decision, 2026-11-28: keep the tiles collapsed so they do not fill the page, but make the closed state stand out. The summary is a full-width navy band with a "Pick your specialty" label, the "Explore specialties" heading, a one-line list of the verticals and an orange Show/Hide button. If you add or remove a vertical tile, update that one-line list too.
 
+Update, 2026-11-28: the owner said the navy band looked like a divider, not an expandable section. The closed picker is now a contained card (page width, rounded corners, border and shadow, orange left accent) with a row of photo chips previewing six specialties plus a "+6 more" chip, and an orange pill "Show specialties" button with a chevron. The card lifts on hover. The chips hide once open. If you change the tile count, update the "+N more" chip too.
+
 Owner decision, 2026-11-28: the line under the homepage lab ("Browser rehearsal with sample data" and the "Download the same rules for n8n" link) was removed. `demo.js` still builds the workflow but only attaches it if `#download-flow` exists.
 
 Footer GhostOp link (owner, 2026-11-28): every footer badge row has a "GhostOp.ai" pill next to the Chamber Member pill, same pill style; templates included.
