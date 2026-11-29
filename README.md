@@ -54,3 +54,7 @@ Owner rules, both applied to every page, `templates/` and the build scripts:
 - The Tampa Bay Chamber of Commerce pill and its image are removed until the owner confirms he has been accepted as a member. Do not restore them before then. Earlier notes in this file that mention a Chamber pill describe the footer before this change. The unused `.chamber-member` styles are left in `styles.css` for when the badge returns.
 
 Checked in headless Chrome at 390px and 1280px on the homepage, a specialty page, a studio page, the booking page and the join page.
+
+## Agency and custom software positioning
+
+Keep booking recovery as the entry offer. The homepage and specialty pages introduce full-service search marketing and custom development. Each studio.json supplies an illustrative app_example for its home and services pages. The #custom-apps link opens that studio’s build offer. Scope custom work individually. The client login is a future product.

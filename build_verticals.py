@@ -88,7 +88,7 @@ def build():
         url = studio_address(source.parent.name, active)
         fields["studio_link"] = (f'<a href="{escape(url)}">Explore {escape(studio["brand"])}, '
                                  f'the full-service agency for {escape(studio["audience"].lower())}</a>')
-        fields["agency_services"] = (f'<a href="{escape(url)}services/">Explore our full agency services for '
+        fields["agency_services"] = (f'<a href="{escape(url)}services/">Explore SEO, paid search and custom apps for '
                                     f'{escape(studio["audience"].lower())} <span aria-hidden="true">→</span></a>')
         links, home = render_agency_pages(output, fields["agency"], fields["dashboard"], fields["studio_link"], fields["agency_services"])
         fields["navigation"] = links

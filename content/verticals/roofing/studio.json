@@ -3,6 +3,7 @@
   "audience": "Roofing companies",
   "headline": "Turn your finished roofs into the next inspection",
   "intro": "Your best sales material is already in a project folder. We turn finished roofs into a website and ads, then track each inspection request through to a signed contract.",
+  "app_example": "An inspection tracker could connect a site visit, its photos and the outstanding roof estimate.",
   "services": [
     {
       "title": "Publish a portfolio with useful project detail",

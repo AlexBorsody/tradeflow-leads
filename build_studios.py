@@ -123,7 +123,8 @@ def home_body(studio, paths, artwork):
                        for i, s in enumerate(studio['services'], 1))
     return (
         f'<section class="frame hero"><div>{eye(studio["audience"])}<h1>{escape(studio["headline"])}</h1>'
-        f'<p class="lede">{escape(studio["intro"])}</p><div class="actions">'
+        f'<p class="lede">{escape(studio["intro"])}</p>'
+        f'<p>{link(paths["services"] + "#custom-apps", "Have an idea for a custom app?")} {escape(studio["app_example"])}</p><div class="actions">'
         f'{link(paths["contact"], CALL, "btn")}{link(paths["work"], "See a sample project")}</div>{free_note()}</div>{artwork}</section>'
         f'<section class="slab"><div class="frame split"><div class="split-intro">{eye("How it starts")}'
         f'<h2>Three steps, no contract</h2></div>{rows(START)}</div></section>'
@@ -145,6 +146,11 @@ def services_body(studio, paths):
     services = ''.join(
         f'<article class="service" id="service-{i}"><h2>{escape(item["title"])}</h2><p>{escape(item["body"])}</p></article>'
         for i, item in enumerate(studio['services'], 1))
+    # The home-page app link lands on the scoped build offer for this specialty.
+    services += ('<article class="service" id="custom-apps"><h2>Custom software for your team</h2>'
+                 f'<p>{escape(studio["app_example"])}</p><p>Bring us the spreadsheet or manual step you want to replace. '
+                 'You work directly with the developer. We use AI to prototype the first workflow, test it with your team '
+                 'and quote the integrations and rollout once the scope is clear. That keeps overhead low.</p></article>')
     return (pagehead(studio['brand'], "Agency services", studio['intro'])
             + f'<section class="slab"><div class="frame service-grid">{services}</div></section>'
             + f'<section class="slab tint"><div class="frame split"><div>{eye("Sample deliverable")}'
