@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="assets/ghostop-brand.css">
 <link rel="stylesheet" href="/assets/office/home.css">
 <script type="module" src="/assets/office/demo.js"></script>
+<script type="module" src="/assets/office/slot-review.js"></script>
 </head>
 <body class="desk-home"><a class="skip" href="#virtual-office">Skip to the virtual office</a><header class="site-header">
   <div class="wrap header-inner">
@@ -20,8 +21,9 @@
 <div class="wrap" style="display:flex;justify-content:flex-end;align-items:flex-start;height:0;overflow:visible;position:relative;z-index:2;pointer-events:none"><img src="/assets/studios/tampa-bay.svg" width="55" height="55" style="width:55px;height:55px;display:block;margin-top:8px" alt="Made in Tampa Bay"></div><main><section class="desk-hero" id="virtual-office"><div class="wrap hero-layout">
 <div class="hero-copy" id="lead-generation">
   <h1>Turn more inquiries into <em>kept appointments.</em></h1>
-  <p class="deck">Start with a free 30-day pilot to follow up on referrals and missed inquiries. Need more leads or a tool built for your team? Our GhostOp studio handles keyword research, local SEO, paid search and custom app development. You work directly with the people building it.</p>
+  <p class="deck">Bring us the last three bookings you lost. In a free 30-day pilot, we trace what your team already recovered, work one missed opportunity at a time and check who actually showed up.</p>
   <div class="hero-actions"><a class="desk-btn" href="/book/">Book a 15-minute pilot call <span aria-hidden="true">→</span></a><a class="desk-link" href="#specialties">Find your specialty</a></div>
+  <p class="founder-credit"><a href="/about.html#founder">Meet our founder</a> · A Silicon Alley fintech co-founder with 20 years building apps and growing businesses. Today he builds software electric crews rely on during outages.</p>
   <section id="recipe" aria-labelledby="recipe-title">
     <h2 id="recipe-title">Our 30-day formula</h2>
     <ol class="pitch-list" role="list">
@@ -30,7 +32,7 @@
         <div class="pitch-links"><a href="#model">How we work with your existing tools</a><a href="#specialties">Find your specialty</a></div>
       </details></li>
       <li><details><summary>Choose one service worth filling.</summary>
-        <p>Pick the service, location and openings you want to fill. If inquiries already come in, we start with missed calls or your waitlist. If you still have room after the pilot, we can manage a search ad budget to bring in new inquiries.</p>
+        <p>Pick a service with open capacity and enough margin to justify the work. If referrals stall before booking, start there. If too few people inquire in the first place, test one referral source or one service-and-location search campaign. You approve any ad budget separately.</p>
         <div class="pitch-links"><a href="#specialties">See the approach for your specialty</a><a href="#phase-2-ads">Explore optional ad management</a></div>
       </details></li>
       <li><details><summary>Put the AI booking desk to work.</summary>
@@ -39,7 +41,7 @@
       </details></li>
       <li><details><summary>See who booked and who showed up.</summary>
         <p>Follow each inquiry from its source to the calendar. We track new and recovered visits separately and check whether moving someone into an opening left another slot empty.</p>
-        <div class="pitch-links"><a href="#tracking">Explore the sample dashboard</a></div>
+        <div class="pitch-links"><a href="#slot-review">Try the two-day calendar</a><a href="#tracking">Explore the sample dashboard</a></div>
       </details></li>
       <li><details><summary>Free right now.</summary>
         <p>We are not charging while we win our first customers. A visit qualifies when it meets the pilot terms and your schedule confirms attendance. At day 30, compare the value of the extra visits with the cost of filling them.</p>
@@ -73,9 +75,33 @@
 }</pre></div></div>
 <p class="lab-foot">Browser rehearsal with sample data. <a id="download-flow" data-enhanced hidden download="pro-booking-desk-rehearsal.json">Download the same rules for n8n ↓</a></p>
 </div></section><section class="office-section tools-band" id="tools"><div class="wrap"><div class="section-title">
-<p class="desk-label">Inside the virtual office</p><h2>Watch the virtual office at work.</h2><p>Our own acquisition desk already assigns a next action and remembers its decision between runs. Paperclip can assign work across agents. n8n can connect the apps where each decision happens. Both are options for partner pilots.</p></div>
+<p class="desk-label">Inside the virtual office</p><h2>What would you give the booking desk to do?</h2><p>We build custom workflows for the software your team uses. Paperclip gives each task an owner. n8n moves a record between steps. Try the cancellation example below, then explore two designs we could adapt to your business.</p></div>
 <div class="tool-grid"><article class="tool-card"><div class="screen"><video controls playsinline preload="none" width="1280" height="780" poster="/assets/office/paperclip-runs.webp" aria-label="Silent official Paperclip tour of dashboard, agent activity, tasks and organization chart"><source src="/assets/office/paperclip-tour.mp4" type="video/mp4"></video></div><div class="tool-copy"><p class="desk-label">Paperclip · Official product tour</p><h3>See who owns the work.</h3><p>Press play to see an agent’s runs, its assigned tasks and the team’s reporting lines. In our proposed office, intake owns eligibility, scheduling owns the calendar handoff, and reporting checks attendance before a result is counted.</p><a href="https://github.com/paperclipai/paperclip">Explore Paperclip ↗</a></div></article>
-<article class="tool-card"><a class="screen n8n-screen" href="/assets/office/n8n-agents.webp" aria-label="Enlarge the official n8n workflow example"><img src="/assets/office/n8n-agents.webp" width="1400" height="912" loading="lazy" alt="n8n editor with a coordinating agent connected to specialist tools"></a><div class="tool-copy"><p class="desk-label">n8n · Workflow editor</p><h3>Follow a decision across tools.</h3><p>The editor shows how a task passes between nodes. Our downloadable example uses the same rules as the rehearsal above. Import it into n8n and run it manually to see four routing decisions. It uses fictional records and needs no credentials.</p><a href="#lab">Try the routing example ↑</a></div></article></div>
+<article class="tool-card"><a class="screen n8n-screen" href="/assets/office/n8n-agents.webp" aria-label="Enlarge the official n8n workflow example"><img src="/assets/office/n8n-agents.webp" width="1400" height="912" loading="lazy" alt="n8n editor with a coordinating agent connected to specialist tools"></a><div class="tool-copy"><p class="desk-label">n8n · Workflow editor</p><h3>Follow a decision across tools.</h3><p>The editor connects the steps in a booking workflow. Try the routing rehearsal or download the two-day calendar example below. Both run on fictional records. A client setup starts with your approved calendar and contact rules.</p><a href="#lab">Try the routing example ↑</a></div></article></div>
+<article class="calendar-review" id="slot-review" aria-labelledby="slot-title">
+  <div class="calendar-intro">
+    <p class="desk-label">Interactive prototype · Fictional week</p>
+    <h3 id="slot-title">Thursday filled. What happened to Friday?</h3>
+    <p>A customer moves from Friday into a Thursday cancellation. The calendar shows a successful fill. Follow both slots to see what the business gained.</p>
+    <label for="slot-case" class="case-control" hidden>Change the outcome
+      <select id="slot-case">
+        <option value="moved">Friday stayed empty</option>
+        <option value="refilled">A new customer came on Friday</option>
+        <option value="native">The existing waitlist filled Thursday first</option>
+        <option value="pending">Friday’s attendance is unconfirmed</option>
+      </select>
+    </label>
+  </div>
+  <div class="calendar-result" aria-live="polite">
+    <dl class="day-pair"><div><dt>Thursday</dt><dd id="slot-thu">Moved customer attended</dd></div><div><dt>Friday</dt><dd id="slot-fri">Empty</dd></div></dl>
+    <strong id="slot-delta">0 additional visits</strong><p id="slot-detail">One customer attended across the two days, just as originally booked. With $15 spent on recovery, the desk is $15 behind.</p>
+  </div>
+  <p class="calendar-note">Example assumes $150 contribution per extra visit after service costs and $15 in desk time and tools when the desk acts. <a id="download-slot" hidden download="two-day-booking-review.json">Download the n8n example</a></p>
+</article>
+<div class="faq concept-list" aria-label="Proposed custom workflows">
+  <details><summary>Custom build idea · Which referral is still waiting for an answer?</summary><p>A referral partner sends someone your way. The phone log shows a missed call, while the CRM already has a conversation. A Paperclip task would go to the person who owns it. An n8n workflow could check for a reply or booking before suggesting a follow-up. The owner would see referrals received, answered and attended, with duplicates counted once.</p></details>
+  <details><summary>Custom build idea · Which searches bring customers who show up?</summary><p>Two search campaigns can deliver leads at the same price and fill very different numbers of appointments. We could match a campaign tag to attendance in your own records, leave unknown sources unassigned, and compare ad and operating costs per kept new visit. That gives you a weekly decision about which service and location merit the next dollar.</p></details>
+</div>
 </div></section><!-- Specialty picker (2026-11-28): collapsed by default. The closed state is a contained,
      rounded card with a shadow, a row of specialty chips as a preview of what is inside, and an
      orange Show/Hide button with a chevron, so it reads as something to tap, not a section divider.
@@ -95,12 +121,12 @@
 <a class="market-tile" href="markets/kitchen-bath/"><img src="/assets/studios/photos/kitchen-bath.webp" title="Kitchen cabinet installations by Akpeski · CC BY-SA 4.0" alt="" width="640" height="640" loading="lazy"><span>Kitchen & bath remodeling</span></a></div></section></div>
 </details><section class="office-section" id="about"><div class="wrap owner-grid"><div class="section-title"><p class="desk-label">The team</p><h2>Work directly with the people doing the work.</h2></div>
 <div id="why-us"><p>Our founder started in New York’s Silicon Alley building apps and helping businesses win customers. He went on to co-found a fintech startup that reached a million-dollar valuation. Today he builds mission-critical software for electric utilities, including apps that field crews use during outages.</p>
-<p>His agency clients wanted to know which calls turned into paying customers. That question is why he built Pro Booking Desk.</p><p>We keep the team lean. AI agents sort inquiries and prepare reports. Working directly with our producers cuts the labor cost of account management and leaves more time for writing, building and testing.</p><a href="about.html#founder">Read the founder’s story ↗</a></div></div></section>
+<p>His agency clients asked which calls became paying customers. His engineering work taught him to check what happened when two systems disagreed. Both show up in the desk. A CRM can mark an opportunity won while the calendar still shows a no-show. The visit stays out of the attended total until the records agree.</p><p>We keep the team lean. AI agents sort inquiries and prepare reports. Working directly with our producers cuts the labor cost of account management and leaves more time for writing, building and testing.</p><a href="about.html#founder">Read the founder’s story ↗</a></div></div></section>
 <section class="office-section terms-band" id="pricing"><div class="wrap owner-grid"><div class="section-title"><p class="desk-label">Pilot terms</p><p>Pro Booking Desk is free right now. We are not charging while we win our first customers. There is no setup fee and no per-appointment fee. If we ever propose a price, you see it in writing first and can say no.</p>
 <h2>Start with three missed opportunities.</h2><p>Bring the timing, source and outcome. We’ll look at what your team already did and choose one service where a better handoff could pay for itself.</p><a class="desk-btn" href="/book/">Book a 15-minute pilot call →</a></div>
 <div class="faq" id="faq"><details open id="what-counts"><summary>When does an appointment count?</summary><p>For an appointment-based pilot, the visit has to qualify and take place. We match attendance and source to the terms agreed in writing. A duplicate, a cancellation or a no-show carries no appointment fee.</p></details>
-<details><summary>How does this work with our existing software or agency?</summary><div id="model"><p>If you already use Weave, Podium or a scheduling platform, we start there. We check what your phone system, calendar and waitlist already handle. If your office manager fills the openings reliably, we pass on the recovery pilot. If requests fall between systems, we agree on one queue to operate and track recovered visits separately from new demand.</p></div>
-<div id="systems"><p>You keep your booking system. With your permission, the desk reads appointments, attendance and payments from it, so you can see which inquiries became paying customers.</p><p><strong>Can integrate with</strong> booking systems such as Zenoti, Boulevard and Vagaro, job scheduling software such as ServiceTitan, Housecall Pro and Jobber, and more. We set up your connection during the free pilot. Use something else? Tell us on the call and we will check it.</p><p><strong>What our software does:</strong></p><ul><li>Follow each inquiry in one record, from first contact to booking, visit and payment.</li><li>Show which marketing spend turned into paying customers, not just leads.</li><li>Flag the opening a moved or cancelled appointment leaves behind.</li></ul></div></details>
+<details><summary>How does this work with our existing software or agency?</summary><div id="model"><p>Our GhostOp studio also handles local SEO, paid search and custom app development. If you already use Weave, Podium or a scheduling platform, we start there. We check what your phone system, calendar and waitlist already handle. If your office manager fills the openings reliably, we pass on the recovery pilot. If requests fall between systems, we agree on one queue to operate and track recovered visits separately from new demand.</p></div>
+<div id="systems"><p>You keep your booking system. For a custom pilot, we start with a read-only export you authorize and check which appointment and attendance records we can match.</p><p><strong>Can integrate with</strong> booking systems such as Zenoti, Boulevard and Vagaro, job scheduling software such as ServiceTitan, Housecall Pro and Jobber, and more. These are candidate integrations. We confirm which records your system can share before scoping a connection. Use something else? Tell us on the call and we will check it.</p><p><strong>What our software does:</strong></p><ul><li>Follow each inquiry in one record, from first contact to booking, visit and payment.</li><li>Show which marketing spend turned into paying customers, not just leads.</li><li>Flag the opening a moved or cancelled appointment leaves behind.</li></ul></div></details>
 <details><summary>Who works the list after the first message?</summary><p>The desk is responsible for the daily queue. We match missed calls to existing requests, check calendar availability and follow up through the approved channel. A reply returns to its owner. Opt-outs stop contact. A longer campaign can run up to 90 days when agreed and funded beyond the initial free 30-day trial.</p></details>
 <details>
   <summary>Optional phase 2: managed search ads</summary>
