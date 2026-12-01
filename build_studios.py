@@ -181,9 +181,9 @@ def studio_body(studio, paths, leads):
             + '<section class="slab"><div class="frame split"><div><h2>The team behind the work</h2></div>'
             # Privacy: keep the founder unnamed here. The published pages were already changed
             # by hand; this keeps a rebuild from putting the name back.
-            + '<div><p>The studio founder built a digital agency helping businesses acquire customers through search. '
-            + 'His software integration work in utilities brings a second skill to the studio: tracing what happens '
-            + 'when a request crosses a website, an inbox and a scheduling system.</p>'
+            + '<div><p>Our founder built apps and grew a digital agency in New York’s Silicon Alley. '
+            + 'He co-founded a fintech startup that reached a million-dollar valuation and now builds applications '
+            + 'that electric utilities rely on during outages.</p>'
             # Lean-model line: same point as the main site's "Why we cost less". No competitor is named.
             + '<p>There is no office lease and no layers of account managers. You work with the person who builds it.</p>'
             + '<p class="actions">' + link("https://ghostop.ai/", "Explore GhostOp’s technical work")
