@@ -182,7 +182,7 @@ def studio_body(studio, paths, leads):
             # Privacy: keep the founder unnamed here. The published pages were already changed
             # by hand; this keeps a rebuild from putting the name back.
             + '<div><p>Our founder built apps and grew a digital agency in New York’s Silicon Alley. '
-            + 'He co-founded a fintech startup that reached a million-dollar valuation and now builds applications '
+            + 'He co-founded a fintech startup that reached a $12 million valuation and now builds applications '
             + 'that electric utilities rely on during outages.</p>'
             # Lean-model line: same point as the main site's "Why we cost less". No competitor is named.
             + '<p>There is no office lease and no layers of account managers. You work with the person who builds it.</p>'
