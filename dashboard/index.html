@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client dashboard demo | Pro Booking Desk</title>
+<meta name="description" content="Click through a sample Pro Booking Desk client dashboard: inquiries waiting, the pipeline to paid work, sources and agency work.">
+<link rel="canonical" href="https://probookingdesk.com/dashboard/">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow working column on a phone, a five-lane board on a desktop. Navy and orange match probookingdesk.com. */
+:root{--bg:#f2f5f8;--card:#fff;--ink:#16263f;--mute:#5b6b80;--line:#dbe5ee;--accent:#e86a17;--good:#1f7a4d;--warn:#b45309;--warnbg:#fdf1e6;
+--display:"Sora","Segoe UI",sans-serif;--body:"IBM Plex Sans","Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1826;--card:#18243a;--ink:#e8eef6;--mute:#9db0c7;--line:#2b3b55;--accent:#ff8a3d;--good:#5fcf97;--warn:#f5b061;--warnbg:#3a2a16}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1826;--card:#18243a;--ink:#e8eef6;--mute:#9db0c7;--line:#2b3b55;--accent:#ff8a3d;--good:#5fcf97;--warn:#f5b061;--warnbg:#3a2a16}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.brand{font:700 1.15rem var(--display)}.brand b{color:var(--accent)}
+select,input,button{font:inherit;color:inherit}
+select,input{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-width:0}
+button{cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:8px 12px;font-weight:600}
+button.go{background:var(--accent);border-color:var(--accent);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sample{font-size:.85rem;background:var(--warnbg);color:var(--warn);border-radius:99px;padding:3px 10px;font-weight:600}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h1{font:700 1.5rem/1.2 var(--display);margin:0;text-wrap:balance}
+h2{font:600 1.05rem var(--display);margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.num{font:700 1.7rem var(--display);font-variant-numeric:tabular-nums}
+.mute{color:var(--mute);font-size:.9rem}
+.alert{border-left:5px solid var(--warn)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.pill{font-size:.8rem;font-weight:600;border-radius:99px;padding:2px 9px;border:1px solid var(--line)}
+.pill.warn{background:var(--warnbg);color:var(--warn);border-color:transparent}.pill.good{color:var(--good)}
+.draft{background:var(--bg);border-radius:8px;padding:10px;font-size:.95rem}
+.board{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.board{grid-template-columns:repeat(5,1fr);align-items:start}}
+.lane{display:flex;flex-direction:column;gap:8px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{font-size:.85rem;color:var(--mute);font-weight:600}
+.bar{height:6px;background:var(--accent);border-radius:3px;margin-top:4px}
+form{display:flex;gap:8px;flex-wrap:wrap}form input{flex:1 1 220px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <!-- Demo of the client login. One product name on purpose: the specialty sites all lead here. -->
+  <a class="brand" href="/" style="color:inherit;text-decoration:none">Pro Booking <b>Desk</b></a>
+  <div class="row"><label class="mute" for="vertical">Specialty</label><select id="vertical"></select><span class="sample">Sample data</span><a href="/book/">Book a 15-minute call</a></div>
+</header>
+<nav id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
+<main id="view" class="wrap" style="padding:0"></main>
+<p class="mute">Demo. Every figure is made up. Inquiries show a reference number and never a person's name.</p>
+</div>
+<script>
+// One config line per specialty: label, the step that counts as "booked", services with a typical ticket, and the custom app idea.
+// Everything on screen is generated from this, so adding a specialty is one more line.
+const V={
+"plastic-surgery":["Plastic surgery","Consultation",[["Facelift",21400],["Mommy makeover",24800],["Rhinoplasty",9500],["Breast augmentation",8200]],"A consultation planner that matches each request to the right surgeon, location and open consultation block."],
+"cosmetic-dentistry":["Cosmetic dentistry","Consultation",[["Full-arch implants",24000],["Veneers",12000],["Single implant",4500],["Clear aligners",5500]],"An implant referral tracker that shows which office owns each inquiry and which consultations still need a call."],
+"med-spas":["Med spas","Appointment",[["Laser package",2400],["Injectables plan",1800],["Body contouring",3200],["Facial membership",1200]],"A cancellation list that matches an open treatment slot to clients waiting for that service and provider."],
+"assisted-living":["Assisted living","Tour",[["Assisted living move-in",66000],["Memory care move-in",84000],["Respite stay",4500]],"A tour planner that keeps family inquiries, tour dates and follow-up calls in one place."],
+"elder-law":["Elder law","Consultation",[["Estate plan",4500],["Medicaid planning",8500],["Guardianship",6000],["Probate",5000]],"A referral tracker that shows which inquiries still need a conflict check or a first call."],
+"therapy":["Therapy practices","Intake call",[["Individual therapy",2400],["Couples therapy",3000],["Family therapy",2800],["Assessment",1500]],"An intake queue that matches availability, visit format and therapist schedules."],
+"hvac":["Heating and cooling","Estimate",[["System replacement",12500],["Heat pump install",14000],["Duct replacement",6500],["Maintenance plan",300]],"A replacement quote tracker that shows which site visits still need an estimate or a follow-up call."],
+"plumbing":["Plumbing","Estimate",[["Whole-home repipe",9500],["Water heater",2800],["Sewer line",7500],["Bath rough-in",4200]],"A dispatch intake tool that routes requests by job type, service area and crew availability."],
+"roofing":["Roofing","Inspection",[["Tile roof",38000],["Shingle reroof",16500],["Metal roof",32000],["Roof repair",1800]],"An inspection tracker that connects a site visit, its photos and the outstanding estimate."],
+"electricians":["Electricians","Estimate",[["Panel upgrade",3800],["EV charger",1600],["Tenant build-out",28000],["Generator",12500]],"A quoting tool that gathers panel photos and job details before the estimator visits."],
+"contractors":["Contractors","Site visit",[["Home addition",145000],["Whole-home remodel",210000],["Guest house",165000],["Outdoor kitchen",42000]],"A bid tracker that keeps site visits, estimates and the next customer call together."],
+"kitchen-bath":["Kitchen and bath","Design meeting",[["Kitchen remodel",68000],["Primary bath",34000],["Guest bath",16000],["Cabinet refacing",14000]],"A selections portal that keeps fixture choices, client approvals and order deadlines together."],
+"auto-shops":["Auto shops","Estimate",[["Collision repair",4200],["Windshield and calibration",950],["Major service",1400],["Fleet account",9000]],"An estimate board that shows which repair quotes are waiting for customer approval."]};
+const SOURCES=[["Referral",0],["Google search",1200],["Google Ads",2400],["Instagram",900],["Business card",40]]; // name, monthly spend
+const TABS=["Today","Pipeline","Sources","Agency work"];
+const $=n=>"$"+Math.round(n).toLocaleString("en-US");
+let slug="plastic-surgery",tab=0,leads=[],requests=[],openDraft=null;
+
+// Same sample leads every time for a specialty (seeded), so the demo is repeatable in front of a prospect.
+function makeLeads(){
+  let s=[...slug].reduce((a,c)=>a*31+c.charCodeAt(0)>>>0,7);
+  const r=n=>(s=(s*1664525+1013904223)>>>0)%n, sv=V[slug][2];
+  leads=Array.from({length:26},(_,i)=>{const [service,value]=sv[r(sv.length)];
+    return {id:"PB-"+(1040+i),service,value,source:r(10)<4?0:1+r(4),stage:[0,0,1,1,1,2,2,3,4,4][r(10)],wait:1+r(30)}});
+  requests=[];openDraft=null;
+}
+const stages=()=>["New","Contacted",V[slug][1]+" booked","Attended","Won"];
+const lead=l=>`<b>${l.id}</b> · ${l.service} · ${$(l.value)}<div class="mute">${SOURCES[l.source][0]}</div>`;
+
+function today(){
+  const fresh=leads.filter(l=>l.stage==0).sort((a,b)=>b.wait-a.wait), won=leads.filter(l=>l.stage==4), unit=V[slug][1].toLowerCase();
+  const tile=(n,t,c="")=>`<div class="card ${c}"><div class="num">${n}</div><div class="mute">${t}</div></div>`;
+  return `<h1>${fresh.length?fresh.length+" inquiries are waiting for a reply":"Every inquiry has a reply"}</h1>
+  <div class="tiles">${tile(leads.length,"Inquiries this month")}${tile(fresh.length,"Waiting for a reply",fresh.length?"alert":"")}
+  ${tile(leads.filter(l=>l.stage>=2).length,V[slug][1]+"s booked")}${tile($(won.reduce((a,l)=>a+l.value,0)),"Won this month")}</div>
+  <h2>Needs attention</h2>
+  ${fresh.map(l=>`<div class="card alert"><div class="row"><div>${lead(l)}</div><span class="pill warn">waiting ${l.wait} h</span></div>
+    <div class="row"><button data-draft="${l.id}">${openDraft==l.id?"Hide draft":"Draft a reply"}</button><button class="go" data-move="${l.id}">Mark contacted</button></div>
+    ${openDraft==l.id?`<div class="draft">Thanks for asking about ${l.service.toLowerCase()}. We have ${unit} openings Tuesday at 10:00 and Thursday at 2:30. Which works better for you?</div>`:""}</div>`).join("")||`<p class="mute">Nothing is waiting.</p>`}
+  <div class="card"><div class="row"><div><b>Thursday 2:30 opened up</b><div class="mute">A moved ${unit} left a gap. Three people on the waitlist match.</div></div><span class="pill">Open slot</span></div></div>`;
+}
+function pipeline(){
+  return `<h1>Every inquiry, from first contact to paid work</h1><div class="board">${stages().map((name,i)=>{
+    const ls=leads.filter(l=>l.stage==i);
+    return `<div class="lane"><div class="row"><h2>${name}</h2><span class="mute">${ls.length} · ${$(ls.reduce((a,l)=>a+l.value,0))}</span></div>
+    ${ls.map(l=>`<div class="card">${lead(l)}${i<4?`<button data-move="${l.id}">Move to ${stages()[i+1]}</button>`:`<span class="pill good">Paid</span>`}</div>`).join("")}</div>`}).join("")}</div>`;
+}
+function sources(){
+  const rows=SOURCES.map(([name,spend],i)=>{const ls=leads.filter(l=>l.source==i),won=ls.filter(l=>l.stage==4);
+    return {name,spend,n:ls.length,booked:ls.filter(l=>l.stage>=2).length,won:won.length,rev:won.reduce((a,l)=>a+l.value,0)}});
+  const max=Math.max(1,...rows.map(r=>r.rev)), best=[...rows].sort((a,b)=>b.rev-a.rev)[0];
+  return `<h1>${best.name} brought in the most paid work this month</h1><div class="card tablewrap"><table>
+  <tr><th>Source</th><th>Inquiries</th><th>Booked</th><th>Won</th><th>Revenue</th><th>Spend</th><th>Cost per won customer</th></tr>
+  ${rows.map(r=>`<tr><td>${r.name}<div class="bar" style="width:${Math.round(100*r.rev/max)}%"></div></td><td>${r.n}</td><td>${r.booked}</td><td>${r.won}</td><td>${$(r.rev)}</td><td>${$(r.spend)}</td><td>${r.won?$(r.spend/r.won):"none won yet"}</td></tr>`).join("")}
+  </table></div><p class="mute">Spend is traced to paying customers, so a source is judged by paid work and not by clicks.</p>`;
+}
+function agency(){
+  const top=V[slug][2][0][0], work=[["Booking follow-up","Every inquiry gets a reply, seven days a week.","Live"],
+    ["Local SEO","Three service pages published. Keyword research done for "+top.toLowerCase()+".","Live"],
+    ["Google Ads",top+" campaign running.","Live"],["Custom software",V[slug][3],"In testing"],
+    ...requests.map(t=>["Your request",t,"Requested"])];
+  return `<h1>What we did for you this month</h1>${work.map(([a,b,c])=>`<div class="card"><div class="row"><b>${a}</b><span class="pill ${c=="Live"?"good":"warn"}">${c}</span></div><div>${b}</div></div>`).join("")}
+  <form id="ask"><input id="request" placeholder="Ask for a page, a campaign or a tool" aria-label="Your request" required><button class="go">Add request</button></form>`;
+}
+function draw(){
+  document.getElementById("tabs").innerHTML=TABS.map((t,i)=>`<button role="tab" aria-selected="${i==tab}" data-tab="${i}">${t}</button>`).join("");
+  document.getElementById("view").innerHTML=[today,pipeline,sources,agency][tab]();
+}
+document.getElementById("vertical").innerHTML=Object.entries(V).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join("");
+document.getElementById("vertical").onchange=e=>{slug=e.target.value;makeLeads();draw()};
+document.addEventListener("click",e=>{const d=e.target.dataset;
+  if(d.tab)tab=+d.tab; else if(d.draft)openDraft=openDraft==d.draft?null:d.draft;
+  else if(d.move)leads.find(l=>l.id==d.move).stage++; else return; draw()});
+document.addEventListener("submit",e=>{e.preventDefault();requests.push(document.getElementById("request").value);draw()});
+if(V[location.hash.slice(1)])document.getElementById("vertical").value=slug=location.hash.slice(1);
+makeLeads();draw();
+</script>
+</body>
+</html>
