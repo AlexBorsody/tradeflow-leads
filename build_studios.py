@@ -172,7 +172,6 @@ def work_body(studio, paths, demo, dashboard, office):
             + f'<section class="slab tint"><div class="frame feature"><div>{eye("Pro Booking Desk")}<h2>Explore the booking workflow</h2></div>'
             + '<div><p>Follow a sample inquiry through the desk and inspect the fictional records in the dashboard.</p><div class="actions">'
             + link(demo, "Open the booking demo", "btn") + link(dashboard, "View sample dashboard")
-            + link(office.split("/#")[0] + "/dashboard/#" + Path(dashboard).parent.name, "See the full client dashboard")
             + link(office, "Explore the GhostOp virtual office") + '</div></div></div></section>'
             + closeout(studio, paths["contact"]))
 
