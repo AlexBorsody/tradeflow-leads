@@ -49,6 +49,9 @@ a { color: var(--orange-dark); }
   padding: 0 20px;
 }
 
+.skip-link { position: absolute; left: 1rem; top: -15rem; z-index: 20; padding: .6rem 1rem; background: white; }
+.skip-link:focus { top: 1rem; }
+
 /* Header */
 .site-header {
   background: var(--navy-dark);

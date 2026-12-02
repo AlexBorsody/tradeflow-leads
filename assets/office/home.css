@@ -112,9 +112,9 @@
 .picker-chip.picker-more { padding-left: .8rem; background: #fff3ea; border-color: #f3c7a6; color: #ac4b0a; }
 .specialty-picker[open] .picker-chips { display: none; }
 .specialty-picker > summary:focus-visible { outline: 3px solid #ac4b0a; outline-offset: -3px; border-radius: 16px 16px 0 0; }
-.specialty-picker #specialties { padding-block: .25rem .75rem; }
+.specialty-picker .specialty-groups { padding-block: .25rem .75rem; }
 /* Tile sections sit inside the card, so trim the page gutters. */
-.specialty-picker #specialties .wrap { max-width: none; padding-inline: clamp(1.1rem, 3vw, 2.25rem); }
+.specialty-picker .specialty-groups .wrap { max-width: none; padding-inline: clamp(1.1rem, 3vw, 2.25rem); }
 @media (max-width: 680px) {
   .picker-bar { flex-direction: column; align-items: flex-start; }
   .picker-toggle { width: 100%; justify-content: center; order: 3; }
