@@ -1,6 +1,6 @@
 # Pro Booking Desk
 
-GitHub Pages serves this repository from the root of main at https://probookingdesk.com/. Run `python3 -m http.server 8000` from the repository root to preview the site. The homepage introduces the Tampa Bay launch and links to the cross-market service menu at `/services/`. Keep the free 30-day booking pilot distinct from separately scoped marketing, ad spend and custom development. The specialty picker leads to each booking vertical. Printed cards link to the med-spa cancellation pilot.
+GitHub Pages serves this repository from the root of main at https://probookingdesk.com/. Run `python3 -m http.server 8000` from the repository root to preview the site. Wellness uses the root and construction uses /construction/. Each has its own services and booking pages. Keep Tampa Bay in the badge. Earlier picker notes below describe the retired homepage. Printed cards link to the med-spa cancellation pilot.
 
 Each specialty has a record under `content/verticals/` and an introductory HTML fragment. Edit the record’s office scenario and ordered sections, then run `python3 build_verticals.py` and commit the generated pages. The shared layout is `templates/vertical.html`.
 
