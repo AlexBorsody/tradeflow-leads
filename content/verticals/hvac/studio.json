@@ -2,11 +2,11 @@
   "brand": "Plenum Studio",
   "audience": "Heating and air conditioning contractors",
   "headline": "Put the systems you install in front of homeowners",
-  "intro": "Your dispatch board can be full while an install crew has a gap next Thursday. We build your website, search ads and estimate requests around the systems you want to install.",
+  "intro": "Your dispatch board can be full while an install crew has a gap next Thursday. We build your marketing pages, search ads and estimate requests around the systems you want to install.",
   "app_example": "A replacement quote tracker could show which site visits still need an estimate or a follow-up call.",
   "services": [
     {
-      "title": "A website for the way people buy a system",
+      "title": "A planning guide for the way people buy a system",
       "body": "Give the homeowner replacing an aging system a clear place to start. We organize your site around installation, repair, and maintenance, then build replacement pages with your own equipment lines, job photos, coverage area, and description of the estimate visit. Your team signs off on each product and offer."
     },
     {
@@ -34,11 +34,11 @@
   },
   "approach": [
     {"title": "Choose capacity to fill", "body": "Pick one system line, a territory, and an installation window your crew can serve. We review how the office handles repair, maintenance, and replacement calls that enter through the same number."},
-    {"title": "Build the homeowner’s route", "body": "We write the service pages with your team, plan the search campaign, and walk a sample inquiry from the website to the adviser. The dispatcher checks what arrives at their desk."},
+    {"title": "Build the homeowner’s route", "body": "We write the service pages with your team, plan the search campaign, and walk a sample inquiry from the marketing pages to the adviser. The dispatcher checks what arrives at their desk."},
     {"title": "Review the sold work", "body": "Once the campaign runs, bring the install calendar and quote outcomes to the review. Together we decide which system pages deserve more spend and which service areas need a tighter boundary."}
   ],
   "question": "Which installations would you like to see on next month's crew calendar?",
-  "input": "Bring your install territory, the systems you sell, and a rough count of recent estimates and completed replacements. We can scope the website, campaign, and dispatch handoff around one crew.",
+  "input": "Bring your install territory, the systems you sell, and a rough count of recent estimates and completed replacements. We can scope the marketing pages, campaign, and dispatch handoff around one crew.",
   "deliverable": {
     "title": "A replacement campaign your dispatcher can switch off",
     "scope": "A system-specific estimate page tied to the adviser’s service ZIP codes and estimate windows. Include a separate dispatch route for current customers seeking service.",

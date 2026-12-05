@@ -2,12 +2,12 @@
   "brand": "Copper Relay",
   "audience": "Electrical contractors",
   "headline": "Help customers find the electrical work you specialize in",
-  "intro": "A property manager planning a tenant build-out and a homeowner adding an EV charger need different ways in. We build your website, ads and estimate requests around the electrical work your team wants.",
+  "intro": "A property manager planning a tenant build-out and a homeowner adding an EV charger need different ways in. We build your marketing pages, ads and estimate requests around the electrical work your team wants.",
   "app_example": "A quoting tool could gather panel photos and job details before the estimator visits.",
   "services": [
     {
       "title": "Put your installation portfolio to work",
-      "body": "Give each line of work a clear place on your website. We turn approved project photos and estimator notes into pages for panel upgrades, residential charging, or commercial fit-outs. We identify your role on each job, the territory you serve, and the right person to contact about comparable work."
+      "body": "Give each line of work a clear place on your marketing pages. We turn approved project photos and estimator notes into pages for panel upgrades, residential charging, or commercial fit-outs. We identify your role on each job, the territory you serve, and the right person to contact about comparable work."
     },
     {
       "title": "Find customers with a specific project",
@@ -24,7 +24,7 @@
   ],
   "example": {
     "title": "An EV charger inquiry with a clear next visit",
-    "brief": "A residential contractor wants to offer charger surveys in selected ZIP codes. This example shows where the website can help someone request a survey and where the estimator takes responsibility for the site.",
+    "brief": "A residential contractor wants to offer charger surveys in selected ZIP codes. This example shows where a treatment page can help someone request a survey and where the estimator takes responsibility for the site.",
     "steps": [
       {"title": "Explain the survey", "body": "The service page shows the territory and describes who attends the visit, what the electrician will assess, and when the homeowner can expect a quote. An installation example illustrates the finished work."},
       {"title": "Send the right request", "body": "A short form records the property type, parking location, and preferred contact window. The office can identify a condo association inquiry and assign it to the appropriate estimator."},

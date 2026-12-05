@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent
 
 def render_dashboard(requests):
     stages = ["New", "Following up", "Scheduled", "Attended", "Attended"]
-    channels = ["Search", "Referral", "Website", "Search", "Referral"]
+    channels = ["Search", "Referral", "Online inquiry", "Search", "Referral"]
     actions = ["Check fit", "Await reply", "Confirm time", "Review outcome", "Review outcome"]
     rows = []
     for i, (stage, channel, action) in enumerate(zip(stages, channels, actions)):

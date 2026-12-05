@@ -2,7 +2,7 @@
   "brand": "Joinery House",
   "audience": "Kitchen and bath design studios",
   "headline": "Give homeowners a reason to meet your designers",
-  "intro": "A beautiful room earns a second look. The story behind its layout earns a design meeting. We build the website and showroom campaigns that show how your designers think and book that first meeting.",
+  "intro": "A beautiful room earns a second look. The story behind its layout earns a design meeting. We build the marketing pages and showroom campaigns that show how your designers think and book that first meeting.",
   "app_example": "A selections portal could keep fixture choices, client approvals and order deadlines together.",
   "services": [
     {
@@ -44,7 +44,7 @@
   "approach": [
     {
       "title": "Walk the showroom together",
-      "body": "Show us what people stop to touch and which display leads to a design conversation. Those observations help us choose the rooms, materials and questions that belong on the website."
+      "body": "Show us what people stop to touch and which display leads to a design conversation. Those observations help us choose the rooms, materials and questions that belong on the marketing pages."
     },
     {
       "title": "Edit the project collection",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Follow the next design inquiry",
-      "body": "Trace one request from the website to the team calendar and the proposal. We use that walkthrough to define who calls, how a measure is arranged and when to review outcomes."
+      "body": "Trace one request from the marketing pages to the team calendar and the proposal. We use that walkthrough to define who calls, how a measure is arranged and when to review outcomes."
     }
   ],
   "question": "Which showroom conversation most often turns into the kind of design work you want?",

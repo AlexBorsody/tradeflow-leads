@@ -2,11 +2,11 @@
   "brand": "Porchlight Stories",
   "audience": "Assisted living owners and community operators",
   "headline": "Show families what a visit can tell them",
-  "intro": "Families want to see an ordinary afternoon at your community before they book a tour. We build the website, the search ads and the tour booking that get them there.",
+  "intro": "Families want to see an ordinary afternoon at your community before they book a tour. We build the marketing pages, the search ads and the tour booking that get them there.",
   "app_example": "A tour planner could give admissions staff one place to track family inquiries, tour dates and follow-up calls.",
   "services": [
     {
-      "title": "Community identity and websites",
+      "title": "Community identity and marketing pages",
       "body": "We build each community page around its own apartments, shared spaces, people and routines. A family can look at a floor plan, learn how meals work and see where to park for a visit. Your team chooses the photography and confirms permission for every resident story."
     },
     {
@@ -48,14 +48,14 @@
     },
     {
       "title": "Prepare a page for each community",
-      "body": "Collect approved photos, apartment descriptions, directions and the team’s preferred way to receive requests. Give each building a clear owner who can update availability and verify what the website promises."
+      "body": "Collect approved photos, apartment descriptions, directions and the team’s preferred way to receive requests. Give each building a clear owner who can update availability and verify what the service pages promise."
     },
     {
       "title": "Check the admissions handoff",
       "body": "Rehearse a sample tour request with the coordinator who will receive it. Agree who confirms the visit, what goes into the admissions record and how the owner will review results."
     }
   ],
-  "question": "What do families learn on your tour that they can’t discover on your website today?",
+  "question": "What do families learn on your tour that they can’t discover on your marketing pages today?",
   "input": "Bring the public information for one community, a typical tour itinerary, the apartment types you want to feature and aggregate counts of inquiries, first tours and move-ins.",
   "deliverable": {
     "title": "A tour invitation for families coordinating from different cities",

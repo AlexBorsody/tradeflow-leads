@@ -2,10 +2,10 @@
   "brand": "Aster Hours",
   "audience": "Med spas and aesthetic practices",
   "headline": "Give every treatment its own booking path",
-  "intro": "A guest comparing laser packages has different questions from a regular booking a facial. We build your website, ads and booking around each treatment, so guests land with the right person, room and time.",
+  "intro": "A guest comparing laser packages has different questions from a regular booking a facial. We build your marketing pages, ads and booking around each treatment, so guests land with the right person, room and time.",
   "app_example": "A cancellation list could match an open treatment slot to clients waiting for that service and provider.",
   "services": [
-    {"title": "A treatment menu guests can navigate", "body": "Organize your website around how guests choose. A facial page can show duration and add-ons, a laser page can explain the first consultation, and a body contouring page can show how a series is booked. We build the visual identity, photography brief and service pages around the menu your team approves."},
+    {"title": "A treatment menu guests can navigate", "body": "Organize your marketing pages around how guests choose. A facial page can show duration and add-ons, a laser page can explain the first consultation, and a body contouring page can show how a series is booked. We build the visual identity, photography brief and service pages around the menu your team approves."},
     {"title": "Search campaigns by treatment and location", "body": "Choose which services have room for new guests before buying traffic. We can pair separate search campaigns with pages for hair removal, peels, facials or injectables. Each page names the location, describes the first visit in your words and sends questions to a coordinator familiar with that service."},
     {"title": "Booking tools for shared rooms and devices", "body": "A provider can appear free while the laser room is occupied. We map the calendars that govern an appointment, check what your software exposes and design a booking handoff around those constraints. Where staff must confirm a slot, the guest sees a request pending confirmation."},
     {"title": "Reporting on first visits and returning guests", "body": "A reschedule can look like a new booking in an advertising report. We define a first consultation, an attended treatment and a returning guest with your manager. A dashboard can then show which campaigns bring first visits and which services refill openings from the existing waitlist."}
@@ -39,7 +39,7 @@
     "decision": "Keep Friday reserved. Ask the coordinator for the next opening with both resources."
   },
   "channels": {
-    "search": "Compare searches for first laser consultations, facial packages and body contouring with the rooms your manager wants to fill. Keep the treatment menu, location hours and booking links consistent across the website and map listing.",
+    "search": "Compare searches for first laser consultations, facial packages and body contouring with the rooms your manager wants to fill. Keep the treatment menu, location hours and booking links consistent across the marketing pages and map listing.",
     "proof": "Build a practitioner-approved first-visit guide. Ask relevant wellness partners to link to it when they refer a guest. Use staff introductions, current room photos and guest feedback cleared for publication as proof.",
     "social": "Film a short room tour or walk through how to book a facial with an add-on. Give each post a service-specific booking link so the practice can see which topics lead to first visits."
   }

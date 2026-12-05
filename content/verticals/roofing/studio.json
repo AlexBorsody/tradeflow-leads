@@ -2,7 +2,7 @@
   "brand": "Ridge Ledger",
   "audience": "Roofing companies",
   "headline": "Turn your finished roofs into the next inspection",
-  "intro": "Your best sales material is already in a project folder. We turn finished roofs into a website and ads, then track each inspection request through to a signed contract.",
+  "intro": "Your best sales material is already in a project folder. We turn finished roofs into marketing pages and ads, then track each inspection request through to a signed contract.",
   "app_example": "An inspection tracker could connect a site visit, its photos and the outstanding roof estimate.",
   "services": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "title": "Keep the inspection record through weather delays",
-      "body": "We design a handoff between your website, estimator calendar, and job board. The proposed workflow identifies the property, owner contact, inspection purpose, and assigned estimator. When weather changes the schedule, your office can update the original visit and keep the proposal history in one place."
+      "body": "We design a handoff between your marketing pages, estimator calendar, and job board. The proposed workflow identifies the property, owner contact, inspection purpose, and assigned estimator. When weather changes the schedule, your office can update the original visit and keep the proposal history in one place."
     },
     {
       "title": "Attribute contracts to the original inquiry",
