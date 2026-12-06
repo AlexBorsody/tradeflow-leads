@@ -18,7 +18,7 @@
     },
     {
       "type": "cancellation-pilot",
-      "html": "<section class=\"section section-alt\" id=\"cancellation-pilot\"><div class=\"wrap\"><h2>What happened to your last three cancellations?</h2><p>Start with one service your practice wants to recover and the calendar that controls it. We look at how much notice you had, who tried to fill the opening, and whether someone actually came in. Bring counts and timing only. Leave patient information in your practice system.</p><details><summary>See the pilot questions</summary><ol><li>How long was each slot, and how much notice did you get?</li><li>What did your booking software do automatically? What did your team do next?</li><li>Did the slot refill, did the replacement attend, and did moving them leave another opening?</li><li>After supplies, variable pay, and any cancellation fee, what was the empty slot worth?</li></ol></details><p>We start by testing whether your current waitlist can do the job. The proposed paid pilot covers setup for one service and a four-week review of attended replacements and staff time. Automated scheduling across systems is on the roadmap.</p><a href=\"/book/\">Discuss a cancellation pilot</a></div></section>"
+      "html": "<section class=\"section section-alt\" id=\"cancellation-pilot\"><div class=\"wrap\"><h2>What happened to your last three cancellations?</h2><p>Start with one service your practice wants to recover and the calendar that controls it. We look at how much notice you had, who tried to fill the opening, and whether someone actually came in. Bring counts and timing only. Leave patient information in your practice system.</p><details><summary>See the pilot questions</summary><ol><li>How long was each slot, and how much notice did you get?</li><li>What did your booking software do automatically? What did your team do next?</li><li>Did the slot refill, did the replacement attend, and did moving them leave another opening?</li><li>After supplies, variable pay, and any cancellation fee, what was the empty slot worth?</li></ol></details><p>We start by testing whether your current waitlist can do the job. The pilot is free right now and covers setup for one service and a four-week review of attended replacements and staff time. Automated scheduling across systems is on the roadmap.</p><a href=\"/book/\">Discuss a cancellation pilot</a></div></section>"
     },
     {
       "type": "how",
@@ -34,7 +34,7 @@
     },
     {
       "type": "pricing",
-      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p>For a waitlist pilot, we quote one provider and one service after reviewing recent openings. We agree in writing on the fee, how to verify attendance and how to treat a slot left behind when someone moves up.</p>\n</div></section>"
+      "html": "<section class=\"section\" id=\"pricing\"><div class=\"wrap\">\n  <h2>Pilot pricing</h2>\n  <p class=\"price\">Free right now</p><p>We are not charging while we win our first customers. There is no setup fee and no per-appointment fee. If we ever propose a price, you see it in writing first and can say no. We start with one provider and one service, and agree in writing on how to verify attendance and how to treat a slot left behind when someone moves up.</p>\n</div></section>"
     },
     {
       "type": "faq",
