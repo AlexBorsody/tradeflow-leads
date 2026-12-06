@@ -58,3 +58,7 @@ Checked in headless Chrome at 390px and 1280px on the homepage, a specialty page
 ## Agency and custom software positioning
 
 Keep booking recovery as the entry offer. The homepage and specialty pages introduce full-service search marketing and custom development. Each studio.json supplies an illustrative app_example for its home and services pages. The #custom-apps link opens that studio’s build offer. Scope custom work individually. The client login is a future product.
+
+## Social integration options (2026-12-06)
+
+The hand-built homepage has `#integrations` cards for Meta Business Suite, Buffer and Manychat. Keep these as scoped integration options, not claims of already-connected customer accounts or unrestricted DM access. The section uses the shared responsive card grid. Provider free-plan limits are dated and should be rechecked before changes. Keep this section off specialty pages per the homepage-only integration rule.
