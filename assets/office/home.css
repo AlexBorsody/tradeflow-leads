@@ -142,12 +142,20 @@
 .concept-list { margin-top: 1rem; }
 @media (max-width: 680px) { .calendar-review { grid-template-columns: minmax(0, 1fr); } }
 
-/* Platform cards become a swipe row on phones (owner, 2026-12-06). Six stacked cards made the section about 1,000px tall.
-   The next card peeks in so people see there is more. CSS only, no script. Desktop keeps the three-column grid.
-   The wellness and contractor sites load this file, so all three sites get it. */
-@media (max-width: 719px) {
-  #platform .grid { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
-  #platform .grid::-webkit-scrollbar { display: none; }
-  #platform .grid > .card { flex: 0 0 82%; min-width: 0; scroll-snap-align: start; }
-  #platform .wrap::after { content: "Swipe for more →"; display: block; margin-top: 10px; font-size: .85rem; color: var(--muted); }
-}
+/* Variety pass (owner, 2026-12-06). Shared by all three sites, so colors come from each site's variables.
+   1. Color bands: the virtual office section is dark, the campaigns section is tinted. The `main #id.office-section` form outranks wellness.css.
+   2. Tabs: radio buttons plus labels, no script. Panels follow the labels inside .tabs.
+   3. Chips: integration names as pills. Text only, no vendor logos. */
+main #virtual-office.office-section { background: var(--navy-dark); }
+main #virtual-office.office-section :is(h2, p, figcaption, a, .desk-label) { color: #fff; }
+main #campaigns.office-section { background: var(--bg-alt); border-block: 1px solid var(--line); }
+.tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0 14px; }
+.tabs > input { position: absolute; opacity: 0; pointer-events: none; }
+.tabs > label { padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 650; cursor: pointer; }
+.tabs > input:checked + label { background: var(--navy); border-color: var(--navy); color: #fff; }
+.tabs > input:focus-visible + label { outline: 3px solid var(--orange-dark); outline-offset: 2px; }
+.tab-panel { display: none; flex: 0 0 100%; }
+.tab-panel > p { max-width: 62ch; }
+#tab-campaigns:checked ~ .tab-panel:nth-of-type(1), #tab-apps:checked ~ .tab-panel:nth-of-type(2), #tab-connect:checked ~ .tab-panel:nth-of-type(3) { display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: .6rem 0; }
+.chips li { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 600; font-size: .92rem; }
