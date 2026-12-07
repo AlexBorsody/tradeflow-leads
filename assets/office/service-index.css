@@ -1,0 +1,20 @@
+/* Homepage service index and virtual-office feature, shared by all editions. */
+.service-index {border-top:2px solid currentColor;margin-top:2rem}
+.service-index details {border-bottom:1px solid currentColor;padding:.15rem 0}
+.service-index summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;padding:1rem .25rem;font-size:clamp(1.15rem,2vw,1.55rem);font-weight:650;line-height:1.25}
+.service-index summary::-webkit-details-marker {display:none}
+.service-index summary::after {content:"+";font:400 1.4rem/1 sans-serif}
+.service-index details[open] summary::after {content:"−"}
+.service-index summary:focus-visible {outline:2px solid currentColor;outline-offset:2px}
+.service-index details p {max-width:52ch;margin:0 .25rem 1.15rem}
+@media(min-width:820px){
+ #platform .wrap {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(2rem,6vw,6rem);align-content:start}
+ #platform .wrap>p,#platform .wrap>h2 {grid-column:1}
+ #platform .wrap>p:last-of-type {align-self:start}
+ #platform .service-index {grid-column:2;grid-row:1/5;margin:0}
+}
+#virtual-office .tools-view {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:end;gap:clamp(1rem,3vw,3rem)}
+#virtual-office .tools-view figure {min-width:0;margin:0}
+#virtual-office .tools-view img {display:block;width:100%;height:auto}
+#virtual-office .tools-view figcaption {padding:.65rem 0;border-top:1px solid currentColor}
+@media(max-width:680px){#virtual-office .tools-view {grid-template-columns:1fr}}
