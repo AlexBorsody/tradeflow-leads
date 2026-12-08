@@ -62,3 +62,7 @@ Keep booking recovery as the entry offer. The homepage and specialty pages intro
 ## Social integration options (2026-12-06)
 
 The hand-built homepage has `#integrations` cards for Meta Business Suite, Buffer and Manychat. Keep these as scoped integration options, not claims of already-connected customer accounts or unrestricted DM access. The section uses the shared responsive card grid. Provider plan limits and fine print were removed at the owner’s request (2026-12-06). Keep them off. Keep this section off specialty pages per the homepage-only integration rule.
+
+## Audio editions
+
+Field Notes lives at /podcast/. Each episode keeps its own permanent URL, MP3, transcript and RSS GUID. Match the enclosure length to the delivered file and verify byte ranges after deployment. Tag links from episode notes before publication.

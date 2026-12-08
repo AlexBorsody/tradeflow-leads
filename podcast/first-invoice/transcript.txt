@@ -1,0 +1,11 @@
+Three hundred dollars, a hundred and eighty dollars, or a hundred and twenty dollars. All three could be the bill for the same month of work. Which one would your customer sign?
+
+Here is a test to run before you build billing into a new app. Imagine an agency promises a client ten dollars per qualified introduction. In our example, thirty forms come in. Eighteen are eligible introductions. Twelve people actually attend a call. Count forms and the bill is three hundred dollars. Count attendance and it drops to a hundred and twenty.
+
+Give your buyer and the person delivering the service the same sample invoice. Include a new prospect who attended, a duplicate form, and someone who booked but missed the call. Ask each person to cross out the charges they would dispute. Have them do it independently. The first line they disagree on is where your product needs work.
+
+If both agree that attendance earns the fee, ask a harder question. Which record proves someone attended? A calendar invitation proves someone was invited. It does not prove they came. Find the record you can actually use, and decide who can correct it when the office makes a mistake.
+
+If you cannot get that evidence yet, test a fixed pilot fee before investing in usage billing. Take the wording the buyer accepted and use it on the proposal, in the app, and on the invoice.
+
+This is Pro Booking Desk. The worked example is in the episode notes.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>Pro Booking Desk Field Notes</title>
+    <link>https://probookingdesk.com/podcast/</link>
+    <language>en-US</language>
+    <description>Practical audio briefings about marketing, pricing and software for business owners.</description>
+    <itunes:author>Pro Booking Desk</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://probookingdesk.com/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://probookingdesk.com/podcast/artwork.jpg" />
+    <itunes:category text="Business" />
+    <item>
+      <title>Which line on the invoice would your buyer dispute?</title>
+      <description>One sample invoice, three possible totals, and a test to run before you build usage billing. Read the worked example: https://probookingdesk.com/blog/write-the-invoice-before-building/?utm_source=field_notes&amp;utm_medium=podcast&amp;utm_campaign=first_invoice</description>
+      <link>https://probookingdesk.com/podcast/first-invoice/</link>
+      <pubDate>Tue, 08 Dec 2026 16:56:00 GMT</pubDate>
+      <itunes:duration>79</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="true">https://probookingdesk.com/podcast/first-invoice/</guid>
+      <enclosure url="https://probookingdesk.com/podcast/first-invoice/episode.mp3" type="audio/mpeg" length="629698" />
+      <podcast:transcript url="https://probookingdesk.com/podcast/first-invoice/transcript.txt" type="text/plain" language="en" />
+    </item>
+  </channel>
+</rss>
