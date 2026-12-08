@@ -1,1 +1,108 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Pro Booking Desk blog</title><link>https://probookingdesk.com/blog/</link><description>Articles from Pro Booking Desk.</description><item><title>How to stop paying for the wrong Google searches</title><link>https://probookingdesk.com/blog/stop-paying-for-wrong-searches/</link><guid>https://probookingdesk.com/blog/stop-paying-for-wrong-searches/</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate><description>A 20-minute monthly check that shows what people typed before they clicked your ad, and how to block the searches that never become customers.</description></item><item><title>How to ask for Google reviews without breaking the rules</title><link>https://probookingdesk.com/blog/ask-for-google-reviews/</link><guid>https://probookingdesk.com/blog/ask-for-google-reviews/</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate><description>A simple weekly routine for getting more honest Google reviews, what to say, and the common shortcuts that Google does not allow.</description></item><item><title>Cost per booked customer: the one ad number worth tracking</title><link>https://probookingdesk.com/blog/cost-per-booked-customer/</link><guid>https://probookingdesk.com/blog/cost-per-booked-customer/</guid><pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate><description>Clicks and leads make ad reports look busy. Cost per booked customer tells you whether your ad budget is working. Here is how to work it out.</description></item><item><title>What a missed call actually costs an HVAC shop</title><link>https://probookingdesk.com/blog/missed-call-cost-hvac/</link><guid>https://probookingdesk.com/blog/missed-call-cost-hvac/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>A missed call is not a lost lead. It is a lost job at full ticket. Here is how to work out what missed calls cost your HVAC shop, with your own numbers.</description></item><item><title>Your old quotes are your cheapest new jobs: a reactivation playbook for contractors</title><link>https://probookingdesk.com/blog/old-quotes-reactivation-playbook/</link><guid>https://probookingdesk.com/blog/old-quotes-reactivation-playbook/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>Every contractor is sitting on a pile of estimates that never closed. Those homeowners already know you, already got measured, already got priced. Here is how to work that list.</description></item><item><title>Pay per lead vs pay per appointment: what Tampa home service owners should know</title><link>https://probookingdesk.com/blog/pay-per-lead-vs-pay-per-appointment/</link><guid>https://probookingdesk.com/blog/pay-per-lead-vs-pay-per-appointment/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>Pay per lead and pay per appointment sound similar and bill very differently. What each model really charges you, and the questions to ask before you sign anything.</description></item></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><atom:link href="https://probookingdesk.com/feed.xml" rel="self" type="application/rss+xml"/><language>en-us</language><title>Pro Booking Desk blog</title><link>https://probookingdesk.com/blog/</link><description>Articles from Pro Booking Desk.</description><item><title>How to stop paying for the wrong Google searches</title><link>https://probookingdesk.com/blog/stop-paying-for-wrong-searches/</link><guid>https://probookingdesk.com/blog/stop-paying-for-wrong-searches/</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate><description>A 20-minute monthly check that shows what people typed before they clicked your ad, and how to block the searches that never become customers.</description><content:encoded><![CDATA[<p>You picked your keywords. That does not mean you picked the searches. Google can show your ad to people who typed something quite different from the words on your list, and you pay for the click either way.</p>
+<p>A locksmith can end up paying for people looking for lock-picking lessons. A pet groomer can pay for people who want a grooming job. Neither click was ever going to become a customer. The good news is that you can see this for yourself, and fixing it takes about 20 minutes a month.</p>
+<h2>Find the list</h2>
+<p>In your Google Ads account, click Campaigns, then look under "Insights and reports" for "Search terms." If an agency runs your ads, ask them for this report. It is a normal request.</p>
+<p>The <a href="https://support.google.com/google-ads/answer/2472708?hl=en">search terms report</a> shows what people searched for when your ad appeared. It is not complete. Google leaves out terms without enough search activity, so treat it as a good sample.</p>
+<p>Set the dates to the last 30 days and sort by cost, highest first. Start where the money went.</p>
+<h2>Sort every search into three piles</h2>
+<ol>
+<li><strong>Yes.</strong> This person wants what you sell, where you sell it.</li>
+<li><strong>No.</strong> This person will never buy from you.</li>
+<li><strong>Not sure.</strong> Leave it alone and look again next month.</li>
+</ol>
+<p>Most of the "no" pile falls into a few groups:</p>
+<ul>
+<li><strong>Job seekers:</strong> jobs, hiring, salary, training</li>
+<li><strong>Do-it-yourselfers:</strong> how to, DIY, parts, tutorial</li>
+<li><strong>Services you do not offer:</strong> commercial, if you only do homes</li>
+<li><strong>Places you do not go:</strong> cities outside your area, or a town with the same name in another state</li>
+<li><strong>Other companies:</strong> people looking for a specific business's phone number</li>
+</ul>
+<p>Around Tampa Bay, places deserve a close look. If your crew does not cross the bridge, a search that names Brandon is a "no" for a shop that only works in Pinellas. Check your location settings as well, since many people never type a city at all.</p>
+<h2>Block the "no" pile</h2>
+<p>Words you block are called negative keywords. They work differently from regular keywords, and the difference catches people out.</p>
+<p><a href="https://support.google.com/google-ads/answer/2453972?hl=en">Google's help page</a> says negative keywords cover misspellings, but not synonyms or singular and plural versions. Its own example is that blocking "flowers" still lets "red flower" through. So if you block "job," add "jobs," "career" and "careers" too.</p>
+<p>You also choose how strict each one is:</p>
+<ul>
+<li><strong>Broad</strong> blocks searches containing all of your words, in any order.</li>
+<li><strong>Phrase</strong> blocks searches containing your words in that order.</li>
+<li><strong>Exact</strong> blocks only that search, with nothing added.</li>
+</ul>
+<p>For a single word like "salary," broad is fine. For a longer term, phrase is usually safer.</p>
+<h2>Do not block too much</h2>
+<p>It is easy to get carried away. Before you add a word, ask whether a good customer might ever use it.</p>
+<p>"Cheap" is the classic example. Some people who type it only want the lowest price. Others type it out of habit and happily pay a fair one. If you have call records, check whether those searches led to bookings before you block them.</p>
+<p>"Free" is similar. Blocking it may make sense, unless you offer free estimates and people search for exactly that.</p>
+<h2>Use the "yes" pile too</h2>
+<p>The good searches show you how customers describe their problem. If people type "AC blowing warm air" and your ad says "HVAC solutions," change the ad. Put the same words on the page they land on, and answer that question first.</p>
+<p>If one good search keeps turning up, give it its own ad and its own page.</p>
+<h2>Work out what it was costing you</h2>
+<p>Here is an example, so swap in your own numbers. Say you spent $1,200 last month and the "no" pile adds up to $300. That is a quarter of your budget. If a booked customer normally costs you $150 in ads, that $300 could have paid for two more.</p>
+<p>Write the figure down each month. It should shrink, though it will never reach zero, because people keep finding new ways to search.</p>
+<h2>Your 20 minutes this month</h2>
+<ol>
+<li>Open the search terms report for the last 30 days.</li>
+<li>Sort by cost and read the top 50.</li>
+<li>Add the clear "no" words, including plurals and synonyms.</li>
+<li>Pick one good phrase and use it in an ad.</li>
+<li>Put a reminder on the calendar for next month.</li>
+</ol>
+<p>Cleaner searches mean better calls, and those calls still need an answer. <a href="/">Pro Booking Desk</a> is an AI platform that turns your ad budget into booked customers: AI agents answer every lead, follow up and book them, our local Tampa Bay team checks the work, and you see what each ad dollar brought in. We run ads too, and the pilot is free right now.</p>]]></content:encoded></item><item><title>How to ask for Google reviews without breaking the rules</title><link>https://probookingdesk.com/blog/ask-for-google-reviews/</link><guid>https://probookingdesk.com/blog/ask-for-google-reviews/</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate><description>A simple weekly routine for getting more honest Google reviews, what to say, and the common shortcuts that Google does not allow.</description><content:encoded><![CDATA[<p>Before someone calls a local business they have never used, they usually look at its reviews. That makes reviews part of your advertising, even if you never think of them that way. A person can click your ad, like your website, check your reviews and quietly pick someone else.</p>
+<p>Most businesses do not have a review problem. They have an asking problem. Happy customers pay, say thanks and get on with their day. The fix is a small routine, done every week, that stays inside Google's rules.</p>
+<h2>Know the rules first</h2>
+<p>Some of the most common review tactics are not allowed. Google's <a href="https://support.google.com/contributionpolicy/answer/7400114">content policy</a> says businesses should not:</p>
+<ul>
+<li><strong>Offer anything in return.</strong> No discounts, gift cards, free services or prize draws in exchange for a review.</li>
+<li><strong>Ask only the happy people.</strong> Asking everyone how it went, then sending the review link only to those who loved it, is selective asking.</li>
+<li><strong>Pressure people on the spot.</strong> Do not stand over someone at the counter while they type.</li>
+<li><strong>Tell people what to write.</strong> That includes asking them to mention a staff member by name.</li>
+<li><strong>Give staff a review quota.</strong> Telling each person to bring in a set number is off limits too.</li>
+</ul>
+<p>The short version: ask every customer the same way, and let them say what they want.</p>
+<h2>Pick one moment to ask</h2>
+<p>The best time is soon after the customer gets the result. For a plumber, that is the evening after the repair. For an auto shop, it is the day after pickup, once the car has been driven. For an accountant, it is when the return is filed.</p>
+<p>Choose the moment that fits your business and make it part of closing out the job. If asking depends on someone remembering, it will happen for a week and then stop.</p>
+<h2>Make it one tap</h2>
+<p>Google lets you <a href="https://support.google.com/business/answer/3474122?hl=en">create a review link or QR code</a> for your Business Profile. Put the link in a text message or email. Put the code on the invoice or receipt, where people can use it later at home.</p>
+<p>Test it on your own phone first. The customer needs to be signed in to a Google account, so some people will not be able to finish. That is normal.</p>
+<h2>What to say</h2>
+<p>Keep it short and make it sound like you:</p>
+<p>"Hi Dana, thanks for having us out today. If you have a minute, would you leave us a Google review? Good or bad, it helps the next person decide. Here is the link."</p>
+<p>If they do not respond, one reminder a few days later is fair. After that, leave it alone. Make sure the customer has agreed to get texts from you before you text them.</p>
+<h2>Reply like a person</h2>
+<p>Replies are read by future customers more than by the person who wrote the review. A few habits help:</p>
+<ul>
+<li>Use the reviewer's name and mention something real about the visit, unless the work is private.</li>
+<li>For a bad review, answer promptly and calmly. Say what you will do and offer a direct phone number.</li>
+<li>Do not argue the details in public. Even if you are right, it reads badly.</li>
+<li>If you work in health, law or finance, do not confirm that the person is a client. Keep the reply general.</li>
+</ul>
+<h2>Use what the reviews tell you</h2>
+<p>Once a month, read the new reviews together. Look for phrases that repeat. If three people say you showed up on time, that belongs in your ads and at the top of your website. If two people say nobody called them back, you have found something worth more than a new campaign.</p>
+<p>If you advertise around Tampa Bay, look for place names too. Someone in Brandon wants to know you really go to Brandon. You cannot ask people to mention their town, but you can notice when they do and make sure your website lists the areas you serve.</p>
+<h2>A routine for this week</h2>
+<ol>
+<li>Create your review link and test it.</li>
+<li>Write your message and save it where everyone can find it.</li>
+<li>Choose the moment you will ask, and add it to your closing checklist.</li>
+<li>Pick one person to send the requests each day.</li>
+<li>Spend ten minutes on Friday replying to everything new.</li>
+</ol>
+<p>Then track two numbers each month: how many customers you served and how many you asked. Let's say you served 40 people and asked 12. You do not need a better message yet. You need to ask the other 28.</p>
+<p>Reviews help people choose you. Someone still has to answer when they call. <a href="/">Pro Booking Desk</a> is an AI platform that turns your ad budget into booked customers: AI agents answer every lead, follow up and book them, our local Tampa Bay team checks the work, and you see what each ad dollar brought in. The pilot is free right now.</p>]]></content:encoded></item><item><title>Cost per booked customer: the one ad number worth tracking</title><link>https://probookingdesk.com/blog/cost-per-booked-customer/</link><guid>https://probookingdesk.com/blog/cost-per-booked-customer/</guid><pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate><description>Clicks and leads make ad reports look busy. Cost per booked customer tells you whether your ad budget is working. Here is how to work it out.</description><content:encoded><![CDATA[<p>Most ad reports a local business owner sees are full of numbers that feel like progress: impressions, clicks, click-through rate, cost per lead. None of them answers the question you actually care about. Did the money you spent bring in customers who showed up and paid?</p>
+<h2>Why cost per lead misleads you</h2>
+<p>A lead is a phone call, a form or a message. Some of those people book. Many do not. Some were never a fit, some called three other businesses, and some reached a voicemail and moved on. Two campaigns can deliver leads at the same price and produce very different numbers of booked customers. If you only compare cost per lead, you can end up putting more money into the worse campaign.</p>
+<h2>The number to track instead</h2>
+<p>Cost per booked customer is simple:</p>
+<p><strong>Ad spend for the month ÷ customers from those ads who booked and showed up</strong></p>
+<p>If you spent $1,500 last month and 6 people from those ads came in, your cost per booked customer was $250. Compare that with what an average new customer is worth to you, and you know whether to spend more, spend less or change something.</p>
+<h2>What you need to work it out</h2>
+<ol>
+<li><strong>Know where each inquiry came from.</strong> Ask on the phone, use a tracking number for each campaign, or tag web forms by source.</li>
+<li><strong>Follow every inquiry to an outcome.</strong> Booked, showed up, no-show or lost. One list, one owner.</li>
+<li><strong>Count only people who showed up.</strong> A booking that never arrives costs you a slot, not a customer.</li>
+<li><strong>Check it monthly.</strong> Weekly numbers jump around. Monthly numbers show you the trend.</li>
+</ol>
+<h2>Where most of the money leaks</h2>
+<p>In our experience the biggest losses rarely come from the ads themselves. They happen after the click: calls that go to voicemail, form replies that take a day, and no second follow-up when someone goes quiet. Fixing the follow-up often lowers your cost per booked customer faster than changing the ads.</p>
+<p>That is the gap Pro Booking Desk works on. AI agents answer every lead, follow up and book the appointment, and our team checks the work. You see what each ad dollar brought in, measured in customers who showed up.</p>]]></content:encoded></item><item><title>What a missed call actually costs an HVAC shop</title><link>https://probookingdesk.com/blog/missed-call-cost-hvac/</link><guid>https://probookingdesk.com/blog/missed-call-cost-hvac/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>A missed call is not a lost lead. It is a lost job at full ticket. Here is how to work out what missed calls cost your HVAC shop, with your own numbers.</description></item><item><title>Your old quotes are your cheapest new jobs: a reactivation playbook for contractors</title><link>https://probookingdesk.com/blog/old-quotes-reactivation-playbook/</link><guid>https://probookingdesk.com/blog/old-quotes-reactivation-playbook/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>Every contractor is sitting on a pile of estimates that never closed. Those homeowners already know you, already got measured, already got priced. Here is how to work that list.</description></item><item><title>Pay per lead vs pay per appointment: what Tampa home service owners should know</title><link>https://probookingdesk.com/blog/pay-per-lead-vs-pay-per-appointment/</link><guid>https://probookingdesk.com/blog/pay-per-lead-vs-pay-per-appointment/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate><description>Pay per lead and pay per appointment sound similar and bill very differently. What each model really charges you, and the questions to ask before you sign anything.</description></item></channel></rss>
