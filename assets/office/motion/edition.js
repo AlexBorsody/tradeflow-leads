@@ -2,8 +2,8 @@
    once per animation frame, and switches off when reduced motion is requested. */
 (() => {
   if (!('IntersectionObserver' in window)) return;
-  const scenes = [...document.querySelectorAll('#integrations.studio-scene')];
-  const illustrations = document.querySelectorAll('.desk-thread, .studio-calendar');
+  const scenes = [...document.querySelectorAll('#integrations.studio-scene')].filter(scene => scene.querySelector('.studio-art'));
+  const illustrations = document.querySelectorAll('.desk-thread, .studio-calendar, .booking-ticket');
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const visible = new Set();
   let frame = 0;

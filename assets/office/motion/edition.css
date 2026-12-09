@@ -256,3 +256,66 @@
   84% { visibility: visible; opacity: 1; transform: rotateX(140deg) scaleY(.7); }
   100% { visibility: hidden; opacity: 0; transform: rotateX(176deg) scaleY(.35); }
 }
+
+/* A customer's confirmation becomes an appointment. The booked state is the static fallback. */
+.booking-ticket {
+  position: relative;
+  box-sizing: border-box;
+  width: min(100%, 22rem);
+  margin: 0;
+  justify-self: center;
+  overflow: hidden;
+  color: #292b2a;
+  background: #fbfaf7;
+  border: 1px solid #292b2a38;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px #0002;
+  font: 500 .875rem/1.35 system-ui, sans-serif;
+  text-align: left;
+}
+.ticket-heading, .ticket-slot { display: flex; align-items: center; gap: .65rem; }
+.ticket-heading { justify-content: space-between; padding: .55rem .9rem; border-bottom: 1px solid #dfded8; }
+.ticket-heading small, .ticket-incoming small { font-size: .7rem; font-weight: 600; color: #565b59; }
+.ticket-agent { display: inline-flex; align-items: center; gap: .48rem; font-weight: 720; }
+.ticket-face {
+  position: relative; display: inline-block; width: 1.25rem; height: .97rem;
+  border: 1.5px solid var(--studio-ink); border-radius: 4px;
+  background: radial-gradient(circle at 32% 55%, var(--studio-ink) 1.25px, transparent 1.5px),
+              radial-gradient(circle at 68% 55%, var(--studio-ink) 1.25px, transparent 1.5px), var(--studio-accent);
+}
+.ticket-face::before { content: ""; position: absolute; width: 1.5px; height: 4px; background: var(--studio-ink); bottom: 100%; left: 48%; }
+.ticket-incoming { display: grid; gap: .1rem; padding: .65rem .9rem; }
+.ticket-slot {
+  position: relative; margin: 0 .65rem .65rem; padding: .4rem .55rem; min-height: 2.65rem;
+  border: 1px solid #c9d7cb; border-radius: 5px; background: #eaf2e9;
+}
+.ticket-time { display: grid; padding-right: .6rem; border-right: 1px solid #b4c5b6; color: #233e32; font-size: .79rem; font-weight: 750; white-space: nowrap; }
+.ticket-time small { font-size: .6rem; letter-spacing: .085em; }
+.ticket-job { flex: 1; font-weight: 650; }
+.ticket-done { display: inline-flex; align-items: center; gap: .26rem; font-size: .72rem; font-weight: 680; color: #29513b; }
+.ticket-done::before { content: ""; width: .53rem; height: .28rem; border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.ticket-pointer {
+  position: absolute; right: 21%; bottom: 1.2rem; width: 16px; height: 21px;
+  background: var(--studio-ink); clip-path: polygon(0 0, 99% 57%, 58% 63%, 81% 94%, 64% 100%, 42% 69%, 16% 96%);
+  opacity: 0; pointer-events: none;
+}
+@media(max-width:700px) {
+  .booking-ticket { width: min(100%, 21rem); justify-self: start; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .booking-ticket.artwork-waiting .ticket-incoming, .booking-ticket.artwork-waiting .ticket-done { opacity: 0; }
+  .booking-ticket.artwork-waiting .ticket-slot { background: #f3f1ec; border-color: #dbd8d0; }
+  .booking-ticket.artwork-entered .ticket-incoming { animation: ticket-message .42s ease-out .18s both; }
+  .booking-ticket.artwork-entered .ticket-pointer { animation: ticket-select 2s ease-in-out .45s both; }
+  .booking-ticket.artwork-entered .ticket-slot { animation: ticket-book .36s ease-out 1.8s both; }
+  .booking-ticket.artwork-entered .ticket-done { animation: ticket-message .32s ease-out 1.85s both; }
+}
+@keyframes ticket-message { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes ticket-select {
+  0% { opacity: 0; transform: translate(12px,-2.75rem); }
+  16%, 35% { opacity: 1; transform: translate(0,-2.45rem); }
+  62%, 80% { opacity: 1; transform: none; }
+  71% { opacity: 1; transform: scale(.76); }
+  100% { opacity: 0; transform: translate(4px,3px); }
+}
+@keyframes ticket-book { from { background: #f3f1ec; border-color: #dbd8d0; } to { background: #eaf2e9; border-color: #c9d7cb; } }
