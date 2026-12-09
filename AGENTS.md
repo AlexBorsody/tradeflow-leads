@@ -7,3 +7,5 @@ Check links, anchors, booking and mobile layout before publishing.
 Keep the specialty picker off both homepages. Keep all-market and agency-directory links off vertical pages. Link to the matching full-service studio from each vertical page. Keep directory links off the homepage and preserve legacy assisted living URLs.
 
 Serve every microsite as a subfolder of probookingdesk.com under `/agencies/`. Use direct internal links for the homepage, specialty page and matching agency. Keep `content/active-studio-hosts.json` empty.
+
+Keep public copy lean. Give each link and label a clear job. Omit duplicate hero links to sections visitors reach by scrolling. Articles use natural prose and ordinary dates, with no em dashes or repeated bold-label lists.
