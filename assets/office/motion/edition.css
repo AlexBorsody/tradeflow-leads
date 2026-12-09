@@ -86,54 +86,146 @@
 .studio-front .owner-grid { align-items:center; gap:clamp(24px,6vw,90px); }
 .studio-front .owner-grid h2 {font-size:clamp(2.3rem,4.1vw,4.75rem);max-width:15ch;color:var(--studio-ink);}
 .studio-front .desk-label, .studio-front details summary {color:var(--studio-ink);}
-.studio-wave { position:relative; height:clamp(84px,9vw,140px); max-width:430px; margin-top:24px; overflow:hidden; }
-.studio-wave > div { position:absolute; inset:0; transform:translateX(var(--studio-far,0px)); }
-.studio-wave i {
-  display:block; position:absolute; top:30%; left:calc(6% + var(--line) * 2.25%);
-  width:48%; height:40%; border:1.3px solid var(--studio-ink); border-radius:50%;
-  transform: rotate(calc(-38deg + var(--line) * 3.9deg + var(--studio-turn,0deg)));
+.desk-thread {
+  display: grid;
+  gap: 12px;
+  max-width: 23rem;
+  margin: 1.35rem 0 0;
 }
-[data-studio-edition="contractors"] .studio-wave i {border-radius:2px;}
-[data-studio-edition="wellness"] .studio-wave i {border-radius:80% 24% 70% 33%;}
+.desk-message {
+  position: relative;
+  max-width: 92%;
+  padding: .65rem .95rem .75rem;
+  font-size: .95rem;
+  line-height: 1.35;
+}
+.desk-message small {
+  display: block;
+  margin-bottom: .22rem;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.desk-inquiry {
+  justify-self: start;
+  background: color-mix(in srgb, var(--studio-pale) 35%, white);
+  border: 1px solid color-mix(in srgb, var(--studio-ink) 32%, transparent);
+  border-radius: 12px 12px 12px 2px;
+}
+.desk-draft {
+  justify-self: end;
+  margin-left: 1.4rem;
+  background: var(--studio-ink);
+  color: #fff;
+  border-radius: 12px 12px 2px 12px;
+}
+.desk-draft small { color: var(--studio-accent); }
+.desk-draft::before {
+  content: "";
+  position: absolute;
+  right: calc(100% + 5px);
+  top: -9px;
+  width: 12px;
+  height: 22px;
+  border: dashed var(--studio-ink);
+  border-width: 0 0 1px 1px;
+  border-bottom-left-radius: 8px;
+}
 .desk-home main #pilot.studio-close {
   background:var(--studio-dark); color:#fff; border:0; padding-block:clamp(48px,7vw,104px);
 }
 #pilot.studio-close > .wrap {
-  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr);
-  gap:clamp(24px,8vw,110px); align-items:center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "title calendar" "copy calendar";
+  column-gap: clamp(24px, 7vw, 100px);
+  align-items: center;
 }
-#pilot.studio-close h2 {color:#fff;max-width:10ch;}
+#pilot.studio-close h2 {grid-area:title;color:#fff;max-width:15ch;}
+.studio-pilot-copy { grid-area: copy; }
 #pilot.studio-close p {color:#e6e7e8;max-width:55ch;}
 #pilot.studio-close .desk-btn {margin-top:.55rem!important;}
-.studio-calendar {position:relative;width:88%;max-width:405px;aspect-ratio:1.28;justify-self:center;isolation:isolate;}
-.studio-calendar::before,.studio-calendar::after,.studio-sheet {
-  content:""; position:absolute; inset:0; border:1px solid var(--studio-ink);border-radius:7px;
+.studio-calendar {
+  grid-area: calendar;
+  position: relative;
+  width: clamp(128px, 14vw, 176px);
+  aspect-ratio: 1.04;
+  margin: 10px clamp(10px, 4vw, 62px) 10px 0;
+  container-type: inline-size;
+  perspective: 520px;
+  rotate: -3deg;
+  color: var(--studio-ink);
+  background: var(--studio-pale);
+  border-radius: 5px;
+  box-shadow: 1px 2px var(--studio-ink), 2px 4px var(--studio-accent), 3px 6px var(--studio-ink), 4px 8px var(--studio-accent);
 }
-.studio-calendar::before {background:var(--studio-deep);transform:translate(4%,5%) rotate(9deg);}
-.studio-calendar::after {background:var(--studio-accent);transform:translate(2%,2%) rotate(4deg);}
-.studio-sheet {
-  z-index:1; display:grid; place-items:center; overflow:hidden;
-  background:var(--studio-pale);color:var(--studio-ink);
-  transform:translateY(var(--studio-far,0px)) rotate(calc(-5deg + var(--studio-turn,0deg)));
+.calendar-binding {
+  position: absolute;
+  z-index: 2;
+  inset: 0 0 auto;
+  height: 27%;
+  display: grid;
+  place-items: center;
+  background: var(--studio-accent);
+  border-bottom: 1px dashed var(--studio-ink);
+  border-radius: 5px 5px 0 0;
+  font: 700 clamp(.6rem, 8cqw, .8rem)/1 system-ui, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
-.studio-sheet::before {content:"";position:absolute;inset:0 0 auto;height:12%;border-bottom:1px solid currentColor;background:repeating-linear-gradient(90deg,currentColor 0px 2px,transparent 2px 8.33%) center 55% / 84% 35% no-repeat;}
-.studio-sheet b {font:700 clamp(96px,15vw,220px)/.8 Georgia,serif;letter-spacing:-.11em;transform:translate(-.047em,.01em);}
-.studio-sheet::after{content:"";position:absolute;bottom:7%;left:10%;right:10%;height:1px;background:currentColor;}
+.calendar-binding::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 10%;
+  right: 10%;
+  height: 8px;
+  background: repeating-linear-gradient(90deg, var(--studio-ink) 0 3px, transparent 3px 20%) 8% 0 / 100% 100%;
+}
+.calendar-page {
+  position: absolute;
+  inset: 27% 0 0;
+  display: grid;
+  place-items: center;
+  border-radius: 0 0 5px 5px;
+  background: var(--studio-pale);
+  font: 700 60cqw/.9 Georgia, serif;
+  letter-spacing: -.07em;
+  padding-right: .07em;
+}
+.calendar-leaf {
+  visibility: hidden;
+  transform-origin: center top;
+  transform-style: preserve-3d;
+}
+.calendar-leaf::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--studio-pale);
+  border-radius: inherit;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
 @media(hover:hover){
   #integrations.studio-scene .card:hover {background:#ffffff0a;}
   #integrations.studio-scene .card:hover::before {transform:scaleX(1);}
 }
 @media(max-width:700px){
-  #integrations.studio-scene > .wrap, #pilot.studio-close > .wrap {grid-template-columns:minmax(0,1fr);row-gap:18px;}
+  #integrations.studio-scene > .wrap {grid-template-columns:minmax(0,1fr);row-gap:18px;}
   #integrations .studio-art {width:min(100%,420px);margin-inline:auto; aspect-ratio:1.85;}
   #integrations.studio-scene .grid {grid-template-columns:1fr;}
   #integrations.studio-scene .card + .card {border-left:0;border-top:1px solid #ffffff45;}
   #integrations.studio-scene .card {padding:16px 0;}
   #integrations.studio-scene .card p {max-width:55ch;}
   .studio-front .owner-grid {grid-template-columns:minmax(0,1fr);}
-  .studio-front .studio-wave{margin-top:12px;height:88px;max-width:300px;}
-  #pilot.studio-close .studio-calendar {width:min(70%,300px);margin-block:15px 5px;}
-  .studio-sheet b {font-size:clamp(105px,30vw,152px);}
+  #pilot.studio-close > .wrap {
+    grid-template-areas: "title calendar" "copy copy";
+    gap: 1rem;
+  }
+  #pilot.studio-close h2 { margin: 0; }
+  .studio-calendar { width: clamp(76px, 21vw, 98px); margin: 3px 6px 5px 0; }
 }
 @media(max-width:390px){
   #integrations .studio-intro h2, #pilot.studio-close h2{font-size:2.55rem;}
@@ -143,9 +235,24 @@
 }
 @media(prefers-reduced-motion:no-preference){
   .studio-in-view .studio-art img {animation:studio-unfold .85s cubic-bezier(.21,.75,.28,1) both;}
-  .studio-in-view .studio-wave {animation:studio-trace .85s ease-out both;}
-  .studio-in-view .studio-calendar::before {animation:studio-fan .85s ease-out both;}
+  .studio-calendar.artwork-waiting .calendar-leaf { visibility: visible; }
+  .desk-thread.artwork-waiting .desk-message { opacity: 0; }
+  .desk-thread.artwork-entered .desk-inquiry { animation: desk-incoming .55s ease-out both; }
+  .desk-thread.artwork-entered .desk-draft { animation: desk-reply .55s ease-out .55s both; }
+  .studio-calendar.artwork-entered .calendar-leaf { animation: calendar-turn 1.15s .4s both; }
 }
 @keyframes studio-unfold {from{scale:.93;rotate:-4deg}to{scale:1;rotate:0deg}}
-@keyframes studio-trace {from{clip-path:inset(0 84% 0 0)}to{clip-path:inset(0)}}
-@keyframes studio-fan {from{rotate:-10deg}to{rotate:0deg}}
+@keyframes desk-incoming {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes desk-reply {
+  from { opacity: 0; transform: translate(9px, 5px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes calendar-turn {
+  0%, 18% { visibility: visible; transform: rotateX(0); }
+  55% { visibility: visible; transform: rotateX(68deg); }
+  84% { visibility: visible; opacity: 1; transform: rotateX(140deg) scaleY(.7); }
+  100% { visibility: hidden; opacity: 0; transform: rotateX(176deg) scaleY(.35); }
+}

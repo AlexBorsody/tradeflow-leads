@@ -1,8 +1,9 @@
 /* Keep artwork readable without JavaScript. Parallax runs only for visible sections,
    once per animation frame, and switches off when reduced motion is requested. */
 (() => {
-  const scenes = [...document.querySelectorAll('.studio-scene')];
-  if (!scenes.length || !('IntersectionObserver' in window)) return;
+  if (!('IntersectionObserver' in window)) return;
+  const scenes = [...document.querySelectorAll('#integrations.studio-scene')];
+  const illustrations = document.querySelectorAll('.desk-thread, .studio-calendar');
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const visible = new Set();
   let frame = 0;
@@ -32,13 +33,28 @@
     }
     schedule();
   });
+  const entrance = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || entry.intersectionRatio < .35) continue;
+      entry.target.classList.replace('artwork-waiting', 'artwork-entered');
+      entrance.unobserve(entry.target);
+    }
+  }, {threshold: .35});
   function configure() {
     observer.disconnect();
+    entrance.disconnect();
     visible.clear();
     cancelAnimationFrame(frame);
     frame = 0;
     window.removeEventListener('scroll', schedule);
     window.removeEventListener('resize', schedule);
+    for (const illustration of illustrations) {
+      illustration.classList.remove('artwork-entered', 'artwork-waiting');
+      if (!preference.matches) {
+        illustration.classList.add('artwork-waiting');
+        entrance.observe(illustration);
+      }
+    }
     for (const scene of scenes) {
       for (const property of ['--studio-far','--studio-near','--studio-turn']) scene.style.removeProperty(property);
       if (!preference.matches) observer.observe(scene);
