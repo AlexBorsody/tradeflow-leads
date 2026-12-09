@@ -159,3 +159,9 @@ main #campaigns.office-section { background: var(--bg-alt); border-block: 1px so
 #tab-campaigns:checked ~ .tab-panel:nth-of-type(1), #tab-apps:checked ~ .tab-panel:nth-of-type(2), #tab-connect:checked ~ .tab-panel:nth-of-type(3) { display: block; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: .6rem 0; }
 .chips li { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-weight: 600; font-size: .92rem; }
+
+/* A short entrance on navigation leaves links, deep links and browser history native. */
+@media (prefers-reduced-motion: no-preference) {
+  main { animation: site-page-in 240ms ease-out backwards; }
+  @keyframes site-page-in { from { opacity: .7; } to { opacity: 1; } }
+}

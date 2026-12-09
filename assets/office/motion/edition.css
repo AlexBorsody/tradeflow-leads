@@ -1,0 +1,151 @@
+/* One system for the three marketing homepages. Motion only touches artwork. */
+[data-studio-edition] {
+  --studio-dark: #141b35;
+  --studio-deep: #293c80;
+  --studio-accent: #b2c6ff;
+  --studio-pale: #e9edfc;
+  --studio-ink: #19284d;
+}
+[data-studio-edition="wellness"] {
+  --studio-dark: #172b26;
+  --studio-deep: #354b38;
+  --studio-accent: #daedb7;
+  --studio-pale: #eaf0df;
+  --studio-ink: #234032;
+}
+[data-studio-edition="contractors"] {
+  --studio-dark: #26221f;
+  --studio-deep: #563126;
+  --studio-accent: #ffb983;
+  --studio-pale: #f5e7d8;
+  --studio-ink: #4d2a21;
+}
+.studio-scene { position: relative; isolation: isolate; overflow: clip; }
+.desk-home #integrations.studio-scene {
+  background: var(--studio-dark);
+  background-image: radial-gradient(ellipse at 82% 22%,var(--studio-deep),transparent 60%);
+  color: white;
+  padding: clamp(42px,6vw,90px) 0;
+  border: 0;
+}
+#integrations.studio-scene > .wrap {
+  display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr);
+  align-items: center; column-gap: clamp(20px,4vw,72px); row-gap: 30px;
+}
+#integrations .studio-intro { max-width: 32rem; }
+#integrations .studio-intro h2, .studio-front .owner-grid h2, #pilot.studio-close h2 {
+  font-size: clamp(2.7rem,5.7vw,6rem);
+  line-height: .99; letter-spacing: -.06em; text-wrap: balance; margin: .16em 0 .3em;
+}
+#integrations .studio-intro h2, #integrations.studio-scene h3 a { color: #fff; }
+#integrations .studio-intro > p:not(.desk-label), #integrations.studio-scene .card p { color: #e1e4e7; }
+#integrations .studio-intro .desk-label {color: var(--studio-accent);}
+#integrations .studio-art {
+  position: relative; display: grid; place-items: center; aspect-ratio: 1.55; min-width: 0;
+  margin: 0; isolation: isolate;
+}
+.studio-art::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background-image: radial-gradient(circle,#fff6 .8px,transparent 1px);
+  background-size: 16px 16px; mask-image: radial-gradient(ellipse,#000 8%,transparent 74%);
+  transform: translateY(var(--studio-far,0px));
+}
+.studio-art::after {
+  content: ""; position: absolute; z-index: -1; inset: 12% -3%;
+  border: 1px solid color-mix(in srgb,var(--studio-accent) 28%,transparent);
+  border-radius: 50%; transform: rotate(-18deg) scaleY(.77) translateY(var(--studio-far,0px));
+}
+.studio-art img {
+  display: block; width: 100%; height: 100%; object-fit: contain;
+  transform: translateY(var(--studio-near,0px)) rotate(var(--studio-turn,-2deg));
+  filter: drop-shadow(0 20px 11px #0005);
+}
+#integrations.studio-scene .grid {
+  grid-column: 1/-1; width: 100%; display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 0; margin: 0; border-block: 1px solid #ffffff45;
+}
+#integrations.studio-scene .card {
+  position: relative; background: transparent; border: 0; border-radius: 0; box-shadow: none;
+  padding: clamp(18px,2.6vw,38px); transition: background-color .25s ease;
+}
+#integrations.studio-scene .card + .card {border-left:1px solid #ffffff45;}
+#integrations.studio-scene .card h3 {font-size:clamp(1.3rem,2vw,2rem);line-height:1.1;margin:0 0 .55em;}
+#integrations.studio-scene .card p {margin:0;max-width:35ch;}
+#integrations.studio-scene .card a {text-underline-offset:.18em;}
+#integrations.studio-scene .card::before{
+  content:""; position:absolute; top:-1px; left:0; width:100%; height:2px;
+  transform:scaleX(0); transform-origin:left; background:var(--studio-accent);
+  transition:transform .38s ease;
+}
+#integrations.studio-scene .card:focus-within::before {transform:scaleX(1);}
+#integrations.studio-scene .desk-btn, #pilot.studio-close .desk-btn {
+  justify-self:start; background:var(--studio-accent); border-color:transparent;
+  color:var(--studio-dark); margin:0!important; border-radius:4px;
+}
+.desk-home main .studio-front { background:var(--studio-pale); color:var(--studio-ink); border-block:1px solid color-mix(in srgb,var(--studio-ink) 20%,transparent); }
+.studio-front .owner-grid { align-items:center; gap:clamp(24px,6vw,90px); }
+.studio-front .owner-grid h2 {font-size:clamp(2.3rem,4.1vw,4.75rem);max-width:15ch;color:var(--studio-ink);}
+.studio-front .desk-label, .studio-front details summary {color:var(--studio-ink);}
+.studio-wave { position:relative; height:clamp(84px,9vw,140px); max-width:430px; margin-top:24px; overflow:hidden; }
+.studio-wave > div { position:absolute; inset:0; transform:translateX(var(--studio-far,0px)); }
+.studio-wave i {
+  display:block; position:absolute; top:30%; left:calc(6% + var(--line) * 2.25%);
+  width:48%; height:40%; border:1.3px solid var(--studio-ink); border-radius:50%;
+  transform: rotate(calc(-38deg + var(--line) * 3.9deg + var(--studio-turn,0deg)));
+}
+[data-studio-edition="contractors"] .studio-wave i {border-radius:2px;}
+[data-studio-edition="wellness"] .studio-wave i {border-radius:80% 24% 70% 33%;}
+.desk-home main #pilot.studio-close {
+  background:var(--studio-dark); color:#fff; border:0; padding-block:clamp(48px,7vw,104px);
+}
+#pilot.studio-close > .wrap {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr);
+  gap:clamp(24px,8vw,110px); align-items:center;
+}
+#pilot.studio-close h2 {color:#fff;max-width:10ch;}
+#pilot.studio-close p {color:#e6e7e8;max-width:55ch;}
+#pilot.studio-close .desk-btn {margin-top:.55rem!important;}
+.studio-calendar {position:relative;width:88%;max-width:405px;aspect-ratio:1.28;justify-self:center;isolation:isolate;}
+.studio-calendar::before,.studio-calendar::after,.studio-sheet {
+  content:""; position:absolute; inset:0; border:1px solid var(--studio-ink);border-radius:7px;
+}
+.studio-calendar::before {background:var(--studio-deep);transform:translate(4%,5%) rotate(9deg);}
+.studio-calendar::after {background:var(--studio-accent);transform:translate(2%,2%) rotate(4deg);}
+.studio-sheet {
+  z-index:1; display:grid; place-items:center; overflow:hidden;
+  background:var(--studio-pale);color:var(--studio-ink);
+  transform:translateY(var(--studio-far,0px)) rotate(calc(-5deg + var(--studio-turn,0deg)));
+}
+.studio-sheet::before {content:"";position:absolute;inset:0 0 auto;height:12%;border-bottom:1px solid currentColor;background:repeating-linear-gradient(90deg,currentColor 0px 2px,transparent 2px 8.33%) center 55% / 84% 35% no-repeat;}
+.studio-sheet b {font:700 clamp(96px,15vw,220px)/.8 Georgia,serif;letter-spacing:-.11em;transform:translate(-.047em,.01em);}
+.studio-sheet::after{content:"";position:absolute;bottom:7%;left:10%;right:10%;height:1px;background:currentColor;}
+@media(hover:hover){
+  #integrations.studio-scene .card:hover {background:#ffffff0a;}
+  #integrations.studio-scene .card:hover::before {transform:scaleX(1);}
+}
+@media(max-width:700px){
+  #integrations.studio-scene > .wrap, #pilot.studio-close > .wrap {grid-template-columns:minmax(0,1fr);row-gap:18px;}
+  #integrations .studio-art {width:min(100%,420px);margin-inline:auto; aspect-ratio:1.85;}
+  #integrations.studio-scene .grid {grid-template-columns:1fr;}
+  #integrations.studio-scene .card + .card {border-left:0;border-top:1px solid #ffffff45;}
+  #integrations.studio-scene .card {padding:16px 0;}
+  #integrations.studio-scene .card p {max-width:55ch;}
+  .studio-front .owner-grid {grid-template-columns:minmax(0,1fr);}
+  .studio-front .studio-wave{margin-top:12px;height:88px;max-width:300px;}
+  #pilot.studio-close .studio-calendar {width:min(70%,300px);margin-block:15px 5px;}
+  .studio-sheet b {font-size:clamp(105px,30vw,152px);}
+}
+@media(max-width:390px){
+  #integrations .studio-intro h2, #pilot.studio-close h2{font-size:2.55rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  .studio-scene *, .studio-scene *::before,.studio-scene *::after {transition:none!important;animation:none!important;}
+}
+@media(prefers-reduced-motion:no-preference){
+  .studio-in-view .studio-art img {animation:studio-unfold .85s cubic-bezier(.21,.75,.28,1) both;}
+  .studio-in-view .studio-wave {animation:studio-trace .85s ease-out both;}
+  .studio-in-view .studio-calendar::before {animation:studio-fan .85s ease-out both;}
+}
+@keyframes studio-unfold {from{scale:.93;rotate:-4deg}to{scale:1;rotate:0deg}}
+@keyframes studio-trace {from{clip-path:inset(0 84% 0 0)}to{clip-path:inset(0)}}
+@keyframes studio-fan {from{rotate:-10deg}to{rotate:0deg}}
