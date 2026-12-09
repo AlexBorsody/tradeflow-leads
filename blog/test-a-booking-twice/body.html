@@ -1,0 +1,20 @@
+<!--
+title: Can your booking app count one appointment twice?
+description: Three handoff tests show whether a custom booking integration counts one sale twice, loses a returning customer or keeps reporting a cancelled visit.
+date: 2026-12-08
+category: App development
+tags: booking integrations, acceptance testing, attribution
+-->
+<p>At the demo, a customer books and a card appears in the sales dashboard. That proves the connection works once. Before you approve the build, ask the developer to show what happens when the calendar sends the same message again. One booking should still be worth one booking, even if two messages arrive.</p>
+<p>There is a business reason to ask. In an illustrative campaign, $600 in ads produced three booked appointments, or $200 each. Count a duplicate and the report says $150. Nobody spots the error by looking at the chart. You might even raise the budget because of it.</p>
+<h2>Bring one fictional customer to the handoff</h2>
+<p>Use a test calendar and a test inbox. Give the developer three things to show on screen, with the calendar on one side and the dashboard on the other.</p>
+<ol>
+<li><strong>One booking, delivered twice.</strong> Create the first appointment. Have the developer replay its original notification in the test environment. You should see one appointment in the report and one initial confirmation in the test inbox. Check both. A dashboard can hide a duplicate row after two emails have already gone out.</li>
+<li><strong>One person, two real appointments.</strong> Use the same test email to make a second, separate appointment. Both bookings should survive. If the dashboard also counts unique customers, that number should be one. A shortcut that merges everything by email fails this test.</li>
+<li><strong>One cancellation.</strong> Cancel only the second appointment. Its record should say cancelled, its pending reminder should be withdrawn, and the first appointment should still stand. A report of bookings originally made can still show two. A report of appointments still on the calendar should show one. Ask the builder to put those definitions beside the numbers.</li>
+</ol>
+<p>This is normal behavior to design for. Square’s November 2026 Bookings API distinguishes a booking being created from one being updated or cancelled. Its delivery guide says a notification can arrive more than once and supplies an event ID to recognize a repeat. The booking ID identifies the appointment across those changes. <a href="https://developer.squareup.com/reference/square/bookings-api/webhooks">Square’s booking events</a> · <a href="https://developer.squareup.com/docs/webhooks/overview">How Square delivers and retries notifications</a>.</p>
+<h2>What to keep after the demo</h2>
+<p>Ask for a one-page receipt showing the two test booking IDs, the two final statuses and the number of initial confirmations. Keep it with the build agreement. The same exercise gives you a quick check after changing calendars or adding a second location.</p>
+<p>For a small office, a weekly comparison of calendar IDs against the report may be enough to spot drift. If the app changes ad spend or sends customer messages automatically, make the replay test a condition of switching it on. Once the counts hold up, use them to <a href="/blog/cost-per-booked-customer/">calculate what a booked customer actually costs</a>.</p>
