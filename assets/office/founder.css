@@ -1,0 +1,18 @@
+.speaking-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: min(100%, 23rem);
+  margin-top: 1rem;
+}
+.speaking-pair a, .speaking-pair img { display: block; }
+.speaking-pair img { width: 100%; height: auto; border-radius: 5px; }
+.founder-profile .section-title { margin-bottom: 0; }
+.founder-copy p:first-child, .founder-story p:first-child { margin-top: 0; }
+.founder-links { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; }
+.founder-links a { text-underline-offset: .18em; }
+.founder-story { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(20px,5vw,72px); }
+@media (max-width: 680px) {
+  .speaking-pair { max-width: 18rem; }
+  .founder-story { grid-template-columns: 1fr; }
+}
