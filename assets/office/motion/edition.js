@@ -35,11 +35,17 @@
   });
   const entrance = new IntersectionObserver(entries => {
     for (const entry of entries) {
-      if (!entry.isIntersecting || entry.intersectionRatio < .35) continue;
-      entry.target.classList.replace('artwork-waiting', 'artwork-entered');
-      entrance.unobserve(entry.target);
+      const artwork = entry.target;
+      const replay = artwork.matches('.studio-calendar, .booking-ticket');
+      if (!entry.isIntersecting) {
+        if (replay) artwork.classList.replace('artwork-entered', 'artwork-waiting');
+        continue;
+      }
+      if (entry.intersectionRatio < .35) continue;
+      artwork.classList.replace('artwork-waiting', 'artwork-entered');
+      if (!replay) entrance.unobserve(artwork);
     }
-  }, {threshold: .35});
+  }, {threshold: [0, .35]});
   function configure() {
     observer.disconnect();
     entrance.disconnect();
